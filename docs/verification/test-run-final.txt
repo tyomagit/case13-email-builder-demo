@@ -1,0 +1,64 @@
+test_analyst_write_denied (test_app.HTTPTests.test_analyst_write_denied) ... POST /api/login
+POST /api/campaigns
+ok
+test_cross_origin_rejected (test_app.HTTPTests.test_cross_origin_rejected) ... POST /api/login
+ok
+test_end_to_end_and_csv (test_app.HTTPTests.test_end_to_end_and_csv) ... POST /api/login
+POST /api/campaigns
+POST /api/run
+GET /api/export/log.csv
+ok
+test_health (test_app.HTTPTests.test_health) ... GET /health
+ok
+test_logout_invalidates_session (test_app.HTTPTests.test_logout_invalidates_session) ... POST /api/login
+POST /api/logout
+GET /api/me
+ok
+test_no_path_traversal (test_app.HTTPTests.test_no_path_traversal) ... GET /../app.py
+ok
+test_post_requires_csrf (test_app.HTTPTests.test_post_requires_csrf) ... POST /api/login
+POST /api/campaigns
+ok
+test_state_does_not_leak_password_hashes (test_app.HTTPTests.test_state_does_not_leak_password_hashes) ... POST /api/login
+GET /api/state
+ok
+test_state_requires_session (test_app.HTTPTests.test_state_requires_session) ... GET /api/state
+ok
+test_100_recipient_run_below_three_seconds (test_app.StoreTests.test_100_recipient_run_below_three_seconds) ... ok
+test_all_four_blocks_survive_reopening (test_app.StoreTests.test_all_four_blocks_survive_reopening) ... ok
+test_analyst_cannot_save (test_app.StoreTests.test_analyst_cannot_save) ... ok
+test_campaign_99_successes_one_failure (test_app.StoreTests.test_campaign_99_successes_one_failure) ... ok
+test_concurrent_duplicate_requests_create_one_attempt (test_app.StoreTests.test_concurrent_duplicate_requests_create_one_attempt) ... ok
+test_csv_and_json_equivalent (test_app.StoreTests.test_csv_and_json_equivalent) ... ok
+test_data_survives_reopen (test_app.StoreTests.test_data_survives_reopen) ... ok
+test_duplicate_ids_in_same_file_both_rejected (test_app.StoreTests.test_duplicate_ids_in_same_file_both_rejected) ... ok
+test_empty_segment_does_not_start (test_app.StoreTests.test_empty_segment_does_not_start) ... ok
+test_empty_template_is_rejected (test_app.StoreTests.test_empty_template_is_rejected) ... ok
+test_html_script_is_escaped (test_app.StoreTests.test_html_script_is_escaped) ... ok
+test_import_upsert_without_duplicate (test_app.StoreTests.test_import_upsert_without_duplicate) ... ok
+test_import_valid_rows_and_reports_bad_email (test_app.StoreTests.test_import_valid_rows_and_reports_bad_email) ... ok
+test_invalid_consent_rejected (test_app.StoreTests.test_invalid_consent_rejected) ... ok
+test_invalid_json_rejected (test_app.StoreTests.test_invalid_json_rejected) ... ok
+test_invalid_style_is_rejected (test_app.StoreTests.test_invalid_style_is_rejected) ... ok
+test_javascript_url_is_rejected (test_app.StoreTests.test_javascript_url_is_rejected) ... ok
+test_last_attempt_does_not_double_kpi (test_app.StoreTests.test_last_attempt_does_not_double_kpi) ... ok
+test_login_has_role_and_session (test_app.StoreTests.test_login_has_role_and_session) ... ok
+test_missing_template_rejected (test_app.StoreTests.test_missing_template_rejected) ... ok
+test_no_outcomes_returns_null_rate (test_app.StoreTests.test_no_outcomes_returns_null_rate) ... ok
+test_ready_timestamp_preserved_after_edit (test_app.StoreTests.test_ready_timestamp_preserved_after_edit) ... ok
+test_request_key_cannot_change_payload (test_app.StoreTests.test_request_key_cannot_change_payload) ... ok
+test_revoked_consent_blocks_retry_but_not_history (test_app.StoreTests.test_revoked_consent_blocks_retry_but_not_history) ... ok
+test_run_replay_does_not_duplicate (test_app.StoreTests.test_run_replay_does_not_duplicate) ... ok
+test_second_run_with_new_key_rejected (test_app.StoreTests.test_second_run_with_new_key_rejected) ... ok
+test_seed_has_100_consents_and_one_opt_out (test_app.StoreTests.test_seed_has_100_consents_and_one_opt_out) ... ok
+test_segment_blocks_individual_send (test_app.StoreTests.test_segment_blocks_individual_send) ... ok
+test_send_idempotent (test_app.StoreTests.test_send_idempotent) ... ok
+test_string_false_does_not_turn_into_consent (test_app.StoreTests.test_string_false_does_not_turn_into_consent) ... ok
+test_unknown_block_is_rejected (test_app.StoreTests.test_unknown_block_is_rejected) ... ok
+test_unknown_user_is_rejected (test_app.StoreTests.test_unknown_user_is_rejected) ... ok
+test_wrong_password_is_rejected (test_app.StoreTests.test_wrong_password_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 2.113s
+
+OK

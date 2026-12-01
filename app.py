@@ -314,9 +314,9 @@ class Handler(BaseHTTPRequestHandler):
                         writer.writerow({k:("'"+str(row.get(k,'')) if isinstance(row.get(k),str) and row[k].lstrip().startswith(('=','+','-','@')) else row.get(k,'')) for k in cols})
                     return self.reply(stream.getvalue().encode('utf-8-sig'),kind='text/csv; charset=utf-8')
                 raise Problem('Маршрут не найден',404)
-            static={'/':'index.html','/app.js':'app.js','/style.css':'style.css'}
+            static={'/':'index.html','/app.js':'app.js','/style.css':'style.css','/illustration.svg':'illustration.svg'}
             if path not in static:raise Problem('Страница не найдена',404)
-            file=ROOT/'web'/static[path];kind={'.html':'text/html','.js':'text/javascript','.css':'text/css'}[file.suffix]
+            file=ROOT/'web'/static[path];kind={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml'}[file.suffix]
             self.reply(file.read_bytes(),kind=kind+'; charset=utf-8')
         except Problem as e:self.reply(dict(error=str(e)),e.status)
         except Exception:self.reply(dict(error='Не удалось прочитать данные'),500)
