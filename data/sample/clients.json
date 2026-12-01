@@ -1,0 +1,608 @@
+[
+  {
+    "client_id": "C001",
+    "email": "demo1@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C002",
+    "email": "demo2@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C003",
+    "email": "demo3@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C004",
+    "email": "demo4@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C005",
+    "email": "demo5@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C006",
+    "email": "demo6@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C007",
+    "email": "demo7@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C008",
+    "email": "demo8@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C009",
+    "email": "demo9@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C010",
+    "email": "demo10@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C011",
+    "email": "demo11@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C012",
+    "email": "demo12@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C013",
+    "email": "demo13@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C014",
+    "email": "demo14@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C015",
+    "email": "demo15@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C016",
+    "email": "demo16@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C017",
+    "email": "demo17@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C018",
+    "email": "demo18@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C019",
+    "email": "demo19@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C020",
+    "email": "demo20@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C021",
+    "email": "demo21@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C022",
+    "email": "demo22@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C023",
+    "email": "demo23@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C024",
+    "email": "demo24@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C025",
+    "email": "demo25@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C026",
+    "email": "demo26@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C027",
+    "email": "demo27@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C028",
+    "email": "demo28@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C029",
+    "email": "demo29@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C030",
+    "email": "demo30@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C031",
+    "email": "demo31@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C032",
+    "email": "demo32@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C033",
+    "email": "demo33@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C034",
+    "email": "demo34@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C035",
+    "email": "demo35@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C036",
+    "email": "demo36@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C037",
+    "email": "demo37@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C038",
+    "email": "demo38@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C039",
+    "email": "demo39@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C040",
+    "email": "demo40@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C041",
+    "email": "demo41@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C042",
+    "email": "demo42@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C043",
+    "email": "demo43@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C044",
+    "email": "demo44@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C045",
+    "email": "demo45@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C046",
+    "email": "demo46@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C047",
+    "email": "demo47@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C048",
+    "email": "demo48@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C049",
+    "email": "demo49@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C050",
+    "email": "demo50@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C051",
+    "email": "demo51@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C052",
+    "email": "demo52@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C053",
+    "email": "demo53@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C054",
+    "email": "demo54@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C055",
+    "email": "demo55@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C056",
+    "email": "demo56@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C057",
+    "email": "demo57@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C058",
+    "email": "demo58@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C059",
+    "email": "demo59@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C060",
+    "email": "demo60@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C061",
+    "email": "demo61@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C062",
+    "email": "demo62@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C063",
+    "email": "demo63@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C064",
+    "email": "demo64@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C065",
+    "email": "demo65@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C066",
+    "email": "demo66@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C067",
+    "email": "demo67@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C068",
+    "email": "demo68@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C069",
+    "email": "demo69@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C070",
+    "email": "demo70@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C071",
+    "email": "demo71@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C072",
+    "email": "demo72@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C073",
+    "email": "demo73@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C074",
+    "email": "demo74@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C075",
+    "email": "demo75@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C076",
+    "email": "demo76@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C077",
+    "email": "demo77@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C078",
+    "email": "demo78@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C079",
+    "email": "demo79@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C080",
+    "email": "demo80@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C081",
+    "email": "demo81@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C082",
+    "email": "demo82@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C083",
+    "email": "demo83@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C084",
+    "email": "demo84@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C085",
+    "email": "demo85@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C086",
+    "email": "demo86@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C087",
+    "email": "demo87@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C088",
+    "email": "demo88@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C089",
+    "email": "demo89@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C090",
+    "email": "demo90@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C091",
+    "email": "demo91@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C092",
+    "email": "demo92@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C093",
+    "email": "demo93@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C094",
+    "email": "demo94@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C095",
+    "email": "demo95@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C096",
+    "email": "demo96@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C097",
+    "email": "demo97@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C098",
+    "email": "demo98@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C099",
+    "email": "demo99@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C100",
+    "email": "demo100@example.test",
+    "segment": "demo",
+    "consent_flag": true
+  },
+  {
+    "client_id": "C101",
+    "email": "optout@example.test",
+    "segment": "demo",
+    "consent_flag": false
+  }
+]

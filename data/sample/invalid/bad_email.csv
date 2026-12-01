@@ -1,0 +1,2 @@
+client_id,email,segment,consent_flag
+BAD,not-email,demo,true

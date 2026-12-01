@@ -1,0 +1,3 @@
+camp_id,sent,failed,queued,success_rate
+K1,99,1,0,0.99
+K2,99,1,0,0.99

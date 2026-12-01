@@ -1,0 +1,3 @@
+client_id,email,segment,consent_flag
+DUP,a@example.test,demo,true
+DUP,b@example.test,demo,false

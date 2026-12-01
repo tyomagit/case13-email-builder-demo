@@ -1,0 +1,3 @@
+camp_id,tpl_id,segment,scheduled_at,status
+K1,T1,demo,2026-01-01T11:00:00Z,finished
+K2,T2,demo,2026-01-01T11:00:00Z,finished
