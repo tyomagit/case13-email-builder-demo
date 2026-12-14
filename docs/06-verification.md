@@ -144,7 +144,7 @@ F-15/F-23/F-24/F-25, DR-03, admin), реестр рисков (R-06/R-10/рев�
 Не проверено: 1С-интеграция, 5 пользовательских замеров, независимое человеческое
 ревью/approval. Финальные слайды (30 = 23 шаблона + A1–A7) собраны slides в
 `deliverables/slides/` (`Защита_Кейс_13_Финальная.pptx/.pdf`, `presentation-notes.md`,
-`renders/`); lead скопировал в `docs/defense/final/` (`Защита_Кейс_13_Финальная.pptx/.pdf`, `presentation-notes.md`, `README.md`).
+`renders/`); lead скопировал в `docs/defense/final/` (`Защита_Кейс_13_Финальная.pptx/.pdf`, `presentation-notes.md`, `README.md`). Короткая версия на 5 минут (23:49): `deliverables/slides/Защита_Кейс_13_Короткая_5мин.pptx/.pdf` (12 слайдов, `c837e075…`/`437cad88…`) + `Текст_выступления_5мин.md`; PDF проверен P4: 12 стр., 77/65/65/16/16/56/56/R-13, без 698db36/59/59; lead скопировал в `docs/defense/final/` (на 23:50 — в рабочем дереве).
 
 ---
 
