@@ -1,0 +1,368 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.22">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Аналитика</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<Customizable>false</Customizable>
+	<ShowTitle>false</ShowTitle>
+	<ReportFormType>Main</ReportFormType>
+	<AutoShowState>Auto</AutoShowState>
+	<ReportResultViewMode>Auto</ReportResultViewMode>
+	<ViewModeApplicationOnSetReportResult>Auto</ViewModeApplicationOnSetReportResult>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Аналитика" id="117">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аналитика</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аналитика</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="АналитикаРасширеннаяПодсказка" id="118"/>
+			<ChildItems>
+				<Page name="ЗагрузкаФайлов" id="119">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузка файлов</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузка файлов</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ЗагрузкаФайловРасширеннаяПодсказка" id="120"/>
+					<ChildItems>
+						<InputField name="ПутьКФайлуKPI" id="1">
+							<DataPath>Объект.ПутьКФайлуKPI</DataPath>
+							<ChoiceButton>true</ChoiceButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПутьКФайлуKPIКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="ПутьКФайлуKPIРасширеннаяПодсказка" id="3"/>
+							<Events>
+								<Event name="StartChoice">ПутьКФайлуKPIНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПутьКФайлуШаблонов" id="5">
+							<DataPath>Объект.ПутьКФайлуШаблонов</DataPath>
+							<ChoiceButton>true</ChoiceButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПутьКФайлуШаблоновКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="ПутьКФайлуШаблоновРасширеннаяПодсказка" id="7"/>
+							<Events>
+								<Event name="StartChoice">ПутьКФайлуШаблоновНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<Button name="ЗагрузитьCSV" id="115">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗагрузитьCSV</CommandName>
+							<ExtendedTooltip name="ЗагрузитьCSVРасширеннаяПодсказка" id="116"/>
+						</Button>
+					</ChildItems>
+				</Page>
+				<Page name="ИсходыКампании" id="121">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исходы кампании</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исходы кампании</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ИсходыКампанииРасширеннаяПодсказка" id="122"/>
+					<ChildItems>
+						<InputField name="ВыбраннаяКампания" id="9">
+							<DataPath>Объект.ВыбраннаяКампания</DataPath>
+							<DropListButton>true</DropListButton>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ВыбраннаяКампанияКонтекстноеМеню" id="10"/>
+							<ExtendedTooltip name="ВыбраннаяКампанияРасширеннаяПодсказка" id="11"/>
+							<Events>
+								<Event name="OnChange">ВыбраннаяКампанияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<Table name="ИсходыКампаний" id="13">
+							<ReadOnly>true</ReadOnly>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ИсходыКампаний</DataPath>
+							<ShowCommandBar>auto</ShowCommandBar>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ИсходыКампанийКонтекстноеМеню" id="14"/>
+							<AutoCommandBar name="ИсходыКампанийКоманднаяПанель" id="15">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ИсходыКампанийРасширеннаяПодсказка" id="16"/>
+							<SearchStringAddition name="ИсходыКампанийСтрокаПоиска" id="17">
+								<AdditionSource>
+									<Item>ИсходыКампаний</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсходыКампанийСтрокаПоискаКонтекстноеМеню" id="18"/>
+								<ExtendedTooltip name="ИсходыКампанийСтрокаПоискаРасширеннаяПодсказка" id="19"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ИсходыКампанийСостояниеПросмотра" id="20">
+								<Enabled>false</Enabled>
+								<AdditionSource>
+									<Item>ИсходыКампаний</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<HorizontalStretch>false</HorizontalStretch>
+								<ContextMenu name="ИсходыКампанийСостояниеПросмотраКонтекстноеМеню" id="21"/>
+								<ExtendedTooltip name="ИсходыКампанийСостояниеПросмотраРасширеннаяПодсказка" id="22"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ИсходыКампанийУправлениеПоиском" id="23">
+								<AdditionSource>
+									<Item>ИсходыКампаний</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсходыКампанийУправлениеПоискомКонтекстноеМеню" id="24"/>
+								<ExtendedTooltip name="ИсходыКампанийУправлениеПоискомРасширеннаяПодсказка" id="25"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ИсходыКампанийНомерСтроки" id="34">
+									<DataPath>Объект.ИсходыКампаний.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="ИсходыКампанийНомерСтрокиКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ИсходыКампанийНомерСтрокиРасширеннаяПодсказка" id="36"/>
+								</LabelField>
+								<InputField name="ИсходыКампанийcamp_id" id="38">
+									<DataPath>Объект.ИсходыКампаний.camp_id</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсходыКампанийcamp_idКонтекстноеМеню" id="39"/>
+									<ExtendedTooltip name="ИсходыКампанийcamp_idРасширеннаяПодсказка" id="40"/>
+								</InputField>
+								<InputField name="ИсходыКампанийsegment" id="42">
+									<DataPath>Объект.ИсходыКампаний.segment</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсходыКампанийsegmentКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="ИсходыКампанийsegmentРасширеннаяПодсказка" id="44"/>
+								</InputField>
+								<InputField name="ИсходыКампанийsent" id="46">
+									<DataPath>Объект.ИсходыКампаний.sent</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсходыКампанийsentКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ИсходыКампанийsentРасширеннаяПодсказка" id="48"/>
+								</InputField>
+								<InputField name="ИсходыКампанийfailed" id="50">
+									<DataPath>Объект.ИсходыКампаний.failed</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсходыКампанийfailedКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="ИсходыКампанийfailedРасширеннаяПодсказка" id="52"/>
+								</InputField>
+								<InputField name="ИсходыКампанийqueued" id="54">
+									<DataPath>Объект.ИсходыКампаний.queued</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсходыКампанийqueuedКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ИсходыКампанийqueuedРасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="ИсходыКампанийsuccess_rate" id="58">
+									<DataPath>Объект.ИсходыКампаний.success_rate</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ИсходыКампанийsuccess_rateКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ИсходыКампанийsuccess_rateРасширеннаяПодсказка" id="60"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<ChartField name="ДиаграммаИсходов" id="107">
+							<DataPath>ДиаграммаИсходов</DataPath>
+							<ContextMenu name="ДиаграммаИсходовКонтекстноеМеню" id="108"/>
+							<ExtendedTooltip name="ДиаграммаИсходовРасширеннаяПодсказка" id="109"/>
+						</ChartField>
+					</ChildItems>
+				</Page>
+				<Page name="Шаблоны" id="123">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шаблоны</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шаблоны</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ШаблоныРасширеннаяПодсказка" id="124"/>
+					<ChildItems>
+						<Table name="ВремяШаблонов" id="62">
+							<ReadOnly>true</ReadOnly>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ВремяШаблонов</DataPath>
+							<ShowCommandBar>auto</ShowCommandBar>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ВремяШаблоновКонтекстноеМеню" id="63"/>
+							<AutoCommandBar name="ВремяШаблоновКоманднаяПанель" id="64">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ВремяШаблоновРасширеннаяПодсказка" id="65"/>
+							<SearchStringAddition name="ВремяШаблоновСтрокаПоиска" id="66">
+								<AdditionSource>
+									<Item>ВремяШаблонов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВремяШаблоновСтрокаПоискаКонтекстноеМеню" id="67"/>
+								<ExtendedTooltip name="ВремяШаблоновСтрокаПоискаРасширеннаяПодсказка" id="68"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВремяШаблоновСостояниеПросмотра" id="69">
+								<Enabled>false</Enabled>
+								<AdditionSource>
+									<Item>ВремяШаблонов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВремяШаблоновСостояниеПросмотраКонтекстноеМеню" id="70"/>
+								<ExtendedTooltip name="ВремяШаблоновСостояниеПросмотраРасширеннаяПодсказка" id="71"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВремяШаблоновУправлениеПоиском" id="72">
+								<AdditionSource>
+									<Item>ВремяШаблонов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВремяШаблоновУправлениеПоискомКонтекстноеМеню" id="73"/>
+								<ExtendedTooltip name="ВремяШаблоновУправлениеПоискомРасширеннаяПодсказка" id="74"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ВремяШаблоновНомерСтроки" id="83">
+									<DataPath>Объект.ВремяШаблонов.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="ВремяШаблоновНомерСтрокиКонтекстноеМеню" id="84"/>
+									<ExtendedTooltip name="ВремяШаблоновНомерСтрокиРасширеннаяПодсказка" id="85"/>
+								</LabelField>
+								<InputField name="ВремяШаблоновtpl_id" id="87">
+									<DataPath>Объект.ВремяШаблонов.tpl_id</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВремяШаблоновtpl_idКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="ВремяШаблоновtpl_idРасширеннаяПодсказка" id="89"/>
+								</InputField>
+								<InputField name="ВремяШаблоновname" id="91">
+									<DataPath>Объект.ВремяШаблонов.name</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВремяШаблоновnameКонтекстноеМеню" id="92"/>
+									<ExtendedTooltip name="ВремяШаблоновnameРасширеннаяПодсказка" id="93"/>
+								</InputField>
+								<InputField name="ВремяШаблоновcreated_at" id="95">
+									<DataPath>Объект.ВремяШаблонов.created_at</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВремяШаблоновcreated_atКонтекстноеМеню" id="96"/>
+									<ExtendedTooltip name="ВремяШаблоновcreated_atРасширеннаяПодсказка" id="97"/>
+								</InputField>
+								<InputField name="ВремяШаблоновready_at" id="99">
+									<DataPath>Объект.ВремяШаблонов.ready_at</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВремяШаблоновready_atКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="ВремяШаблоновready_atРасширеннаяПодсказка" id="101"/>
+								</InputField>
+								<InputField name="ВремяШаблоновminutes" id="103">
+									<DataPath>Объект.ВремяШаблонов.minutes</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВремяШаблоновminutesКонтекстноеМеню" id="104"/>
+									<ExtendedTooltip name="ВремяШаблоновminutesРасширеннаяПодсказка" id="105"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<ChartField name="ДиаграммаШаблонов" id="111">
+							<DataPath>ДиаграммаШаблонов</DataPath>
+							<Height>17</Height>
+							<ContextMenu name="ДиаграммаШаблоновКонтекстноеМеню" id="112"/>
+							<ExtendedTooltip name="ДиаграммаШаблоновРасширеннаяПодсказка" id="113"/>
+						</ChartField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:ExternalReportObject.АналитикаРассылок</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ДиаграммаИсходов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диаграмма исходов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.2/data/chart">d5p1:Chart</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДиаграммаШаблонов" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диаграмма шаблонов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.2/data/chart">d5p1:Chart</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗагрузитьCSV" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить CSV</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить CSV</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗагрузитьCSV</Action>
+		</Command>
+	</Commands>
+</Form>

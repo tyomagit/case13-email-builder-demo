@@ -69,6 +69,43 @@ def clean_blocks(blocks):
     return result
 
 
+CLIENT_FIELDS = ('client_id', 'email', 'segment', 'consent_flag')
+
+# Разрешённые переходы статуса кампании. scheduled/failed зарезервированы схемой,
+# но в ручном демо не выставляются: см. docs/integration/api-contract.md.
+TRANSITIONS = {
+    'draft': ('scheduled', 'processing'),
+    'scheduled': ('processing',),
+    'processing': ('finished', 'failed'),
+    'finished': (),
+    'failed': (),
+}
+
+
+def csv_rows(content):
+    """Разбирает CSV клиентов, проверяя заголовки до разбора строк."""
+    try:
+        table = list(csv.reader(io.StringIO(content.lstrip('\ufeff'))))
+    except csv.Error:
+        raise Problem('Не удалось разобрать CSV')
+    if not table:
+        raise Problem('CSV: файл пуст')
+    headers = [str(h).strip() for h in table[0]]
+    missing = [f for f in CLIENT_FIELDS if f not in headers]
+    if missing:
+        raise Problem('CSV: нет обязательных колонок: ' + ', '.join(missing))
+    if len(set(headers)) != len(headers):
+        raise Problem('CSV: повторяющиеся заголовки колонок')
+    rows = []
+    for n, values in enumerate(table[1:], 1):
+        if not any(str(v).strip() for v in values):
+            continue
+        if len(values) > len(headers):
+            raise Problem(f'CSV, строка {n}: колонок больше, чем в заголовке')
+        rows.append({h: (str(values[i]) if i < len(values) else '') for i, h in enumerate(headers)})
+    return rows
+
+
 def render_html(blocks):
     body = []
     for b in clean_blocks(blocks):
@@ -169,11 +206,11 @@ class Store:
     def import_clients(self, actor, format, content):
         self.allow(actor)
         if not isinstance(content,str) or len(content.encode())>MAX_BODY:raise Problem('Файл слишком большой')
-        try:
-            if format=='json':rows=json.loads(content)
-            elif format=='csv':rows=list(csv.DictReader(io.StringIO(content.lstrip('\ufeff'))))
-            else:raise Problem('Выберите CSV или JSON')
-        except (json.JSONDecodeError,csv.Error):raise Problem('Не удалось разобрать файл')
+        if format=='json':
+            try:rows=json.loads(content)
+            except json.JSONDecodeError:raise Problem('Не удалось разобрать файл')
+        elif format=='csv':rows=csv_rows(content)
+        else:raise Problem('Выберите CSV или JSON')
         if not isinstance(rows,list) or not 1<=len(rows)<=10000:raise Problem('Ожидается список от 1 до 10 000 клиентов')
         counts={}
         for r in rows:
@@ -190,12 +227,24 @@ class Store:
                 if type(consent) is bool:flag=int(consent)
                 elif isinstance(consent,str) and consent.lower() in ('true','false'):flag=int(consent.lower()=='true')
                 else:raise Problem('consent_flag: только true или false')
-                valid.append((cid,email,segment,flag,now()))
+                valid.append((cid,email,segment,flag))
             except Problem as e:errors.append(dict(row=n,error=str(e)))
         with self.connect() as db:
-            db.executemany('INSERT INTO clients VALUES(?,?,?,?,?) ON CONFLICT(client_id) DO UPDATE SET email=excluded.email,segment=excluded.segment,consent_flag=excluded.consent_flag,updated_at=excluded.updated_at',valid)
-            self.audit(db,actor,'import_clients',details=json.dumps(dict(accepted=len(valid),errors=len(errors))))
-        return dict(accepted=len(valid),errors=errors)
+            db.execute('BEGIN IMMEDIATE')
+            existing={r['client_id']:r for r in db.execute('SELECT client_id,email,segment,consent_flag FROM clients')}
+            stamp=now();created=updated=unchanged=0
+            for cid,email,segment,flag in valid:
+                old=existing.get(cid)
+                if old is None:
+                    db.execute('INSERT INTO clients VALUES(?,?,?,?,?)',(cid,email,segment,flag,stamp));created+=1
+                elif (old['email'],old['segment'],old['consent_flag'])==(email,segment,flag):
+                    # Неизменённая запись не трогает updated_at: импорт идемпотентен.
+                    unchanged+=1
+                else:
+                    db.execute('UPDATE clients SET email=?,segment=?,consent_flag=?,updated_at=? WHERE client_id=?',(email,segment,flag,stamp,cid));updated+=1
+            accepted=created+updated+unchanged
+            self.audit(db,actor,'import_clients',details=json.dumps(dict(accepted=accepted,created=created,updated=updated,unchanged=unchanged,errors=len(errors))))
+        return dict(accepted=accepted,created=created,updated=updated,unchanged=unchanged,errors=errors)
 
     def template(self, actor, payload):
         self.allow(actor); blocks=clean_blocks(payload.get('blocks')); name=payload.get('name','')
@@ -215,6 +264,14 @@ class Store:
             cid=uid();db.execute('INSERT INTO campaigns VALUES(?,?,?,?,?,NULL)',(cid,tpl_id,segment,now(),'draft'));self.audit(db,actor,'create_campaign',cid)
         return dict(camp_id=cid)
 
+    @staticmethod
+    def transition(db, camp_id, target):
+        row=db.execute('SELECT status FROM campaigns WHERE camp_id=?',(camp_id,)).fetchone()
+        if not row:raise Problem('Кампания не найдена',404)
+        current=row['status']
+        if target not in TRANSITIONS.get(current,()):raise Problem(f'Недопустимый переход статуса кампании: {current} → {target}',409)
+        db.execute('UPDATE campaigns SET status=? WHERE camp_id=?',(target,camp_id))
+
     def _send(self, db, camp_id, client_id, request_id):
         if not isinstance(request_id,str) or not 1<=len(request_id)<=200:raise Problem('Нужен request_id длиной до 200 символов')
         old=db.execute('SELECT * FROM delivery_log WHERE request_id=?',(request_id,)).fetchone()
@@ -224,6 +281,9 @@ class Store:
         campaign=db.execute('SELECT * FROM campaigns WHERE camp_id=?',(camp_id,)).fetchone()
         client=db.execute('SELECT * FROM clients WHERE client_id=?',(client_id,)).fetchone()
         if not campaign or not client:raise Problem('Кампания или клиент не найдены')
+        # Новая попытка возможна только пока кампания обрабатывается; повтор
+        # сохранённого request_id выше разрешён и после finished.
+        if campaign['status']!='processing':raise Problem('Новые попытки допускаются только во время обработки кампании',409)
         if not client['consent_flag'] or client['segment']!=campaign['segment']:raise Problem('Нет согласия или клиент вне сегмента',403)
         # Fixed fixture: C100 fails; no SMTP, network request, or randomness.
         status='failed' if client_id=='C100' else 'sent'
@@ -244,13 +304,14 @@ class Store:
             c=db.execute('SELECT * FROM campaigns WHERE camp_id=?',(camp_id,)).fetchone()
             if not c:raise Problem('Кампания не найдена',404)
             if c['status']=='finished' and c['run_id']==request_id:return dict(camp_id=camp_id,replayed=True)
-            if c['status']!='draft':raise Problem('Кампания уже обработана',409)
+            if c['status']!='draft' and c['status']!='scheduled':raise Problem('Кампания уже обработана',409)
             if db.execute('SELECT 1 FROM campaigns WHERE run_id=?',(request_id,)).fetchone():raise Problem('Ключ запуска занят',409)
             clients=db.execute('SELECT client_id FROM clients WHERE segment=? AND consent_flag=1 ORDER BY client_id',(c['segment'],)).fetchall()
             if not clients:raise Problem('В сегменте нет клиентов с согласием')
-            db.execute('UPDATE campaigns SET status=?,run_id=? WHERE camp_id=?',('processing',request_id,camp_id))
+            db.execute('UPDATE campaigns SET run_id=? WHERE camp_id=?',(request_id,camp_id))
+            self.transition(db,camp_id,'processing')
             for client in clients:self._send(db,camp_id,client['client_id'],request_id+':'+client['client_id'])
-            db.execute('UPDATE campaigns SET status=? WHERE camp_id=?',('finished',camp_id));self.audit(db,actor,'run_campaign',camp_id)
+            self.transition(db,camp_id,'finished');self.audit(db,actor,'run_campaign',camp_id)
         return dict(camp_id=camp_id,replayed=False)
 
     def consent(self, actor, client_id, value):

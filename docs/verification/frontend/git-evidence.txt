@@ -1,0 +1,16 @@
+# Git evidence at 2026-12-14 (integration working tree)
+HEAD: 698db36c461273680592791f4e00b41d4dc02043
+branch: integration/hackathon-2026-12-15
+
+## git diff --stat 698db36 -- app.py web tests
+(empty = no changes)
+
+## git status --short -- app.py web tests
+(empty = no changes)
+
+## sha256
+4cc2cf7c6af16ef91563e933b9b818782ccd88d5b4fc8fd6aa1ffe34486c5273  app.py
+144cdca854019cdb32d1e7a055e7d1e38541ff11f0ed67dc5340814ca8f46542  tests/test_app.py
+a129d55d2139fd4ae8b3c4e904d64f2a60793ba4fe6f9bbb6bf511a85a2e9440  web/index.html
+bba148d44045bfe6f42d69667c69e5f43f5e706c0b2fb81c17630fab13145ed2  web/app.js
+ffa024128b5e477facd6341f47a23e1425321c1d5c72edf9938a28dc3e92fc91  web/style.css

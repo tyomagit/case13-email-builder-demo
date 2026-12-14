@@ -1,0 +1,36 @@
+# Git evidence at 2026-12-14 22:35 MSK (integration working tree with P2 applied)
+HEAD: 698db36c461273680592791f4e00b41d4dc02043
+branch: integration/hackathon-2026-12-15
+
+## P2 integration: app.py + tests changed in working tree; web/ unchanged vs 698db36
+## git diff --stat 698db36 -- app.py tests web
+ app.py            | 85 +++++++++++++++++++++++++++++++++++++++++++++++--------
+ tests/test_app.py | 20 ++++++++-----
+ 2 files changed, 86 insertions(+), 19 deletions(-)
+
+## git status --short -- app.py tests web
+ M app.py
+ M tests/test_app.py
+?? tests/test_backend_contract.py
+?? tests/test_backend_import.py
+?? tests/test_backend_runs.py
+
+## sha256 (current)
+6c073ca610a85d6976059b4a9c7393fa2b8a8e07e9b9e503891c81ff9055268d  app.py
+6e884aecb273ea349bf480c8ef6cb381c9039e7668b5a190bcd875eb7d58f10a  tests/test_app.py
+fe536bc3da5b3a5cbd544a1e23a103724ef0d706987c5aba4d5ac20285fd4ea5  tests/test_backend_contract.py
+39f065c10bedbe8175244b16e4d5c7259b1bf18c561ad37e0792361e6a87a4d8  tests/test_backend_import.py
+438c462ef1201776b5aa4113d9380d6e1a9f5e58c17fca9ce4fae9c98a0ef5b3  tests/test_backend_runs.py
+a129d55d2139fd4ae8b3c4e904d64f2a60793ba4fe6f9bbb6bf511a85a2e9440  web/index.html
+bba148d44045bfe6f42d69667c69e5f43f5e706c0b2fb81c17630fab13145ed2  web/app.js
+ffa024128b5e477facd6341f47a23e1425321c1d5c72edf9938a28dc3e92fc91  web/style.css
+
+## sha256 web vs 698db36 (must match)
+4cc2cf7c6af16ef91563e933b9b818782ccd88d5b4fc8fd6aa1ffe34486c5273  -
+old app.py (698db36) above; new app.py below
+6c073ca610a85d6976059b4a9c7393fa2b8a8e07e9b9e503891c81ff9055268d  app.py
+
+## old web blobs from 698db36
+a129d55d2139fd4ae8b3c4e904d64f2a60793ba4fe6f9bbb6bf511a85a2e9440  -
+bba148d44045bfe6f42d69667c69e5f43f5e706c0b2fb81c17630fab13145ed2  -
+ffa024128b5e477facd6341f47a23e1425321c1d5c72edf9938a28dc3e92fc91  -

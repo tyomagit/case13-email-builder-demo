@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+<marker id="arr-18364b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#18364b"/></marker>
+<marker id="arr-94a3b8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="arr-187b69" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#187b69"/></marker>
+<marker id="arr-b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="arr-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="arr-b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+<marker id="arr-6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker>
+<marker id="arr-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#f3f5f7"/>
+<text x="48" y="54" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#18364b">C4 Container — фактический контейнерный ландшафт прототипа</text>
+<text x="48" y="81" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#64748b">WEB + API + SQLite в одном локальном запуске; P2 в сборке (77 тестов, контракт v1.1); 1С вынесена за границу и не подключена. Целевые React/FastAPI/PostgreSQL — только ADR-0001/0004.</text>
+<rect x="1275.8" y="30" width="276.2" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1413" y="50" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Фактическое состояние · 14.12.2026</text>
+<text x="1552" y="876" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="end">Кейс 13 · P4 · 14.12.2026</text>
+<rect x="90" y="118" width="170" height="72" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="91" y="130" width="4.5" height="48" rx="2.2" fill="#2563eb"/>
+<circle cx="124" cy="152" r="9" fill="#2563eb"/>
+<path d="M 108 178 C 108 160 140 160 140 178 Z" fill="#2563eb"/>
+<text x="152" y="136" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="start" letter-spacing="0.9">ПОЛЬЗОВАТЕЛЬ</text>
+<text x="152" y="165.89" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18364b" text-anchor="start">Маркетолог</text>
+<rect x="280" y="118" width="170" height="72" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="281" y="130" width="4.5" height="48" rx="2.2" fill="#2563eb"/>
+<circle cx="314" cy="152" r="9" fill="#2563eb"/>
+<path d="M 298 178 C 298 160 330 160 330 178 Z" fill="#2563eb"/>
+<text x="342" y="136" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="start" letter-spacing="0.9">ТОЛЬКО ЧТЕНИЕ</text>
+<text x="342" y="165.89" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18364b" text-anchor="start">Аналитик</text>
+<rect x="470" y="118" width="170" height="72" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="471" y="130" width="4.5" height="48" rx="2.2" fill="#2563eb"/>
+<circle cx="504" cy="152" r="9" fill="#2563eb"/>
+<path d="M 488 178 C 488 160 520 160 520 178 Z" fill="#2563eb"/>
+<text x="532" y="136" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="start" letter-spacing="0.9">= МАРКЕТОЛОГ В ДЕМО</text>
+<text x="532" y="165.89" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18364b" text-anchor="start">Администратор</text>
+<text x="668" y="150" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#64748b" text-anchor="start">Браузер: cookie-сессия (HttpOnly, SameSite=Strict),</text>
+<text x="668" y="168" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#64748b" text-anchor="start">X-CSRF-Token; аналитику запись запрещена сервером (403).</text>
+<rect x="90" y="270" width="360" height="210" rx="12" fill="#ffffff" stroke="#93b4f5" stroke-width="1.5"/>
+<rect x="91" y="282" width="4.5" height="186" rx="2.2" fill="#2563eb"/>
+<text x="110" y="288" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="start" letter-spacing="0.9">КОНТЕЙНЕР · WEB</text>
+<text x="110" y="319.94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18364b" text-anchor="start">Веб-интерфейс (SPA без сборки)</text>
+<text x="110" y="340.365" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">HTML + CSS + vanilla JavaScript:</text>
+<text x="110" y="357.615" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">web/index.html, app.js, style.css. 5</text>
+<text x="110" y="374.865" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">разделов: Конструктор, Клиенты, Кампании,</text>
+<text x="110" y="392.115" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Аналитика, Журнал. Предпросмотр в</text>
+<text x="110" y="409.365" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">sandbox-iframe, read-only UI аналитика, CSV</text>
+<text x="110" y="426.615" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">через fetch + Blob.</text>
+<rect x="345.4" y="282" width="92.6" height="22" rx="11" fill="#eef4ff" stroke="none" stroke-width="1.5"/>
+<text x="391.7" y="297" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle">реализовано</text>
+<rect x="112" y="430" width="77.75" height="24" rx="12.0" fill="#eef4ff" stroke="none" stroke-width="1.5"/>
+<text x="150.875" y="446.8" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle">5 разделов</text>
+<rect x="196.75" y="430" width="100.85000000000001" height="24" rx="12.0" fill="#eef4ff" stroke="none" stroke-width="1.5"/>
+<text x="247.175" y="446.8" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle">sandbox iframe</text>
+<rect x="304.6" y="430" width="89.30000000000001" height="24" rx="12.0" fill="#eef4ff" stroke="none" stroke-width="1.5"/>
+<text x="349.25" y="446.8" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle">read-only UI</text>
+<rect x="560" y="250" width="470" height="240" rx="12" fill="#ffffff" stroke="#187b69" stroke-width="1.5"/>
+<rect x="561" y="262" width="4.5" height="216" rx="2.2" fill="#187b69"/>
+<text x="580" y="268" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#187b69" text-anchor="start" letter-spacing="0.9">КОНТЕЙНЕР · API</text>
+<text x="580" y="299.94" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18364b" text-anchor="start">HTTP-сервер приложения</text>
+<text x="580" y="320.365" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">app.py, Python 3.11+ stdlib (http.server, sqlite3, csv, json,</text>
+<text x="580" y="337.615" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">hashlib, hmac). Маршруты /api/* и /mail/send; сессии и CSRF;</text>
+<text x="580" y="354.865" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">валидация; импорт; шаблоны; кампании и имитация; журнал, KPI;</text>
+<text x="580" y="372.115" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">экспорт CSV; аудит.</text>
+<rect x="925.4" y="262" width="92.6" height="22" rx="11" fill="#e9f5f2" stroke="none" stroke-width="1.5"/>
+<text x="971.6999999999999" y="277" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#187b69" text-anchor="middle">реализовано</text>
+<text x="582" y="438" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#64748b" text-anchor="start">Без внешних зависимостей и сети; только 127.0.0.1; порт — --port.</text>
+<path d="M 1130 266 L 1130 466 A 190.0 16 0 0 0 1510 466 L 1510 266 A 190.0 16 0 0 0 1130 266 Z" fill="#ffffff" stroke="#187b69" stroke-width="1.8"/>
+<ellipse cx="1320.0" cy="266" rx="190.0" ry="16" fill="#ffffff" stroke="#187b69" stroke-width="1.8"/>
+<text x="1320.0" y="271" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#187b69" text-anchor="middle">DB — SQLite: var/*.sqlite</text>
+<text x="1320.0" y="294" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">7 таблиц: users, sessions, clients, templates,</text>
+<text x="1320.0" y="310.875" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">campaigns, delivery_log, audit_log</text>
+<text x="1320.0" y="327.75" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">2 представления: analytics_outcomes,</text>
+<text x="1320.0" y="344.625" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">analytics_templates</text>
+<text x="1320.0" y="361.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="middle">FK ON · UNIQUE request_id · BEGIN IMMEDIATE</text>
+<rect x="1273.7" y="448" width="83.525" height="22" rx="11.0" fill="#e9f5f2" stroke="none" stroke-width="1.5"/>
+<text x="1315.4625" y="463.4" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#187b69" text-anchor="middle">реализовано</text>
+<rect x="560" y="580" width="470" height="140" rx="12" fill="#eef4ff" stroke="#93b4f5" stroke-width="1.5"/>
+<rect x="561" y="592" width="4.5" height="116" rx="2.2" fill="#2563eb"/>
+<text x="580" y="598" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="start" letter-spacing="0.9">ХРАНИЛИЩЕ · ФАЙЛЫ</text>
+<text x="580" y="628.71" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#18364b" text-anchor="start">CSV / JSON файлы (синтетика)</text>
+<text x="580" y="648.28" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="400" fill="#334155" text-anchor="start">data/sample/*: клиенты, ошибочные файлы; выгрузки log.csv,</text>
+<text x="580" y="665.116" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="400" fill="#334155" text-anchor="start">kpi.csv, templates.csv (UTF-8 BOM, формулы экранируются).</text>
+<rect x="1130" y="550" width="380" height="165" rx="12" fill="#fff7e8" stroke="#e0a458" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="1131" y="562" width="4.5" height="141" rx="2.2" fill="#b45309"/>
+<text x="1150" y="568" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#b45309" text-anchor="start" letter-spacing="0.9">ВНЕШНЯЯ СИСТЕМА · АНАЛИТИКА</text>
+<text x="1150" y="597.89" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18364b" text-anchor="start">1С:Предприятие — «Аналитика рассылок»</text>
+<text x="1150" y="616.72" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#334155" text-anchor="start">Загрузка CSV вручную (обработка P1, EPF), графики</text>
+<text x="1150" y="633.004" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#334155" text-anchor="start">исходов и времени подготовки. Не подключена к</text>
+<text x="1150" y="649.288" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#334155" text-anchor="start">сборке; клип снят на более раннем прогоне P1.</text>
+<rect x="1392.2" y="562" width="105.8" height="22" rx="11" fill="#fde9c8" stroke="none" stroke-width="1.5"/>
+<text x="1445.1000000000001" y="577" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">не подключена</text>
+<line x1="175" y1="190" x2="175" y2="270" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="365" y1="190" x2="320" y2="270" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="555" y1="190" x2="430" y2="270" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="450" y1="340" x2="560" y2="340" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<rect x="461.872" y="299.74" width="86.256" height="32.519999999999996" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="505" y="312.43" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#18364b" text-anchor="middle">HTTP / JSON</text>
+<text x="505" y="325.69" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#18364b" text-anchor="middle">cookie + CSRF</text>
+<line x1="1030" y1="360" x2="1130" y2="360" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<rect x="1035.78" y="328.175" width="88.44000000000001" height="19.65" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="1080" y="341.15000000000003" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="600" fill="#18364b" text-anchor="middle">SQL (sqlite3)</text>
+<line x1="820" y1="580" x2="820" y2="490" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-2563eb)"/>
+<rect x="838.36" y="525.175" width="47.28" height="19.65" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="862" y="538.15" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle">импорт</text>
+<line x1="770" y1="490" x2="770" y2="580" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-2563eb)"/>
+<rect x="701.42" y="525.175" width="53.160000000000004" height="19.65" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="728" y="538.15" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle">экспорт</text>
+<path d="M 1030 455 L 1080 455 L 1080 610 L 1130 610" fill="none" stroke="#b45309" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arr-b45309)"/>
+<rect x="1086" y="515.37" width="160.512" height="19.259999999999998" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="1090" y="528.0600000000001" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="600" fill="#b45309" text-anchor="start">CSV вручную; не подключено</text>
+<line x1="64" y1="812" x2="120" y2="812" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<text x="130" y="816" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">реализованный поток</text>
+<line x1="300" y1="812" x2="356" y2="812" stroke="#b45309" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arr-b45309)"/>
+<text x="366" y="816" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">внешняя система / не подключено</text>
+<text x="64" y="842" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">Фактически: один Python-процесс + файл SQLite + статика web/; внешних сервисов и сети нет. Реальные письма не отправляются.</text>
+</svg>

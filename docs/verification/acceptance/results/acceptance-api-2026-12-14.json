@@ -1,0 +1,571 @@
+{
+  "total": 65,
+  "passed": 65,
+  "failed": [],
+  "env": {
+    "timestamp_local": "2026-12-14T22:33:53+03:00",
+    "timestamp_utc": "2026-12-14T19:33:53+00:00",
+    "os": "macOS\n26.7",
+    "arch": "arm64",
+    "python": "3.14.6",
+    "sqlite": "3.53.2",
+    "git_head": "698db36c461273680592791f4e00b41d4dc02043",
+    "git_head_time": "2026-12-14T22:10:30+03:00",
+    "git_branch": "integration/hackathon-2026-12-15",
+    "git_status_short": "M README.md\n M TEAM.md\n M app.py\n M docs/01-charter.md\n M docs/02-requirements.md\n M docs/03-architecture.md\n M docs/04-progress.md\n M docs/05-analytical-note.md\n M docs/06-verification.md\n M docs/defense/demo-scenario.md\n M docs/defense/video/1c/README.md\n M docs/defense/video/README.md\n M docs/images/c4_component.png\n M docs/images/c4_container.png\n M docs/images/c4_context.png\n M docs/images/erd.png\n M tests/test_app.py\n?? docs/defense/acceptance.md\n?? docs/defense/qr-gitverse.png\n?? docs/defense/qr-gitverse.svg\n?? docs/defense/slides-content.md\n?? docs/defense/video/1c/p1-1c.mp4\n?? docs/defense/video/demo.mp4\n?? docs/defense/video/tools/assemble-demo.py\n?? docs/diagrams/\n?? docs/docs/\n?? docs/handoff/P1.md\n?? docs/handoff/P2.md\n?? docs/handoff/P4.md\n?? docs/handoff/P5.md\n?? docs/images/bpmn_main_process.png\n?? docs/images/use_cases.png\n?? docs/images/user_story_map.png\n?? docs/integration/\n?? docs/verification/1c/\n?? docs/verification/acceptance/\n?? docs/verification/backend/\n?? docs/verification/frontend/\n?? integrations/\n?? scripts/\n?? tests/test_backend_contract.py\n?? tests/test_backend_import.py\n?? tests/test_backend_runs.py"
+  },
+  "server": {
+    "base": "http://127.0.0.1:8853",
+    "db": "var/p4-accept-20261214.sqlite",
+    "log": "/tmp/p4-server.log"
+  },
+  "timings_automated": {
+    "run_100_recipients_s": 0.002,
+    "reimport_s": 0.001,
+    "auto_template_minutes": 0.0
+  },
+  "notes": [
+    {
+      "id": "N1",
+      "topic": "F-18 automated timestamp delta",
+      "text": "created_at→ready_at delta = 0.0000 min, measured between two HTTP calls by the acceptance script. This is an automated measurement, NOT a human user benchmark; 5 human measurements (target <=10 min) remain unconfirmed."
+    },
+    {
+      "id": "N2",
+      "topic": "F-11 partial (P2)",
+      "text": "app.py has TRANSITIONS: draft→{scheduled,processing}, scheduled→processing, processing→{finished,failed}; HTTP/UI scenario exercises only draft→processing→finished. scheduled/failed are never set by API/UI; retries (F-15) and scheduler (F-25) are absent. F-11 remains PARTIAL."
+    },
+    {
+      "id": "N3",
+      "topic": "F-13 partial",
+      "text": "delivery_log statuses are sent/failed only; queued is never written (synchronous mock); KPI queued=0. F-13 remains PARTIAL."
+    },
+    {
+      "id": "N4",
+      "topic": "F-16 nuance (HTTP vs unit)",
+      "text": "In HTTP, new attempts are only possible while processing, and /api/run is synchronous, so a revoked-consent new attempt cannot be triggered over HTTP after finish (it returns 409 processing guard). The consent rule itself is covered by unit test test_revoked_consent_blocks_retry_but_not_history (77 tests OK) and the processing-state tests; HTTP acceptance verifies that saved request_id still returns the old result after finished and C001 history stays 1 row."
+    }
+  ],
+  "checks": [
+    {
+      "id": "A1",
+      "area": "health",
+      "expected": "status ok, mode local-demo, real_email=false",
+      "actual": "HTTP 200, {'status': 'ok', 'mode': 'local-demo', 'real_email': False}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "A2",
+      "area": "auth",
+      "expected": "state without session -> 401",
+      "actual": "HTTP 401: {'error': 'Войдите в демо'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "A3",
+      "area": "auth",
+      "expected": "wrong password -> 401",
+      "actual": "HTTP 401: {'error': 'Неверный логин или пароль'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "A4",
+      "area": "auth",
+      "expected": "cross-origin POST -> 403",
+      "actual": "HTTP 403: {'error': 'Запрос с другого сайта запрещён'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "A5",
+      "area": "auth",
+      "expected": "marketer login; role=marketer, csrf issued",
+      "actual": "role=marketer, csrf=yes",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "A6",
+      "area": "auth",
+      "expected": "/api/me returns marketer",
+      "actual": "HTTP 200: {'login': 'marketer', 'role': 'marketer', 'csrf': 'w-ijvn6dpi4idt_PC8P1Kbe7CIPW5S4VeZV0kK60ToQ'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "B1",
+      "area": "seed/DB",
+      "expected": "clean DB: 101 clients, 100 consents, 3 templates, 0 campaigns",
+      "actual": "clients=101, consent_true=100, templates=3, campaigns=0, delivery_log=0",
+      "verdict": "PASS",
+      "evidence": "fresh DB path passed to --db; state from /api/state"
+    },
+    {
+      "id": "B2",
+      "area": "seed/DB",
+      "expected": "state exposes clients/templates/campaigns/delivery_log/audit_log/analytics_outcomes/analytics_templates",
+      "actual": "analytics_outcomes, analytics_templates, audit_log, campaigns, clients, delivery_log, templates",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C1",
+      "area": "F-07/F-08 import error",
+      "expected": "bad_email.csv: accepted=0, counters 0, 1 error row 1 \"Неверный e-mail\", DB unchanged",
+      "actual": "HTTP 200: {'accepted': 0, 'created': 0, 'updated': 0, 'unchanged': 0, 'errors': [{'row': 1, 'error': 'Неверный e-mail'}]}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C2",
+      "area": "F-08 import error",
+      "expected": "rejected row is not stored",
+      "actual": "clients still 101",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C3",
+      "area": "F-08 import error",
+      "expected": "duplicate client_id inside one file: both rows rejected",
+      "actual": "HTTP 200: {'accepted': 0, 'created': 0, 'updated': 0, 'unchanged': 0, 'errors': [{'row': 1, 'error': 'Повтор client_id внутри файла'}, {'row': 2, 'error': 'Повтор client_id внутри файла'}]}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C3b",
+      "area": "F-08/P2 contract headers",
+      "expected": "CSV without required columns rejected as whole file (400), nothing written",
+      "actual": "HTTP 400: {'error': 'CSV: нет обязательных колонок: client_id, email, segment, consent_flag'}; clients=101",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C4",
+      "area": "F-07/P2 import counters",
+      "expected": "clients.csv on seeded DB: accepted=101, created=0, updated=0, unchanged=101, errors=0",
+      "actual": "HTTP 200: {'accepted': 101, 'created': 0, 'updated': 0, 'unchanged': 101, 'errors': []}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C5",
+      "area": "F-07",
+      "expected": "storage still 101 clients after import",
+      "actual": "clients=101, consent_true=100",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C6",
+      "area": "NFR-02/P2 idempotent import",
+      "expected": "repeat import: accepted=101, unchanged=101, created=0, updated=0; no duplicates; C001.updated_at NOT changed",
+      "actual": "accepted=101, created=0, updated=0, unchanged=101, clients=101, updated_at_same=True, elapsed=0.001s",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C7",
+      "area": "F-07 JSON/P2 counters",
+      "expected": "JSON import: accepted=1, created=1, updated=0, unchanged=0; consent_flag=false stored and not an error",
+      "actual": "HTTP 200: {'accepted': 1, 'created': 1, 'updated': 0, 'unchanged': 0, 'errors': []}; stored consent=0",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C8",
+      "area": "F-08/NFR-06 broken file",
+      "expected": "malformed JSON rejected as whole file",
+      "actual": "HTTP 400: {'error': 'Не удалось разобрать файл'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C9",
+      "area": "P2 upsert counters",
+      "expected": "changed row (C001 new email): accepted=1, created=0, updated=1, unchanged=0; updated_at changes, email updated",
+      "actual": "HTTP 200: {'accepted': 1, 'created': 0, 'updated': 1, 'unchanged': 0, 'errors': []}; email=c001-new@example.test, updated_at_changed=True",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "C10",
+      "area": "P2 mixed counters",
+      "expected": "restore clients.csv: accepted=101 = updated=1 (C001) + unchanged=100; C001 email restored",
+      "actual": "HTTP 200: {'accepted': 101, 'created': 0, 'updated': 1, 'unchanged': 100, 'errors': []}; C001 email=demo1@example.test",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "D1",
+      "area": "F-16 consent",
+      "expected": "revoke C001 -> consent_flag=false, consent_true=99",
+      "actual": "HTTP 200: {'updated': True}; C001 consent=0",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "D2",
+      "area": "F-16 consent",
+      "expected": "restore C001 -> consent_true=100",
+      "actual": "HTTP 200; consent_true=100",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "E1",
+      "area": "F-01/F-05 template",
+      "expected": "template with 4 block types saved; ready=false initially",
+      "actual": "HTTP 200: {'tpl_id': '72d34cc7e00242e6915a74e666154709'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "E2",
+      "area": "F-02/F-05 template",
+      "expected": "blocks order/types/settings preserved in storage",
+      "actual": "types=['heading', 'text', 'image', 'button'], heading color=#227563, size=32, align=center, ready_at=None",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "E3",
+      "area": "NFR-03 escaping",
+      "expected": "stored html_body escapes <script> (no raw script tag)",
+      "actual": "script_tag_in_html=False; escaped=True",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "E4",
+      "area": "F-18/F-06 template",
+      "expected": "ready save sets ready_at; updated_at >= created_at; audit recorded",
+      "actual": "ready_at=2026-12-14T19:33:54.139392+00:00, updated_at=2026-12-14T19:33:54.139392+00:00, audit_actions=['save_template', 'save_template']",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "E5",
+      "area": "F-18 ready_at kept",
+      "expected": "ready_at and created_at preserved after later edits; updated_at >= ready_at",
+      "actual": "ready_at same=True, created_at=2026-12-14T19:33:54.137236+00:00, updated_at=2026-12-14T19:33:54.141346+00:00",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "E7",
+      "area": "NFR-03 link validation",
+      "expected": "javascript: URL rejected",
+      "actual": "HTTP 400: {'error': 'Ссылка должна начинаться с http:// или https://'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "E8",
+      "area": "F-01 validation",
+      "expected": "unknown block type rejected",
+      "actual": "HTTP 400: {'error': 'Неизвестный тип блока'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F1",
+      "area": "F-10/F-11 campaign",
+      "expected": "campaign created in draft; no results yet -> success_rate null",
+      "actual": "HTTP 200: {'camp_id': '0db8e6273b0b418d824e1f3dfd7bab29'}; status=draft, sent/failed/queued=0/0/0, success_rate=None",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F2",
+      "area": "F-10 campaign",
+      "expected": "missing template rejected",
+      "actual": "HTTP 400: {'error': 'Шаблон не найден'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F2b",
+      "area": "P2 contract: new attempts only in processing",
+      "expected": "/mail/send on draft campaign -> 409, no attempt written",
+      "actual": "HTTP 409: {'error': 'Новые попытки допускаются только во время обработки кампании'}; log rows=0",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F3",
+      "area": "F-11/F-12/F-17/F-19 run",
+      "expected": "run finishes: finished, 99 sent, 1 failed, 0 queued, success_rate=0.99; 100 attempts",
+      "actual": "HTTP 200: {'camp_id': '0db8e6273b0b418d824e1f3dfd7bab29', 'replayed': False}; status=finished, sent/failed/queued=99/1/0, rate=0.99, attempts=100, run_elapsed=0.002s",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F4",
+      "area": "NFR-01 timing (automated)",
+      "expected": "queue + mock run for 100 recipients < 3 s (automated wall clock)",
+      "actual": "elapsed=0.002s (<3s -> True); automated, not a human benchmark",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F5",
+      "area": "F-12/F-13/F-09 outcomes",
+      "expected": "C100 recorded failed with error; opt-out C101 not in log; log has request_id/ts",
+      "actual": "C100 status=failed, error=Учебный отказ C100; C101 in log=False; fields=['camp_id', 'client_id', 'error', 'log_id', 'request_id', 'status', 'ts']",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F6",
+      "area": "F-14 idempotency",
+      "expected": "repeat run with same request_id -> replayed=true, no new attempts",
+      "actual": "HTTP 200: {'camp_id': '0db8e6273b0b418d824e1f3dfd7bab29', 'replayed': True}; attempts=100 (was 100)",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F7",
+      "area": "F-11/F-14 idempotency",
+      "expected": "second run with new key on finished campaign rejected (409), no new attempts",
+      "actual": "HTTP 409: {'error': 'Кампания уже обработана'}; attempts=100",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F8",
+      "area": "P2/F-14 replay saved request_id after finished",
+      "expected": "repeat saved request_id after finished -> 200, same log_id, no new attempt",
+      "actual": "HTTP 200: {'log_id': 1, 'camp_id': '0db8e6273b0b418d824e1f3dfd7bab29', 'client_id': 'C001', 'request_id': 'p4-run-20261214:C001', 'status': 'sent', 'ts': '2026-12-14T19:33:54.148060+00:00', 'error': None}; saved log_id=1; attempts=100",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F9",
+      "area": "F-14 payload conflict",
+      "expected": "saved request_id with different client -> 409",
+      "actual": "HTTP 409: {'error': 'Ключ уже использован для другого запроса'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F10",
+      "area": "P2 contract: attempts only in processing",
+      "expected": "new request_id on finished campaign -> 409 \"только во время обработки\", no new attempt",
+      "actual": "HTTP 409: {'error': 'Новые попытки допускаются только во время обработки кампании'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F11",
+      "area": "F-16 consent + P2 guard",
+      "expected": "after finished and consent revoke: new key -> 409 (processing guard); old saved key -> 200 sent; C001 history unchanged (1 row)",
+      "actual": "new key HTTP 409: {'error': 'Новые попытки допускаются только во время обработки кампании'}; old key HTTP 200 status=sent log_id=1; C001 log rows=1",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F12",
+      "area": "F-10/NFR-06 empty segment",
+      "expected": "run on empty segment rejected with clear error; campaign stays draft",
+      "actual": "HTTP 400: {'error': 'В сегменте нет клиентов с согласием'}; status=draft",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F13",
+      "area": "P2 contract: draft attempts rejected",
+      "expected": "/mail/send on empty draft campaign -> 409; no attempt written",
+      "actual": "HTTP 409: {'error': 'Новые попытки допускаются только во время обработки кампании'}; log rows=100",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "F14",
+      "area": "audit",
+      "expected": "audit_log records import_clients, save_template, create_campaign, run_campaign, mock_send, update_consent",
+      "actual": "actions=['create_campaign', 'import_clients', 'mock_send', 'run_campaign', 'save_template', 'update_consent']",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "G1",
+      "area": "F-19/F-20 KPI CSV",
+      "expected": "kpi.csv (UTF-8 BOM): row for campaign has 99,1,0,0.99",
+      "actual": "bytes=150, bom=True, row={'camp_id': '0db8e6273b0b418d824e1f3dfd7bab29', 'segment': 'demo', 'sent': '99', 'failed': '1', 'queued': '0', 'success_rate': '0.99'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "G2",
+      "area": "F-20 journal CSV",
+      "expected": "log.csv (UTF-8 BOM): 100 run attempts, 100 distinct recipients (no new attempts after finished); C100 failed; fields per F-20",
+      "actual": "bom=True, rows=100, campaign_rows=100, distinct_recipients=100, columns=['camp_id', 'client_id', 'status', 'ts', 'error', 'request_id'], c100={'status': 'failed', 'error': 'Учебный отказ C100'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "G3",
+      "area": "F-18/F-20 templates CSV",
+      "expected": "templates.csv: ready_at and minutes present for ready template",
+      "actual": "rows=4, row={'tpl_id': '72d34cc7e00242e6915a74e666154709', 'name': \"'=P4 приёмка\", 'created_at': '2026-12-14T19:33:54.137236+00:00', 'ready_at': '2026-12-14T19:33:54.139392+00:00', 'minutes': '3.285706043243408e-05'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "G4",
+      "area": "NFR-03 CSV formula quarantine",
+      "expected": "template name starting with \"=\" is exported neutralized (leading apostrophe)",
+      "actual": "found neutralized row=True; raw_unquoted_=P4 in csv=False",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H1",
+      "area": "F-22 analyst",
+      "expected": "analyst login role=analyst",
+      "actual": "role=analyst",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H2",
+      "area": "F-22 analyst",
+      "expected": "analyst can read state",
+      "actual": "HTTP 200, campaigns=2",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H3",
+      "area": "F-22 analyst read-only",
+      "expected": "POST /api/campaigns -> 403 \"только чтение\"",
+      "actual": "HTTP 403: {'error': 'Для этой роли доступно только чтение'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H4",
+      "area": "F-22 analyst read-only",
+      "expected": "POST /api/import -> 403 \"только чтение\"",
+      "actual": "HTTP 403: {'error': 'Для этой роли доступно только чтение'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H5",
+      "area": "F-22 analyst read-only",
+      "expected": "POST /api/templates -> 403 \"только чтение\"",
+      "actual": "HTTP 403: {'error': 'Для этой роли доступно только чтение'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H6",
+      "area": "F-22 analyst read-only",
+      "expected": "POST /api/consent -> 403 \"только чтение\"",
+      "actual": "HTTP 403: {'error': 'Для этой роли доступно только чтение'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H7",
+      "area": "F-22 analyst read-only",
+      "expected": "POST /api/run -> 403 \"только чтение\"",
+      "actual": "HTTP 403: {'error': 'Для этой роли доступно только чтение'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H8",
+      "area": "F-22 analyst read-only",
+      "expected": "POST /mail/send -> 403 \"только чтение\"",
+      "actual": "HTTP 403: {'error': 'Для этой роли доступно только чтение'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H9",
+      "area": "F-22 analyst read",
+      "expected": "analyst can download /api/export/kpi.csv",
+      "actual": "HTTP 200, bytes=150",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H10",
+      "area": "F-22 analyst read",
+      "expected": "analyst can download /api/export/log.csv",
+      "actual": "HTTP 200, bytes=9981",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H11",
+      "area": "F-22 analyst read",
+      "expected": "analyst can download /api/export/templates.csv",
+      "actual": "HTTP 200, bytes=375",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "H12",
+      "area": "F-22 analyst read-only",
+      "expected": "analyst write attempts produced no state changes",
+      "actual": "campaigns=2, clients=102, templates=4, log=100",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "I1",
+      "area": "NFR-03 CSRF",
+      "expected": "POST without X-CSRF-Token -> 403",
+      "actual": "HTTP 403: {'error': 'Обновите страницу и повторите запрос'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "I2",
+      "area": "NFR-03 Origin",
+      "expected": "POST with foreign Origin -> 403",
+      "actual": "HTTP 403: {'error': 'Запрос с другого сайта запрещён'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "I3",
+      "area": "NFR-03 Host",
+      "expected": "foreign Host header -> 403",
+      "actual": "HTTP 403: {'error': 'Используйте локальный адрес приложения'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "I4",
+      "area": "auth",
+      "expected": "logout invalidates session",
+      "actual": "logout HTTP 200; /api/me after HTTP 401: {'error': 'Войдите в демо'}",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "J1",
+      "area": "DR-01 schema",
+      "expected": "tables users, sessions, clients, templates, campaigns, delivery_log, audit_log; views analytics_outcomes, analytics_templates",
+      "actual": "tables=['audit_log', 'campaigns', 'clients', 'delivery_log', 'sessions', 'templates', 'users']; views=['analytics_outcomes', 'analytics_templates']",
+      "verdict": "PASS",
+      "evidence": ""
+    },
+    {
+      "id": "J2",
+      "area": "DR-01 constraints",
+      "expected": "FK campaigns.tpl_id->templates; delivery_log.camp_id->campaigns, client_id->clients; UNIQUE request_id",
+      "actual": "fks={'campaigns': [('tpl_id', 'templates', 'tpl_id')], 'delivery_log': [('client_id', 'clients', 'client_id'), ('camp_id', 'campaigns', 'camp_id')]}; unique_columns=['request_id']",
+      "verdict": "PASS",
+      "evidence": ""
+    }
+  ]
+}

@@ -21,6 +21,11 @@ class StoreTests(unittest.TestCase):
 
     def campaign(self,segment='demo'):return self.store.campaign(MARKETER,'T1',segment)['camp_id']
 
+    def processing(self,camp_id):
+        """Переводит кампанию в processing: новые попытки разрешены только там."""
+        with self.store.connect() as db:db.execute("UPDATE campaigns SET status='processing' WHERE camp_id=?",(camp_id,))
+        return camp_id
+
     def client_import(self,rows):return self.store.import_clients(MARKETER,'json',json.dumps(rows))
 
     def test_seed_has_100_consents_and_one_opt_out(self):
@@ -107,28 +112,29 @@ class StoreTests(unittest.TestCase):
         with self.assertRaises(app.Problem):self.store.run(MARKETER,cid,'run2')
 
     def test_send_idempotent(self):
-        cid=self.campaign();first=self.store.send(MARKETER,cid,'C001','key');second=self.store.send(MARKETER,cid,'C001','key');self.assertEqual(first['log_id'],second['log_id'])
+        cid=self.processing(self.campaign());first=self.store.send(MARKETER,cid,'C001','key');second=self.store.send(MARKETER,cid,'C001','key');self.assertEqual(first['log_id'],second['log_id'])
 
     def test_request_key_cannot_change_payload(self):
-        cid=self.campaign();self.store.send(MARKETER,cid,'C001','key')
+        cid=self.processing(self.campaign());self.store.send(MARKETER,cid,'C001','key')
         with self.assertRaises(app.Problem):self.store.send(MARKETER,cid,'C002','key')
 
     def test_revoked_consent_blocks_retry_but_not_history(self):
-        cid=self.campaign();self.store.send(MARKETER,cid,'C001','key');self.store.consent(MARKETER,'C001',False)
+        cid=self.processing(self.campaign());self.store.send(MARKETER,cid,'C001','key');self.store.consent(MARKETER,'C001',False)
         with self.assertRaises(app.Problem):self.store.send(MARKETER,cid,'C001','key-new')
         self.assertEqual(self.store.send(MARKETER,cid,'C001','key')['status'],'sent');self.assertEqual(len(self.store.state()['delivery_log']),1)
 
     def test_segment_blocks_individual_send(self):
-        cid=self.campaign('different')
+        cid=self.processing(self.campaign('different'))
         with self.assertRaises(app.Problem):self.store.send(MARKETER,cid,'C001','key')
 
     def test_last_attempt_does_not_double_kpi(self):
-        cid=self.campaign();self.store.send(MARKETER,cid,'C001','first');self.store.send(MARKETER,cid,'C001','second');self.assertEqual(self.store.state()['campaigns'][0]['sent'],1)
+        cid=self.processing(self.campaign());self.store.send(MARKETER,cid,'C001','first');self.store.send(MARKETER,cid,'C001','second');self.assertEqual(self.store.state()['campaigns'][0]['sent'],1)
 
-    def test_no_outcomes_returns_null_rate(self):self.assertIsNone(self.store.state()['campaigns'][0]['success_rate'] if self.campaign() else 0)
+    def test_no_outcomes_returns_null_rate(self):
+        cid=self.campaign();camp=next(c for c in self.store.state()['campaigns'] if c['camp_id']==cid);self.assertIsNone(camp['success_rate'])
 
     def test_concurrent_duplicate_requests_create_one_attempt(self):
-        cid=self.campaign()
+        cid=self.processing(self.campaign())
         with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:results=list(pool.map(lambda _:self.store.send(MARKETER,cid,'C001','concurrent'),range(5)))
         self.assertEqual(len({r['log_id'] for r in results}),1);self.assertEqual(len(self.store.state()['delivery_log']),1)
 
