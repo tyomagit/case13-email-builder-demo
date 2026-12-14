@@ -1,0 +1,473 @@
+{
+ "env": {
+  "started_msk": "2026-12-14T22:42:44+03:00",
+  "sha": "abbd9338b10ef05b3e960864cf9c02361920c4d5",
+  "branch": "work/p4-docs-qa",
+  "python": "3.13.18",
+  "sqlite": "3.53.1",
+  "os": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "db": "новая временная БД (--db во временном каталоге)",
+  "port": 8843,
+  "browser": "chrome 158.0.8127.107 (headless)",
+  "finished_msk": "2026-12-14T22:43:25+03:00",
+  "console_errors": [
+   "error: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "error: Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+   "error: Failed to load resource: the server responded with a status of 400 (Bad Request)",
+   "error: Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ]
+ },
+ "checks": [
+  {
+   "id": "A-00",
+   "req": "F-28/NFR-03",
+   "scenario": "Режим сервера",
+   "expected": "real_email=false",
+   "actual": "{'status': 'ok', 'mode': 'local-demo', 'real_email': False}",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-01",
+   "req": "DR-02",
+   "scenario": "Начальная БД",
+   "expected": "101 клиент, 100 согласий, 3 шаблона, 0 кампаний",
+   "actual": "101 клиентов, 100 согласий, 3 шаблона, 0 кампаний",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-02",
+   "req": "F-22",
+   "scenario": "Вход маркетологом",
+   "expected": "Рабочее место, роль «Маркетолог»",
+   "actual": "Маркетолог",
+   "status": "OK",
+   "evidence": "screens/01-login.png"
+  },
+  {
+   "id": "A-03",
+   "req": "F-19/NFR-06",
+   "scenario": "Аналитика без кампаний",
+   "expected": "«Нет данных» и подсказка вместо графика",
+   "actual": "Доля успехаНет данных | Запустите первую кампанию, чтобы увидеть исходы.",
+   "status": "OK",
+   "evidence": "screens/02-analytics-empty.png"
+  },
+  {
+   "id": "A-04",
+   "req": "F-18",
+   "scenario": "Новый шаблон создаёт черновик",
+   "expected": "Запись с created_at, ready_at пуст",
+   "actual": "f5b17009, created_at=2026-12-14T19:42:46.911682+00:00, ready_at=None",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-05",
+   "req": "F-01/F-03/F-04",
+   "scenario": "Предпросмотр до сохранения",
+   "expected": "Заголовок по центру, цвет #a5363c, 32px; текст; изображение; кнопка",
+   "actual": "{'h2': 'Заголовок письма', 'h2_style': 'padding: 12px 24px; color: rgb(165, 54, 60); text-align: center; font-size: 32px;', 'p': 'Текст письма для проверки P4.', 'img': 1, 'button': 'Узнать больше'}",
+   "status": "OK",
+   "evidence": "screens/03-editor-four-blocks.png"
+  },
+  {
+   "id": "A-06",
+   "req": "F-01/F-05",
+   "scenario": "Сохранение готового письма",
+   "expected": "Типы heading,text,image,button; ready_at задан",
+   "actual": "['heading', 'text', 'image', 'button']; ready_at=2026-12-14T19:42:48.207210+00:00",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-07",
+   "req": "F-03/F-05",
+   "scenario": "Сохранённый HTML содержит оформление",
+   "expected": "text-align:center, 32px, #a5363c, <img>, <a href>",
+   "actual": "совпадает",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-08",
+   "req": "F-04/РК-01",
+   "scenario": "Цвет кнопки: предпросмотр vs сохранённый HTML",
+   "expected": "Один цвет в предпросмотре и в HTML (РК-01: один генератор)",
+   "actual": "предпросмотр rgb(34, 117, 99) (#227563), в сохранённом HTML #187b69=True",
+   "status": "FAIL",
+   "evidence": "screens/03-editor-four-blocks.png"
+  },
+  {
+   "id": "A-09",
+   "req": "F-02",
+   "scenario": "Переставить ↓, добавить и удалить блок, сохранить",
+   "expected": "Порядок text,heading,image,button; 5→4 блока",
+   "actual": "['text', 'heading', 'image', 'button']; блоков 5→4",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-10",
+   "req": "F-06/F-18",
+   "scenario": "Повторное сохранение",
+   "expected": "ready_at не меняется, updated_at растёт",
+   "actual": "ready_at 2026-12-14T19:42:48.207210+00:00→2026-12-14T19:42:48.207210+00:00; updated_at 2026-12-14T19:42:48.207210+00:00→2026-12-14T19:42:48.559891+00:00",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-11",
+   "req": "F-06",
+   "scenario": "Аудит сохранений шаблона",
+   "expected": "≥3 записи save_template от marketer",
+   "actual": "4 записей, логины ['marketer']",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-12",
+   "req": "F-05",
+   "scenario": "Повторное открытие после перезагрузки страницы",
+   "expected": "4 блока, center, 32, «Готов»",
+   "actual": "{'blocks': 4, 'name': 'Приёмка P4 — четыре блока', 'align': 'center', 'size': '32', 'ready': True}",
+   "status": "OK",
+   "evidence": "screens/04-editor-reopened.png"
+  },
+  {
+   "id": "A-13",
+   "req": "F-07/F-08",
+   "scenario": "Импорт clients.csv",
+   "expected": "Принято 101, ошибок 0",
+   "actual": "Принято: 101 Ошибки: 0 ",
+   "status": "OK",
+   "evidence": "screens/05-import-csv.png"
+  },
+  {
+   "id": "A-14",
+   "req": "NFR-02",
+   "scenario": "Повторный импорт clients.csv",
+   "expected": "Клиентов по-прежнему 101",
+   "actual": "Принято: 101; клиентов 101",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-15",
+   "req": "F-07",
+   "scenario": "Импорт clients.json после CSV",
+   "expected": "Те же 101 запись (кроме updated_at)",
+   "actual": "Принято: 101; совпадение True",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-16",
+   "req": "F-08/NFR-06",
+   "scenario": "Ошибочный импорт bad_email.csv",
+   "expected": "Принято 0; «Строка 1: Неверный e-mail»; BAD не записан",
+   "actual": "Принято: 0 | Ошибки: 1 | Строка 1: Неверный e-mail",
+   "status": "OK",
+   "evidence": "screens/06-import-bad-email.png"
+  },
+  {
+   "id": "A-17",
+   "req": "F-08",
+   "scenario": "Дубли client_id в одном файле",
+   "expected": "Обе строки DUP отклонены",
+   "actual": "Принято: 0 | Ошибки: 2 | Строка 1: Повтор client_id внутри файла | Строка 2: Повтор client_id внутри файла",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-18",
+   "req": "F-08/NFR-06",
+   "scenario": "Повреждённый JSON",
+   "expected": "Сообщение об ошибке, данные не меняются",
+   "actual": "Не удалось разобрать файл; клиентов 101",
+   "status": "OK",
+   "evidence": "screens/07-import-broken-json.png"
+  },
+  {
+   "id": "A-19",
+   "req": "F-08/F-09",
+   "scenario": "Смешанный файл: consent=yes и consent=false",
+   "expected": "yes отклонено; false сохранён без согласия",
+   "actual": "Принято: 1 | Ошибки: 1 | Строка 1: consent_flag: только true или false",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-20",
+   "req": "F-19/T-F-19",
+   "scenario": "Запуск мока по сегменту demo",
+   "expected": "99 sent, 1 failed, 0 queued, 99%, finished",
+   "actual": "finished, 99/1/0, rate=0.99; строка UI: 4cead897 f5b17009 / demo finished 99 / 1 99.0% Завершена",
+   "status": "OK",
+   "evidence": "screens/08-campaign-99-1.png"
+  },
+  {
+   "id": "A-21",
+   "req": "F-09",
+   "scenario": "Отбор адресатов",
+   "expected": "C101 (нет согласия) и P4B (consent=false) не попали в журнал; 100 попыток",
+   "actual": "попыток 100; C101 в журнале=False; P4B=False",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-22",
+   "req": "F-12/F-13/DR-02",
+   "scenario": "Сверка исходов с эталоном mock_expected.csv",
+   "expected": "100 совпадений; C100 failed с причиной",
+   "actual": "совпало 100/100; C100: failed, Учебный отказ C100",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-23",
+   "req": "F-14/T-F-14",
+   "scenario": "Повтор запуска с тем же ключом",
+   "expected": "replayed=true, попыток по-прежнему 100",
+   "actual": "200 {'camp_id': '4cead897cc6e44f68a2e2e83f023787a', 'replayed': True}; попыток 100",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-24",
+   "req": "F-11",
+   "scenario": "Повторный запуск завершённой кампании с новым ключом",
+   "expected": "409, «Кампания уже обработана»",
+   "actual": "409 {'error': 'Кампания уже обработана'}",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-25",
+   "req": "F-12/F-14",
+   "scenario": "POST /mail/send с прежним request_id",
+   "expected": "Тот же log_id, новой попытки нет",
+   "actual": "200 log_id=1 (было 1)",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-26",
+   "req": "F-14",
+   "scenario": "Тот же request_id с другим client_id",
+   "expected": "409 конфликт",
+   "actual": "409 {'error': 'Ключ уже использован для другого запроса'}",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-27",
+   "req": "F-16",
+   "scenario": "Отзыв согласия C001 в интерфейсе",
+   "expected": "consent=0; прежняя запись журнала sent сохранена",
+   "actual": "consent=0; история [(1, 'sent')]",
+   "status": "OK",
+   "evidence": "screens/09-consent-revoked.png"
+  },
+  {
+   "id": "A-28",
+   "req": "F-16",
+   "scenario": "Новая попытка после отзыва",
+   "expected": "403, новой записи нет",
+   "actual": "403 {'error': 'Нет согласия или клиент вне сегмента'}",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-29",
+   "req": "F-16/F-19",
+   "scenario": "Новая кампания после отзыва",
+   "expected": "98 sent, 1 failed; C001 не включён",
+   "actual": "98/1, rate=0.9899; C001 в журнале=False",
+   "status": "OK",
+   "evidence": "screens/10-campaign-after-revoke.png"
+  },
+  {
+   "id": "A-30",
+   "req": "F-17/F-19",
+   "scenario": "Веб-сводка KPI",
+   "expected": "Кампании 2, sent 197, failed 2, 99.0%",
+   "actual": "['Кампании2', 'Успешные исходы197', 'Учебные отказы2', 'Доля успеха99.0%']",
+   "status": "OK",
+   "evidence": "screens/11-analytics.png"
+  },
+  {
+   "id": "A-31",
+   "req": "F-20",
+   "scenario": "Скачать KPI ↓ из интерфейса",
+   "expected": "UTF-8 BOM, 2 строки, 99/1 и 98/1",
+   "actual": "[('99', '1', '0', '0.99'), ('98', '1', '0', '0.98989898989899')]",
+   "status": "OK",
+   "evidence": "csv/kpi-ui-download.csv"
+  },
+  {
+   "id": "A-32",
+   "req": "F-20",
+   "scenario": "Выгрузка журнала log.csv",
+   "expected": "Заголовок camp_id,client_id,status,ts,error,request_id; 199 строк",
+   "actual": "camp_id,client_id,status,ts,error,request_id; строк 199",
+   "status": "OK",
+   "evidence": "csv/log.csv"
+  },
+  {
+   "id": "A-33",
+   "req": "F-18/F-21",
+   "scenario": "templates.csv для 1С",
+   "expected": "Строка шаблона с created_at, ready_at, minutes",
+   "actual": "{'created_at': '2026-12-14T19:42:46.911682+00:00', 'ready_at': '2026-12-14T19:42:48.207210+00:00', 'minutes': '0.021583735942840576'}",
+   "status": "OK",
+   "evidence": "csv/templates.csv"
+  },
+  {
+   "id": "A-34",
+   "req": "F-13/F-17",
+   "scenario": "Журнал и аудит",
+   "expected": "Причина отказа C100; аудит import/save/create/run/consent",
+   "actual": "причина видна=True; ['create_campaign', 'import_clients', 'mock_send', 'run_campaign', 'save_template', 'update_consent']",
+   "status": "OK",
+   "evidence": "screens/12-journal.png"
+  },
+  {
+   "id": "A-35",
+   "req": "F-22",
+   "scenario": "Аналитик в интерфейсе",
+   "expected": "Открывается аналитика; кнопки изменения недоступны",
+   "actual": "аналитика=True; кнопок клиентов отключено 103/103; конструктор отключён=True",
+   "status": "OK",
+   "evidence": "screens/13-analyst-analytics.png, screens/14-analyst-readonly.png"
+  },
+  {
+   "id": "A-36",
+   "req": "F-22",
+   "scenario": "Аналитик через API",
+   "expected": "Все POST изменения → 403; чтение CSV → 200",
+   "actual": "{'/api/campaigns': 403, '/api/consent': 403, '/api/import': 403, '/api/templates': 403, '/api/run': 403}; kpi.csv 200",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-37",
+   "req": "NFR-03",
+   "scenario": "Без входа",
+   "expected": "/api/state → 401",
+   "actual": "401",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-38",
+   "req": "NFR-03",
+   "scenario": "POST без CSRF-токена",
+   "expected": "403",
+   "actual": "403",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-39",
+   "req": "NFR-03",
+   "scenario": "POST с чужим Origin",
+   "expected": "403",
+   "actual": "403",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-40",
+   "req": "NFR-03",
+   "scenario": "Чужой заголовок Host",
+   "expected": "403",
+   "actual": "403",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-41",
+   "req": "NFR-03",
+   "scenario": "Скрипт в тексте блока",
+   "expected": "Сохраняется экранированным",
+   "actual": "True",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-42",
+   "req": "NFR-03",
+   "scenario": "Ссылка javascript:",
+   "expected": "400",
+   "actual": "400 {'error': 'Ссылка должна начинаться с http:// или https://'}",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-43",
+   "req": "F-02",
+   "scenario": "Шаблон без блоков",
+   "expected": "400",
+   "actual": "400 {'error': 'Добавьте от 1 до 100 блоков'}",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-44",
+   "req": "F-10",
+   "scenario": "Кампания на отсутствующий шаблон T999 (как в missing_template.csv)",
+   "expected": "400 «Шаблон не найден»",
+   "actual": "400 {'error': 'Шаблон не найден'}",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-45",
+   "req": "F-10/NFR-06",
+   "scenario": "Пустой сегмент",
+   "expected": "400, кампания остаётся draft",
+   "actual": "400 {'error': 'В сегменте нет клиентов с согласием'}; статус draft",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-46",
+   "req": "NFR-03",
+   "scenario": "Формула в текстовом поле CSV",
+   "expected": "Экспорт с префиксом ' (=1+1 → '=1+1)",
+   "actual": "'=1+1",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-47",
+   "req": "NFR-01",
+   "scenario": "5 запусков по 100 адресатов: время ответа /api/run",
+   "expected": "≤ 3 с каждый",
+   "actual": "[0.005, 0.005, 0.005, 0.006, 0.006] с; адресатов [100, 100, 100, 100, 100]",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-48",
+   "req": "NFR-06",
+   "scenario": "БД недоступна (эксклюзивная блокировка)",
+   "expected": "Понятная ошибка, данные не изменены",
+   "actual": "запись: 400 {'error': 'Некорректный запрос или ошибка базы данных'}; чтение: 500 {'error': 'Не удалось прочитать данные'}; ожидание 30.1 с; C002 consent=1",
+   "status": "OK",
+   "evidence": ""
+  },
+  {
+   "id": "A-49",
+   "req": "F-05",
+   "scenario": "Перезапуск сервера с той же БД",
+   "expected": "Шаблон и кампании сохранились",
+   "actual": "шаблон есть=True; кампаний 9",
+   "status": "OK",
+   "evidence": ""
+  }
+ ]
+}

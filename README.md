@@ -61,6 +61,7 @@ python3 -m unittest discover -s tests -v
 - [Команда и RACI](TEAM.md), [DoR/DoD](CONTRIBUTING.md), [контракт API v1.1](docs/integration/api-contract.md).
 - [Карточка](docs/01-charter.md), [требования](docs/02-requirements.md), [архитектура](docs/03-architecture.md), [план](docs/04-progress.md).
 - [Фактические проверки](docs/06-verification.md), [ревью](docs/review.md), [подтверждение стека](docs/stack-confirmation.md), [backend-проверки P2](docs/verification/backend/README.md).
+- [Материалы P4 — Настя, архив 14.12.2026](docs/team/P4-2026-12-14/README.md): её документация/схемы/протоколы на базе `abbd933`; финальные проверки — выше, в 06 и acceptance.
 - [Сценарий демонстрации](docs/defense/demo-scenario.md), [видео и монтаж](docs/defense/video/README.md), [1С-клип](docs/defense/video/1c/README.md), [оформление защиты](docs/mirea-format.md).
 - Материалы для показа: [финальная презентация PPTX](docs/defense/final/Защита_Кейс_13_Финальная.pptx) / [PDF](docs/defense/final/Защита_Кейс_13_Финальная.pdf), [заметки](docs/defense/final/presentation-notes.md), [demo.mp4](docs/defense/video/demo.mp4), [QR](docs/defense/qr-gitverse.png). [Пояснительная записка PDF](docs/defense/Пояснительная_записка_Кейс_13.pdf) — историческая версия 01.12.2026; актуальное состояние — `docs/06-verification.md` и `docs/defense/acceptance.md`.
 

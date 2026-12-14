@@ -1,0 +1,56 @@
+@startuml uml-usecase
+skinparam defaultFontName "DejaVu Sans"
+skinparam dpi 150
+skinparam shadowing false
+skinparam legendBackgroundColor #FFFFFF
+skinparam legendBorderColor #BBBBBB
+skinparam legendFontSize 11
+skinparam usecase {
+  BackgroundColor #DCEBFA
+  BorderColor #1168BD
+}
+left to right direction
+title UML · варианты использования прототипа и их статус (abbd933, сверка P4 14.12.2026)
+
+actor "Маркетолог" as M
+actor "Администратор (демо)" as AD
+actor "Аналитик" as A
+actor "1С (по данным P1)" as C #FFF4E5
+AD -|> M
+
+rectangle "Конструктор писем — прототип" {
+  usecase "UC-1 Собрать и сохранить письмо\n(4 блока, оформление, предпросмотр)" as UC1
+  usecase "UC-2 Импортировать клиентов\nCSV/JSON с протоколом ошибок" as UC2
+  usecase "UC-3 Запустить учебную кампанию\n(имитация, повтор ключа)" as UC3
+  usecase "UC-4 Просмотреть журнал\nи выгрузить CSV" as UC4
+  usecase "Отозвать / вернуть согласие" as UC6
+  usecase "Смотреть KPI только на чтение\n(веб-сводка)" as UC7
+  usecase "Дублировать шаблон (F-24)" as UC8 #F2F2F2
+  usecase "Запуск по расписанию,\nавтоповторы (F-25, F-15)" as UC9 #F2F2F2
+  usecase "Администрирование, очистка\nданных (F-22, часть)" as UC10 #F2F2F2
+}
+usecase "UC-5 Обновить графики в 1С\nиз kpi.csv и templates.csv" as UC5 #FFF4E5
+
+M --> UC1
+M --> UC2
+M --> UC3
+M --> UC4
+M --> UC6
+A --> UC7
+A --> UC4
+A --> UC5
+UC5 --> C
+UC3 ..> UC1 : <<include>>\nготовый шаблон
+UC3 ..> UC2 : <<include>>\nклиенты сегмента
+M ..> UC8
+M ..> UC9
+AD ..> UC10
+
+legend right
+|= Цвет |= Статус |
+|<#DCEBFA> | реализовано, проверено P4 14.12.2026 |
+|<#FFF4E5> | по данным P1 (ветка work/p1-1c), P4 не воспроизводила |
+|<#F2F2F2> | не реализовано (план / Should) |
+endlegend
+footer Исходник: docs/diagrams/uml-usecase.puml · UC — по docs/02-requirements.md · P4, 14.12.2026
+@enduml

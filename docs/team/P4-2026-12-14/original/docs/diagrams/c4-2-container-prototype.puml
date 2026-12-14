@@ -1,0 +1,31 @@
+@startuml c4-2-container-prototype
+!include <C4/C4_Container>
+!include _style.iuml
+title C4 · Уровень 2 · Контейнеры — прототип (фактический код abbd933)
+
+Person(marketer, "Маркетолог / Администратор (демо)", "Пишет данные через интерфейс")
+Person(analyst, "Аналитик", "Только чтение")
+
+System_Boundary(proto, "Конструктор писем — прототип: процесс python3 app.py, 127.0.0.1:8843") {
+  Container(spa, "Веб-интерфейс", "HTML, CSS, JavaScript без фреймворков", "web/index.html, app.js, style.css: конструктор, клиенты, кампании, аналитика, журнал; предпросмотр в iframe sandbox")
+  Container(api, "HTTP-сервер и API", "Python 3.11+, стандартная библиотека: http.server, sqlite3", "app.py: статика, /api/*, POST /mail/send (имитация), CSV-выгрузки; сессии, CSRF, роли")
+  ContainerDb(db, "База данных SQLite", "SQLite 3, файл var/demo.sqlite (путь --db)", "7 таблиц + 2 представления; файл исключён из Git")
+}
+System_Ext(onec, "1С:Предприятие 8.3 — обработка АналитикаРассылок.epf", "Импорт CSV, диаграммы, фильтр по кампании", $tags="p1")
+
+Rel(marketer, spa, "Импорт, шаблоны, кампании, согласия", "браузер")
+Rel(analyst, spa, "Аналитика, журнал", "браузер")
+Rel(spa, api, "Вызовы API", "JSON; cookie session + X-CSRF-Token")
+Rel(api, db, "Чтение и запись в транзакциях", "sqlite3, BEGIN IMMEDIATE")
+Rel(analyst, api, "Скачивает выгрузки", "GET /api/export/kpi.csv, templates.csv, log.csv")
+Rel(analyst, onec, "Загружает kpi.csv и templates.csv", "файлы CSV, UTF-8 BOM", $tags="csv")
+
+legend right
+|= Обозначение |= Значение |
+|<#08427B>      | Роль пользователя |
+|<#438DD5>      | Контейнер прототипа; проверен P4 14.12.2026 на abbd933 |
+|<#FFF4E5>      | По данным P1: ветка work/p1-1c, не слита; P4 не воспроизводила |
+| <color:#C26A00>— — —</color> | Ручная передача CSV-файлов (резервный путь ADR-001) |
+endlegend
+footer Исходник: docs/diagrams/c4-2-container-prototype.puml · P4, 14.12.2026
+@enduml

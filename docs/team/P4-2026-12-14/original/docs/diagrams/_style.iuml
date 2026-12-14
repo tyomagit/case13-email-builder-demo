@@ -1,0 +1,17 @@
+' Общий стиль диаграмм кейса 13 (P4, 14.12.2026). Подключается: !include _style.iuml
+skinparam defaultFontName "DejaVu Sans"
+skinparam dpi 150
+skinparam wrapWidth 260
+skinparam maxMessageSize 220
+skinparam legendBackgroundColor #FFFFFF
+skinparam legendBorderColor #BBBBBB
+skinparam legendFontSize 11
+' Статусы элементов — одинаковые цвета на всех C4-схемах
+AddElementTag("p1", $bgColor="#FFF4E5", $fontColor="#7A3E00", $borderColor="#C26A00")
+AddElementTag("planned", $bgColor="#F2F2F2", $fontColor="#555555", $borderColor="#9A9A9A")
+AddElementTag("outofscope", $bgColor="#FFFFFF", $fontColor="#8A8A8A", $borderColor="#BBBBBB")
+AddRelTag("csv", $textColor="#A35400", $lineColor="#C26A00", $lineStyle=DashedLine())
+AddRelTag("planned", $textColor="#777777", $lineColor="#9A9A9A", $lineStyle=DottedLine())
+skinparam LegendFontColor #222222
+skinparam LegendFontName "DejaVu Sans"
+HIDE_STEREOTYPE()

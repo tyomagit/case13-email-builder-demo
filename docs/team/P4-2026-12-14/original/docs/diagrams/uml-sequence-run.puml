@@ -1,0 +1,47 @@
+@startuml uml-sequence-run
+skinparam defaultFontName "DejaVu Sans"
+skinparam dpi 150
+skinparam shadowing false
+skinparam sequenceMessageAlign left
+skinparam maxMessageSize 260
+title UML · последовательность «Запустить мок» (web/app.js → app.py → SQLite, abbd933)
+
+actor "Маркетолог" as M
+participant "Веб-интерфейс\nweb/app.js" as W
+participant "Handler\n(маршрутизатор)" as H
+participant "Store.run" as R
+participant "Store._send\n(имитация)" as S
+database "SQLite\nvar/demo.sqlite" as DB
+
+M -> W : «Запустить мок»
+W -> H : POST /api/run {camp_id, request_id = crypto.randomUUID()}\nCookie session, X-CSRF-Token
+H -> H : Host, Origin, JSON, сессия, CSRF
+H -> R : run(actor, camp_id, request_id)
+R -> R : allow(): только marketer/admin, иначе 403
+R -> DB : BEGIN IMMEDIATE; SELECT campaign
+alt status = finished и run_id = request_id
+  R --> H : {replayed: true} — новых попыток нет
+else status ≠ draft или ключ занят
+  R --> H : 409 «Кампания уже обработана» / «Ключ запуска занят»
+else draft
+  R -> DB : SELECT клиентов segment = ? AND consent_flag = 1
+  alt нет адресатов
+    R --> H : 400 «В сегменте нет клиентов с согласием» (draft сохраняется)
+  else есть адресаты
+    R -> DB : UPDATE status = processing, run_id
+    loop каждый адресат
+      R -> S : _send(camp_id, client_id, run_id:client_id)
+      S -> DB : проверить request_id, согласие, сегмент
+      S -> DB : INSERT delivery_log (C100 → failed, иначе sent)
+    end
+    R -> DB : UPDATE status = finished; INSERT audit_log; COMMIT
+    R --> H : {replayed: false}
+  end
+end
+H --> W : JSON
+W -> H : GET /api/state
+H --> W : кампании с sent / failed / queued / success_rate
+W --> M : «Учебная кампания завершена. Реальные письма не отправлялись.»
+note over S : Сети, SMTP и случайности нет — исход задан правилом в коде
+footer Исходник: docs/diagrams/uml-sequence-run.puml · проверено прогоном A-20…A-26 (docs/verification/acceptance) · P4, 14.12.2026
+@enduml
