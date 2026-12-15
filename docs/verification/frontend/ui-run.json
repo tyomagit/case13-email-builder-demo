@@ -1,0 +1,529 @@
+{
+  "startedAt": "2026-12-14T19:25:02.015Z",
+  "base": "http://127.0.0.1:8863",
+  "browser": "chrome",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "node": "v26.10.0",
+  "playwright": "1.66.0",
+  "checks": [
+    {
+      "name": "login screen shown",
+      "ok": true,
+      "detail": "Письма, собранныепо вашим правилам."
+    },
+    {
+      "name": "marketer logged in",
+      "ok": true,
+      "detail": "Маркетолог"
+    },
+    {
+      "name": "mode banner explains imitation",
+      "ok": true,
+      "detail": "Демо-режим: все отправки имитируются. Данные сохраняются в локальной базе."
+    },
+    {
+      "name": "clean DB: 101 clients",
+      "ok": true,
+      "detail": 101
+    },
+    {
+      "name": "clean DB: 3 seed templates",
+      "ok": true,
+      "detail": 3
+    },
+    {
+      "name": "clean DB: no campaigns / no journal",
+      "ok": true,
+      "detail": {
+        "campaigns": 0,
+        "delivery_log": 0
+      }
+    },
+    {
+      "name": "4 blocks added",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "preview renders heading, text, local image, button",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "template saved with 4 blocks and ready_at",
+      "ok": true,
+      "detail": {
+        "types": [
+          "heading",
+          "text",
+          "image",
+          "button"
+        ],
+        "ready_at": true
+      }
+    },
+    {
+      "name": "heading style persisted (color #227563, size 32, center)",
+      "ok": true,
+      "detail": {
+        "color": "#227563",
+        "size": 32,
+        "align": "center"
+      }
+    },
+    {
+      "name": "image and button use local URLs",
+      "ok": true,
+      "detail": {
+        "image": "http://127.0.0.1:8863/illustration.svg",
+        "button": "http://127.0.0.1:8863/"
+      }
+    },
+    {
+      "name": "after reload template is restored and locked as ready",
+      "ok": true,
+      "detail": {
+        "name": "Письмо для защиты",
+        "count": "4 блока",
+        "readyChecked": true,
+        "readyDisabled": true
+      }
+    },
+    {
+      "name": "clients table shows 101 seeded clients",
+      "ok": true,
+      "detail": 101
+    },
+    {
+      "name": "clients.csv imported: 101 accepted, 0 errors",
+      "ok": true,
+      "detail": "Принято: 101\nОшибок: 0"
+    },
+    {
+      "name": "import toast reports 101 / no errors",
+      "ok": true,
+      "detail": "Импорт обработан: принято 101, ошибок нет."
+    },
+    {
+      "name": "bad_email.csv rejected: 0 accepted, 1 error, row 1 invalid e-mail",
+      "ok": true,
+      "detail": "Принято: 0\nОшибок: 1\nСтрока 1: Неверный e-mail"
+    },
+    {
+      "name": "bad_email.csv did not add a client; still 101 clients",
+      "ok": true,
+      "detail": 101
+    },
+    {
+      "name": "C101 has no consent; C100 has consent",
+      "ok": true,
+      "detail": {
+        "C101": 0
+      }
+    },
+    {
+      "name": "segment hint: 100 with consent, 1 without",
+      "ok": true,
+      "detail": "В сегменте «demo»: 100 с согласием, 1 без согласия."
+    },
+    {
+      "name": "draft campaign shows 0 / 0 / 0 and no data",
+      "ok": true,
+      "detail": "КампанияШаблон / сегментСтатусSent / failed / queuedДоля успехаДействие6a33a1c9Письмо для защиты / demodraft0 / 0 / 0Нет данныхЗапустить мок"
+    },
+    {
+      "name": "campaign created for the saved template and demo segment",
+      "ok": true,
+      "detail": {
+        "camp_id": "6a33a1c98fa04a7b8e6da1907df906aa",
+        "tpl_id": "d767bf69320b4b8f8dc3c912213db813",
+        "segment": "demo",
+        "status": "draft"
+      }
+    },
+    {
+      "name": "run dialog: 100 recipients",
+      "ok": true,
+      "detail": {
+        "lead": "Будет обработано адресатов: 100. Реальные письма не отправляются.",
+        "rows": 100
+      }
+    },
+    {
+      "name": "run dialog warns about fixture failure C100",
+      "ok": true,
+      "detail": "Учебная фикстура: C100 завершится отказом, остальные адресаты — sent. Реальные письма не отправляются."
+    },
+    {
+      "name": "run dialog marks C100 as training failure and lists e-mail",
+      "ok": true,
+      "detail": {
+        "c100Marked": true
+      }
+    },
+    {
+      "name": "campaign finished: 99 sent / 1 failed / 0 queued / 99.0%",
+      "ok": true,
+      "detail": {
+        "status": "finished",
+        "sent": 99,
+        "failed": 1,
+        "queued": 0,
+        "success_rate": 0.99
+      }
+    },
+    {
+      "name": "campaign row shows finished / 99 / 1 / 0 / 99.0%",
+      "ok": true,
+      "detail": "КампанияШаблон / сегментСтатусSent / failed / queuedДоля успехаДействие6a33a1c9Письмо для защиты / demofinished99 / 1 / 099.0%Запуск выполнен"
+    },
+    {
+      "name": "run toast reports 99 sent / 1 failed / 0 queued / 99.0%",
+      "ok": true,
+      "detail": "Кампания завершена: 99 sent, 1 failed, 0 queued, доля успеха 99.0%."
+    },
+    {
+      "name": "journal has 100 delivery records",
+      "ok": true,
+      "detail": 100
+    },
+    {
+      "name": "journal counters: all 100, sent 99, failed 1",
+      "ok": true,
+      "detail": {
+        "all": "100",
+        "sent": "99",
+        "failed": "1",
+        "rows": 100
+      }
+    },
+    {
+      "name": "failed filter: one row C100 with training refusal",
+      "ok": true,
+      "detail": "6a33a1c9C100failed14.12.2026, 22:25:06Учебный отказ C100c1470798-53d7-4e13-8b43-398b9cc6a468:C100"
+    },
+    {
+      "name": "delivery-log.csv downloaded via UI",
+      "ok": true,
+      "detail": {
+        "suggested": "delivery-log.csv",
+        "lines": 101,
+        "header": "camp_id,client_id,status,ts,error,request_id",
+        "bom": true
+      }
+    },
+    {
+      "name": "delivery-log.csv: header + 100 rows, 99 sent / 1 failed, UTF-8 BOM",
+      "ok": true,
+      "detail": {
+        "sent": 99,
+        "failed": 1
+      }
+    },
+    {
+      "name": "analytics KPI: 99.0%, 99 successes, 1 training refusal",
+      "ok": true,
+      "detail": "Кампании1Успешные исходы99Учебные отказы1Доля успеха99.0%"
+    },
+    {
+      "name": "kpi.csv downloaded via UI: 1 campaign row, 99 / 1 / 0 / 0.99",
+      "ok": true,
+      "detail": {
+        "header": "camp_id,segment,sent,failed,queued,success_rate",
+        "row": "6a33a1c98fa04a7b8e6da1907df906aa,demo,99,1,0,0.99",
+        "bom": true
+      }
+    },
+    {
+      "name": "templates.csv downloaded via UI: header + template rows incl. \"Письмо для защиты\" with minutes",
+      "ok": true,
+      "detail": {
+        "header": "tpl_id,name,created_at,ready_at,minutes",
+        "rows": 4,
+        "defenseRow": [
+          "d767bf69320b4b8f8dc3c912213db813",
+          "Письмо для защиты",
+          "2026-12-14T19:25:03.045309+00:00",
+          "2026-12-14T19:25:03.825832+00:00",
+          "0.013016760349273682"
+        ]
+      }
+    },
+    {
+      "name": "templates.csv minutes equals ready_at - created_at for the defense template",
+      "ok": true,
+      "detail": {
+        "created": "2026-12-14T19:25:03.045309+00:00",
+        "ready": "2026-12-14T19:25:03.825832+00:00",
+        "minutes": "0.013016760349273682"
+      }
+    },
+    {
+      "name": "analyst lands on analytics; banner says read-only",
+      "ok": true,
+      "detail": {
+        "identity": "Аналитик",
+        "banner": "Демо-режим: отправки имитируются. Роль «Аналитик»: только просмотр, изменение данных недоступно.",
+        "editorTitle": "Просмотр шаблона"
+      }
+    },
+    {
+      "name": "analyst sees campaign KPI 99.0%",
+      "ok": true,
+      "detail": "Кампании1Успешные исходы99Учебные отказы1Доля успеха99.0%"
+    },
+    {
+      "name": "analyst editor: no new/save/add controls, fields disabled, template visible",
+      "ok": true,
+      "detail": {
+        "newTemplateVisible": false,
+        "saveVisible": false,
+        "addButtons": 0,
+        "nameDisabled": true,
+        "blockControlsDisabled": true,
+        "blockCount": "4 блока",
+        "blocks": [
+          "Письмо, собранное по правилам",
+          "Учебная рассылка команды кейса 13. Четыре блока, предпросмотр и сохранение.",
+          "Иллюстрация письма",
+          "Открыть демо"
+        ]
+      }
+    },
+    {
+      "name": "analyst clients: no import, no action column/buttons, 101 rows",
+      "ok": true,
+      "detail": {
+        "importVisible": false,
+        "actionHeader": false,
+        "consentButtons": 0,
+        "rows": 101
+      }
+    },
+    {
+      "name": "analyst campaigns: no create form/action column/run buttons; finished 99/1/0",
+      "ok": true,
+      "detail": {
+        "createVisible": false,
+        "actionHeader": false,
+        "runButtons": 0,
+        "rowText": "КампанияШаблон / сегментСтатусSent / failed / queuedДоля успеха6a33a1c9Письмо для защиты / demofinished99 / 1 / 099.0%"
+      }
+    },
+    {
+      "name": "analyst journal: 100 rows, filters and CSV available, no write controls",
+      "ok": true,
+      "detail": {
+        "rows": 100,
+        "filters": 3,
+        "downloadVisible": true,
+        "counters": [
+          "100",
+          "99",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "server rejects analyst writes (403) for campaigns/import/templates/consent",
+      "ok": true,
+      "detail": {
+        "campaigns": {
+          "ok": false,
+          "status": 403,
+          "message": "Для этой роли доступно только чтение"
+        },
+        "import": {
+          "ok": false,
+          "status": 403,
+          "message": "Для этой роли доступно только чтение"
+        },
+        "templates": {
+          "ok": false,
+          "status": 403,
+          "message": "Для этой роли доступно только чтение"
+        },
+        "consent": {
+          "ok": false,
+          "status": 403,
+          "message": "Для этой роли доступно только чтение"
+        },
+        "exportKpi": {
+          "ok": true,
+          "status": 200
+        }
+      }
+    },
+    {
+      "name": "analyst can read CSV export (kpi.csv HTTP 200)",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "status": 200
+      }
+    },
+    {
+      "name": "analyst write attempts changed nothing (still 1 campaign, 101 clients, 4 templates)",
+      "ok": true,
+      "detail": {
+        "campaigns": 1,
+        "clients": 101,
+        "templates": 4,
+        "delivery_log": 100
+      }
+    },
+    {
+      "name": "no uncaught JS errors; console shows only expected 401 (pre-login /api/me) and 403 (analyst write probes)",
+      "ok": true,
+      "detail": {
+        "pageErrors": [],
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+          "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+          "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+          "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+          "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+        ]
+      }
+    },
+    {
+      "name": "screenshots captured",
+      "ok": true,
+      "detail": 17
+    }
+  ],
+  "screenshots": [
+    "docs/verification/frontend/screenshots/01-login.png",
+    "docs/verification/frontend/screenshots/02-editor-four-blocks.png",
+    "docs/verification/frontend/screenshots/03-template-saved.png",
+    "docs/verification/frontend/screenshots/04-template-reopened.png",
+    "docs/verification/frontend/screenshots/05-clients-import-ok.png",
+    "docs/verification/frontend/screenshots/06-clients-import-error.png",
+    "docs/verification/frontend/screenshots/07-campaign-draft.png",
+    "docs/verification/frontend/screenshots/08-run-confirmation.png",
+    "docs/verification/frontend/screenshots/09-campaign-finished.png",
+    "docs/verification/frontend/screenshots/10-journal-all.png",
+    "docs/verification/frontend/screenshots/11-journal-failed.png",
+    "docs/verification/frontend/screenshots/12-analytics-kpi.png",
+    "docs/verification/frontend/screenshots/13-analyst-analytics.png",
+    "docs/verification/frontend/screenshots/14-analyst-editor-readonly.png",
+    "docs/verification/frontend/screenshots/15-analyst-clients-readonly.png",
+    "docs/verification/frontend/screenshots/16-analyst-campaigns-readonly.png",
+    "docs/verification/frontend/screenshots/17-analyst-journal.png"
+  ],
+  "downloads": {
+    "delivery-log.csv": {
+      "path": "docs/verification/frontend/artifacts/delivery-log.csv",
+      "suggested": "delivery-log.csv",
+      "bytes": 12081,
+      "sha256": "77e45f2be6fdb2e4e11075731486fbcb5e54716acbfac50a779df59c5297a1bf"
+    },
+    "kpi.csv": {
+      "path": "docs/verification/frontend/artifacts/kpi.csv",
+      "suggested": "kpi.csv",
+      "bytes": 103,
+      "sha256": "412359cbf1f827b15ea44a4156679f177df4ee6e5778113827440f23c9e1edb7"
+    },
+    "templates.csv": {
+      "path": "docs/verification/frontend/artifacts/templates.csv",
+      "suggested": "templates.csv",
+      "bytes": 387,
+      "sha256": "cff03e47ff4007758b5bac9b6a3120ac7fa189b22428c9fa8a7f97a341401ee3"
+    }
+  },
+  "states": {
+    "initial": {
+      "clients": 101,
+      "templates": 3,
+      "campaigns": 0,
+      "delivery_log": 0
+    },
+    "afterTemplateSave": {
+      "tpl_id": "d767bf69320b4b8f8dc3c912213db813",
+      "blocks": [
+        "heading",
+        "text",
+        "image",
+        "button"
+      ],
+      "ready_at": "2026-12-14T19:25:03.825832+00:00",
+      "heading": "Письмо, собранное по правилам",
+      "headingColor": "#227563",
+      "headingSize": 32,
+      "headingAlign": "center",
+      "buttonText": "Открыть демо",
+      "imageUrl": "http://127.0.0.1:8863/illustration.svg",
+      "buttonUrl": "http://127.0.0.1:8863/"
+    },
+    "campaignDraft": {
+      "camp_id": "6a33a1c98fa04a7b8e6da1907df906aa",
+      "tpl_id": "d767bf69320b4b8f8dc3c912213db813",
+      "segment": "demo",
+      "status": "draft"
+    },
+    "campaignFinished": {
+      "camp_id": "6a33a1c98fa04a7b8e6da1907df906aa",
+      "status": "finished",
+      "sent": 99,
+      "failed": 1,
+      "queued": 0,
+      "success_rate": 0.99,
+      "delivery_log": 100
+    },
+    "afterAll": {
+      "clients": 101,
+      "templates": 4,
+      "campaigns": 1,
+      "delivery_log": 100
+    }
+  },
+  "analystWriteProbe": {
+    "campaigns": {
+      "ok": false,
+      "status": 403,
+      "message": "Для этой роли доступно только чтение"
+    },
+    "import": {
+      "ok": false,
+      "status": 403,
+      "message": "Для этой роли доступно только чтение"
+    },
+    "templates": {
+      "ok": false,
+      "status": 403,
+      "message": "Для этой роли доступно только чтение"
+    },
+    "consent": {
+      "ok": false,
+      "status": 403,
+      "message": "Для этой роли доступно только чтение"
+    },
+    "exportKpi": {
+      "ok": true,
+      "status": 200
+    }
+  },
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+  ],
+  "pageErrors": [],
+  "kpiCsvRow": "6a33a1c98fa04a7b8e6da1907df906aa,demo,99,1,0,0.99",
+  "templatesCsvDefenseRow": [
+    "d767bf69320b4b8f8dc3c912213db813",
+    "Письмо для защиты",
+    "2026-12-14T19:25:03.045309+00:00",
+    "2026-12-14T19:25:03.825832+00:00",
+    "0.013016760349273682"
+  ],
+  "finishedAt": "2026-12-14T19:25:10.984Z",
+  "failures": 0,
+  "passed": 47,
+  "total": 47
+}

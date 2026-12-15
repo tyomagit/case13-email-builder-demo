@@ -1,0 +1,50 @@
+@startuml c4-3-component-api
+!include <C4/C4_Component>
+!include _style.iuml
+LAYOUT_LEFT_RIGHT()
+title C4 · Уровень 3 · Компоненты контейнера «HTTP-сервер и API» (app.py, abbd933)
+
+Container(spa, "Веб-интерфейс", "web/app.js", "Вызывает API; собственный предпросмотр письма")
+ContainerDb(db, "База данных SQLite", "var/demo.sqlite", "users, sessions, clients, templates, campaigns, delivery_log, audit_log; 2 VIEW")
+
+Container_Boundary(api, "HTTP-сервер и API — app.py") {
+  Component(router, "Маршрутизатор HTTP", "Handler.do_GET / do_POST", "Проверка Host и Origin, JSON до 1 МБ, раздача web/, коды 400/401/403/404/409")
+  Component(auth, "Вход, сессии и права", "Store.login, actor, allow; X-CSRF-Token", "PBKDF2, сессия 8 ч (cookie HttpOnly), запись только marketer/admin")
+  Component(imp, "Импорт клиентов", "Store.import_clients", "CSV/JSON до 10 000 строк: поля, e-mail, consent_flag, дубли; upsert по client_id")
+  Component(tpl, "Шаблоны и HTML", "Store.template, clean_blocks, render_html", "4 типа блоков, цвет/размер/выравнивание, http(s)-ссылки, экранирование; created_at, ready_at")
+  Component(camp, "Кампании и запуск", "Store.campaign, Store.run", "Отбор: сегмент + consent_flag=1; ключ run_id; draft → processing → finished")
+  Component(mock, "Имитация отправки", "Store._send, Store.send = POST /mail/send", "Идемпотентность request_id; C100 → failed, остальные → sent; без сети и SMTP")
+  Component(consent, "Согласия", "Store.consent", "Отзыв и возврат consent_flag; журнал не переписывается")
+  Component(kpi, "KPI и витрины", "Store.state + VIEW analytics_outcomes, analytics_templates", "Последний исход на адресата; success_rate = sent/(sent+failed); минуты подготовки")
+  Component(exp, "CSV-выгрузки", "GET /api/export/log.csv, kpi.csv, templates.csv", "UTF-8 BOM; префикс ' перед =, +, -, @")
+  Component(audit, "Аудит", "Store.audit", "audit_log: логин, действие, объект, время")
+}
+
+Rel(spa, router, "JSON-запросы", "HTTP 127.0.0.1")
+Rel(router, auth, "Каждый /api/* и /mail/send: сессия, CSRF, роль")
+Rel(router, imp, "POST /api/import")
+Rel(router, tpl, "POST /api/templates")
+Rel(router, camp, "POST /api/campaigns, /api/run")
+Rel(router, consent, "POST /api/consent")
+Rel(router, mock, "POST /mail/send")
+Rel(router, kpi, "GET /api/state")
+Rel(router, exp, "GET /api/export/*")
+Rel(camp, mock, "Для каждого адресата", "ключ run_id:client_id")
+Rel(exp, kpi, "Берёт данные")
+Rel(audit, db, "INSERT audit_log")
+Rel(imp, db, "upsert clients")
+Rel(tpl, db, "templates")
+Rel(camp, db, "campaigns")
+Rel(mock, db, "delivery_log")
+Rel(consent, db, "clients.consent_flag")
+Rel(kpi, db, "SELECT, VIEW")
+Rel(auth, db, "users, sessions")
+
+legend right
+|= Обозначение |= Значение |
+|<#85BBF0>      | Компонент (функция/класс в app.py); проверен P4 14.12.2026 |
+|<#438DD5>      | Соседний контейнер |
+| Аудит пишут | импорт, шаблоны, создание и запуск кампании, /mail/send, согласия |
+endlegend
+footer Исходник: docs/diagrams/c4-3-component-api.puml · компоненты — логическое деление одного файла app.py · P4, 14.12.2026
+@enduml

@@ -1,0 +1,34 @@
+@startuml c4-1-context-prototype
+!include <C4/C4_Context>
+!include _style.iuml
+title C4 · Уровень 1 · Контекст — прототип кейса 13 (коммит abbd933)
+
+Person(marketer, "Маркетолог", "Импортирует клиентов, собирает письмо, запускает учебную кампанию, смотрит журнал")
+Person(admin, "Администратор (демо)", "В прототипе — права маркетолога; администрирование не реализовано")
+Person(analyst, "Аналитик", "Смотрит KPI только на чтение, скачивает CSV")
+
+System(proto, "Конструктор писем — прототип", "Python stdlib + JavaScript + SQLite, адрес только 127.0.0.1. Блоки, предпросмотр, импорт, согласия, кампании, имитация, журнал, аудит, KPI, CSV")
+
+System_Ext(files, "Синтетические файлы", "data/sample: clients.csv, clients.json, invalid/*.csv")
+System_Ext(onec, "1С:Предприятие 8.3 — обработка АналитикаРассылок.epf", "Загружает kpi.csv и templates.csv, строит диаграммы; в БД прототипа не пишет", $tags="p1")
+System_Ext(esp, "Почтовый сервис (SMTP/ESP)", "Не подключается: исходы sent/failed имитируются внутри сервера", $tags="outofscope")
+
+Rel(marketer, proto, "Работает в браузере", "HTTP, JSON")
+Rel(admin, proto, "Работает как маркетолог", "HTTP, JSON")
+Rel(analyst, proto, "Читает аналитику, скачивает CSV", "HTTP")
+Rel(marketer, files, "Выбирает файл для импорта")
+Rel(analyst, onec, "Загружает выгрузки вручную", "kpi.csv, templates.csv", $tags="csv")
+Rel(proto, esp, "Не вызывается", $tags="planned")
+
+legend right
+|= Обозначение |= Значение |
+|<#08427B>      | Роль пользователя |
+|<#1168BD>      | Реализовано; сценарии проверены P4 14.12.2026 на abbd933 |
+|<#999999>      | Внешний источник данных (синтетический) |
+|<#FFF4E5>      | По данным P1: ветка work/p1-1c, не слита; P4 не воспроизводила |
+|<#FFFFFF>      | Вне объёма, не подключается |
+| <color:#C26A00>— — —</color> | Ручная передача CSV-файлов |
+| <color:#9A9A9A>· · · · ·</color> | Связи нет (показано для границы) |
+endlegend
+footer Исходник: docs/diagrams/c4-1-context-prototype.puml · сверено с app.py, web/ (abbd933) · P4, 14.12.2026
+@enduml

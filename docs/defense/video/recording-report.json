@@ -1,0 +1,373 @@
+{
+  "generatedAt": "2026-12-14T18:51:40.261Z",
+  "baseUrl": "http://127.0.0.1:8843",
+  "browserChannel": "msedge",
+  "environment": {
+    "os": "win32 10.0.26300",
+    "node": "v24.14.1",
+    "playwright": "1.66.0",
+    "ffmpegStatic": "5.3.0",
+    "appDb": "clean demo database (var/demo-show.sqlite)",
+    "note": "Запись сделана браузерной автоматизацией Playwright (headless Edge) в viewport 1920x1080; поверх страницы добавлен только указатель/кольцо клика. Это не запись экрана ноутбука."
+  },
+  "targets": {
+    "a": 30,
+    "b": 15,
+    "c": 20,
+    "e": 5
+  },
+  "scenes": {
+    "a": {
+      "targetSec": 30,
+      "rawDurationSec": 34.6,
+      "rawClosedMinusCreatedSec": 35.003,
+      "estimatedVideoStartOffsetMs": 403,
+      "trimStartSec": 1.258,
+      "trimStartRelMs": 1158,
+      "realActionsEndMs": 35002,
+      "budgetMs": 31508,
+      "output": {
+        "duration": 30,
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "hasAudio": false
+      },
+      "marks": {
+        "editorReady": 1608,
+        "draftCreated": 2438,
+        "nameEdited": 3499,
+        "blocksAdded": 5865,
+        "scrolledBottom": 7053,
+        "buttonBlockVisible": 8662,
+        "buttonTextEdited": 9984,
+        "reordered": 11386,
+        "imageShown": 13302,
+        "headingStyled": 19999,
+        "textEdited": 22155,
+        "previewShown": 23724,
+        "saved": 25537,
+        "reloaded": 28431,
+        "reopenImage": 30840,
+        "reopenButton": 32469,
+        "reopenedBlocksShown": 35002,
+        "actionsEnd": 35003
+      },
+      "checks": {
+        "afterAdd": "5 блоков",
+        "afterDelete": [
+          "1. Заголовок\n↑\n↓\n×",
+          "2. Текст\n↑\n↓\n×",
+          "3. Изображение\n↑\n↓\n×",
+          "4. Кнопка\n↑\n↓\n×"
+        ],
+        "orderAfterReorder": [
+          "1. Заголовок\n↑\n↓\n×",
+          "2. Текст\n↑\n↓\n×",
+          "3. Изображение\n↑\n↓\n×",
+          "4. Кнопка\n↑\n↓\n×"
+        ],
+        "heading": "Письмо, собранное по правилам",
+        "headingAlign": "center",
+        "headingColor": "#227563",
+        "headingSize": "32",
+        "savedUi": {
+          "toast": "Шаблон сохранён",
+          "picker": "Письмо для защиты",
+          "readyDisabled": true,
+          "readyStatus": "Готовность зафиксирована"
+        },
+        "savedState": {
+          "blocks": [
+            "heading",
+            "text",
+            "image",
+            "button"
+          ],
+          "ready": true,
+          "image": "http://127.0.0.1:8843/illustration.svg",
+          "buttonUrl": "http://127.0.0.1:8843/"
+        },
+        "reopened": {
+          "picker": "Письмо для защиты",
+          "name": "Письмо для защиты",
+          "blocks": 4,
+          "heading": "Письмо, собранное по правилам",
+          "readyDisabled": true
+        }
+      },
+      "consoleErrors": [],
+      "fit": {
+        "startSec": 1.258,
+        "rawEndSec": 34.6,
+        "contentSec": 33.342,
+        "targetSec": 30,
+        "speedFactor": 1.1066,
+        "note": "реальный темп немного ускорен для попадания в тайм-код; действия не переставлены и не вырезаны"
+      }
+    },
+    "b": {
+      "targetSec": 15,
+      "rawDurationSec": 20.6,
+      "rawClosedMinusCreatedSec": 20.401,
+      "estimatedVideoStartOffsetMs": -199,
+      "trimStartSec": 2.018,
+      "trimStartRelMs": 1918,
+      "realActionsEndMs": 20400,
+      "budgetMs": 16918,
+      "output": {
+        "duration": 14.97,
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "hasAudio": false
+      },
+      "marks": {
+        "editorReady": 1237,
+        "validImport": 3942,
+        "validShown": 4943,
+        "c101Shown": 8210,
+        "tableBackTop": 13325,
+        "badImport": 15076,
+        "badShown": 16235,
+        "consentOff": 17754,
+        "consentOn": 19545,
+        "actionsEnd": 20400
+      },
+      "checks": {
+        "validImport": "Принято: 101\nОшибок: 0",
+        "c101": "C101\toptout@example.test\tdemo\tНет\tРазрешить",
+        "badImport": "Принято: 0\nОшибок: 1\nСтрока 1: Неверный e-mail",
+        "consentOff": "Нет",
+        "consentOn": "Да",
+        "state": {
+          "clients": 101,
+          "consents": 100
+        }
+      },
+      "consoleErrors": [],
+      "fit": {
+        "startSec": 2.018,
+        "rawEndSec": 20.6,
+        "contentSec": 18.582,
+        "targetSec": 15,
+        "speedFactor": 1.2114,
+        "note": "реальный темп немного ускорен для попадания в тайм-код; действия не переставлены и не вырезаны"
+      }
+    },
+    "c": {
+      "targetSec": 20,
+      "rawDurationSec": 24.84,
+      "rawClosedMinusCreatedSec": 24.442,
+      "estimatedVideoStartOffsetMs": -398,
+      "trimStartSec": 2.004,
+      "trimStartRelMs": 1904,
+      "realActionsEndMs": 24441,
+      "budgetMs": 21904,
+      "output": {
+        "duration": 20,
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "hasAudio": false
+      },
+      "marks": {
+        "editorReady": 1230,
+        "hintShown": 2780,
+        "draftCreated": 4061,
+        "draftShown": 4808,
+        "dialogShown": 6036,
+        "recipientsScrolled": 7600,
+        "c100Shown": 9194,
+        "runDone": 11087,
+        "finishedShown": 12207,
+        "journalShown": 13677,
+        "filterApplied": 15120,
+        "failedShown": 15825,
+        "csvDone": 17525,
+        "analyticsShown": 18939,
+        "templatesShown": 22902,
+        "kpiDone": 24182,
+        "lastAction": 24437,
+        "actionsEnd": 24442
+      },
+      "checks": {
+        "defaults": {
+          "template": "Письмо для защиты",
+          "segment": "demo",
+          "hint": "В сегменте «demo»: 100 с согласием, 1 без согласия."
+        },
+        "draftRow": "838d40e9\tПисьмо для защиты / demo\tdraft\t0 / 0 / 0\tНет данных\tЗапустить мок",
+        "dialog": {
+          "lead": "Будет обработано адресатов: 100. Реальные письма не отправляются.",
+          "note": "Учебная фикстура: C100 завершится отказом, остальные адресаты — sent. Реальные письма не отправляются.",
+          "summary": "Адресаты с согласием: 100",
+          "recipients": 100,
+          "confirmEnabled": true
+        },
+        "recipientsScrollTop": 1896,
+        "c100": "C100 · demo100@example.test\nучебный отказ",
+        "finishedRow": "838d40e9\tПисьмо для защиты / demo\tfinished\t99 / 1 / 0\t99.0%\tЗапуск выполнен",
+        "runToast": "Кампания завершена: 99 sent, 1 failed, 0 queued, доля успеха 99.0%.",
+        "journalCounts": [
+          "100",
+          "99",
+          "1"
+        ],
+        "failedRow": "838d40e9\tC100\tfailed\t14.12.2026, 21:47:54\tУчебный отказ C100\t5bdd996a-471c-4bb9-9d0c-865f1a98faf4:C100",
+        "logDownload": {
+          "name": "delivery-log.csv",
+          "bytes": 12081
+        },
+        "metrics": "Кампании\n1\nУспешные исходы\n99\nУчебные отказы\n1\nДоля успеха\n99.0%",
+        "chart": "demo · 838d40e9\n99 / 1",
+        "kpiDownload": {
+          "name": "kpi.csv",
+          "bytes": 103
+        },
+        "templates": "ШАБЛОН\tГОТОВНОСТЬ\tВРЕМЯ ПОДГОТОВКИ\nДемо-шаблон 1\tВ работе\tЕщё не измерено\nДемо-шаблон 2\tВ работе\tЕщё не измерено\nДемо-шаблон 3\tВ работе\tЕщё не измерено\nПисьмо для защиты\tГотов\t0.38 мин",
+        "state": {
+          "campaigns": 1,
+          "logs": 100,
+          "status": "finished",
+          "sent": 99,
+          "failed": 1,
+          "queued": 0,
+          "rate": 0.99
+        }
+      },
+      "consoleErrors": [],
+      "fit": {
+        "startSec": 2.004,
+        "rawEndSec": 24.84,
+        "contentSec": 22.836,
+        "targetSec": 20,
+        "speedFactor": 1.1287,
+        "note": "реальный темп немного ускорен для попадания в тайм-код; действия не переставлены и не вырезаны"
+      }
+    },
+    "e": {
+      "targetSec": 5,
+      "rawDurationSec": 7.72,
+      "rawClosedMinusCreatedSec": 7.803,
+      "estimatedVideoStartOffsetMs": 83,
+      "trimStartSec": 1.993,
+      "trimStartRelMs": 1893,
+      "realActionsEndMs": 5979,
+      "budgetMs": 6893,
+      "output": {
+        "duration": 4.93,
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "hasAudio": false
+      },
+      "marks": {
+        "editorReady": 1208,
+        "lastAction": 5960,
+        "actionsEnd": 7803
+      },
+      "checks": {
+        "metrics": "Кампании\n1\nУспешные исходы\n99\nУчебные отказы\n1\nДоля успеха\n99.0%",
+        "chart": "demo · 838d40e9\n99 / 1",
+        "state": {
+          "campaigns": 1,
+          "logs": 100,
+          "status": "finished",
+          "sent": 99,
+          "failed": 1,
+          "queued": 0
+        }
+      },
+      "consoleErrors": [],
+      "fit": {
+        "startSec": 1.993,
+        "rawEndSec": 7.72,
+        "contentSec": 5.727,
+        "targetSec": 5,
+        "speedFactor": 1.0962,
+        "note": "реальный темп немного ускорен для попадания в тайм-код; действия не переставлены и не вырезаны"
+      }
+    }
+  },
+  "state": {
+    "afterA": {
+      "templates": 4,
+      "readyTemplates": [
+        "Письмо для защиты"
+      ],
+      "campaigns": 0,
+      "deliveryLog": 0
+    },
+    "afterB": {
+      "clients": 101,
+      "consents": 100
+    },
+    "afterC": {
+      "campaigns": 1,
+      "logs": 100,
+      "status": "finished",
+      "sent": 99,
+      "failed": 1,
+      "queued": 0,
+      "rate": 0.99
+    },
+    "afterE": {
+      "campaigns": 1,
+      "logs": 100,
+      "status": "finished",
+      "sent": 99,
+      "failed": 1,
+      "queued": 0
+    }
+  },
+  "blockers": {
+    "1c-clip": "Реальный клип 1С от P1 не предоставлен. demo.mp4 не собран; экран 1С не подменялся. Нужен файл 1c/p1-1c.mp4 (20 c, 1080p) и запуск assemble-demo.ps1."
+  },
+  "outcome": {
+    "frontendVideo": {
+      "path": "docs/defense/video/demo-frontend-1080p-silent.mp4",
+      "durationSec": 69.9,
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "hasAudio": false
+    },
+    "targetFrontendDurationSec": 70,
+    "finalPlan": "A(0–30) + B(30–45) + C(45–65) + [1C clip P1 20 c] + E(65–70 → 85–90); demo.mp4 = 90 c.",
+    "state": {
+      "campaigns": 1,
+      "deliveryLog": 100,
+      "templates": 4,
+      "readyTemplates": [
+        "Письмо для защиты"
+      ],
+      "campaign": {
+        "status": "finished",
+        "sent": 99,
+        "failed": 1,
+        "queued": 0,
+        "rate": 0.99
+      }
+    },
+    "blocker": "Реальный клип 1С от P1 не предоставлен. demo.mp4 не собран; экран 1С не подменялся."
+  },
+  "build": {
+    "tool": "build-video.mjs",
+    "method": "trim leading page load; fit real action footage to fixed 30+15+20+5 s timeline with a small uniform speed change; no actions reordered or removed",
+    "inputReport": "docs/defense/video/recording-report.json",
+    "rawDirectory": "docs/defense/video/tools/.recording/raw",
+    "speedFactors": {
+      "a": 1.1066,
+      "b": 1.2114,
+      "c": 1.1287,
+      "e": 1.0962
+    },
+    "note": "Скорость меняется равномерно на всю сцену; звук отсутствует; субтитров и озвучки нет по требованию заказчика. 1С в этот файл не входит."
+  }
+}

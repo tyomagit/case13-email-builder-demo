@@ -1,0 +1,32 @@
+@startuml c4-2b-container-target
+!include <C4/C4_Container>
+!include _style.iuml
+title C4 · Уровень 2 · Контейнеры — ЦЕЛЕВОЕ решение (предложение ADR-0001, не реализовано)
+
+Person(marketer, "Маркетолог / Администратор")
+Person(analyst, "Аналитик")
+
+System_Boundary(target, "Конструктор писем — целевая версия") {
+  Container(spa, "Веб-приложение", "React 18 + TypeScript — предложение", "Редактор блоков, кампании, журнал", $tags="planned")
+  Container(api, "API", "Python 3.12 + FastAPI — предложение", "Импорт, шаблоны, кампании, REST-заглушка, KPI", $tags="planned")
+  ContainerDb(pg, "БД", "PostgreSQL 16 — предложение", "Таблицы и витрина только для чтения", $tags="planned")
+}
+System_Ext(onec, "1С:Предприятие 8.3 — отчёты", "Графики исходов и времени подготовки", $tags="planned")
+System_Ext(proto, "Прототип abbd933 (Python stdlib + SQLite)", "Фактически работающая версия", $tags="p1")
+
+Rel(marketer, spa, "Использует", "браузер", $tags="planned")
+Rel(spa, api, "REST", "HTTPS/JSON", $tags="planned")
+Rel(api, pg, "SQL", $tags="planned")
+Rel(onec, pg, "SELECT из витрины, отдельная учётная запись без INSERT/UPDATE/DELETE — НЕ реализовано", "SQL", $tags="planned")
+Rel(analyst, onec, "Обновляет графики", $tags="planned")
+Rel(proto, onec, "Фактический путь сейчас: kpi.csv и templates.csv, загрузка вручную (по данным P1)", "CSV", $tags="csv")
+
+legend right
+|= Обозначение |= Значение |
+|<#F2F2F2>      | Целевое решение: предложение, не развёрнуто и не проверено |
+|<#FFF4E5>      | Фактический путь данных в 1С по данным P1 (ветка work/p1-1c) |
+| <color:#9A9A9A>· · · · ·</color> | Запланированная связь |
+| <color:#C26A00>— — —</color> | Ручная передача CSV (резерв по ADR-001 / РК-04) |
+endlegend
+footer Исходник: docs/diagrams/c4-2b-container-target.puml · стек — проектное предложение ADR-0001; фактический стек — ADR-0004 · P4, 14.12.2026
+@enduml

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+<marker id="arr-18364b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#18364b"/></marker>
+<marker id="arr-94a3b8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="arr-187b69" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#187b69"/></marker>
+<marker id="arr-b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="arr-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="arr-b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+<marker id="arr-6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker>
+<marker id="arr-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#f3f5f7"/>
+<text x="48" y="54" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#18364b">BPMN — основной процесс: от импорта до аналитики</text>
+<text x="48" y="81" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#64748b">Импорт → шаблон → кампания → имитация → журнал → аналитика. Дорожки: Маркетолог · Система (WEB + API + SQLite) · Аналитик / 1С; 1С пунктиром — не подключена.</text>
+<rect x="1305.0" y="30" width="247.0" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1428" y="50" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Фактический поток · 14.12.2026</text>
+<text x="1552" y="876" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="end">Кейс 13 · P4 · 14.12.2026</text>
+<rect x="40" y="140" width="1540" height="550" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="40" y="140" width="1540" height="32" rx="0" fill="#e8eef4" stroke="#64748b" stroke-width="1.4"/>
+<text x="56" y="161" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#18364b" text-anchor="start">Конструктор рассылок — процесс «импорт → шаблон → кампания → имитация → журнал → аналитика»</text>
+<rect x="40" y="172" width="86" height="118" rx="0" fill="#eef2f6" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="126" y1="172" x2="1580" y2="172" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="83" y="231.0" transform="rotate(-90 83 231.0)" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#18364b" text-anchor="middle">Маркетолог</text>
+<rect x="40" y="290" width="86" height="215" rx="0" fill="#eef2f6" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="126" y1="290" x2="1580" y2="290" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="83" y="397.5" transform="rotate(-90 83 397.5)" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#18364b" text-anchor="middle">Система (WEB + API + SQLite)</text>
+<rect x="40" y="505" width="86" height="185" rx="0" fill="#eef2f6" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="126" y1="505" x2="1580" y2="505" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="83" y="597.5" transform="rotate(-90 83 597.5)" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#18364b" text-anchor="middle">Аналитик / 1С</text>
+<circle cx="152" cy="230" r="15" fill="#ffffff" stroke="#187b69" stroke-width="2.2"/>
+<text x="152" y="268" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">старт</text>
+<rect x="182" y="200" width="205" height="60" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="183" y="209" width="5" height="42" rx="2.5" fill="#2563eb"/>
+<text x="284.5" y="227.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Импортировать клиентов</text>
+<text x="284.5" y="245.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">CSV / JSON</text>
+<rect x="170" y="318" width="220" height="64" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="171" y="327" width="5" height="46" rx="2.5" fill="#187b69"/>
+<text x="280.0" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Валидация, upsert, аудит</text>
+<text x="280.0" y="365.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">ошибки — по строкам</text>
+<line x1="165" y1="230" x2="182" y2="230" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="280" y1="260" x2="280" y2="318" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="390" y1="350" x2="405" y2="350" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<polygon points="438,325.0 472.0,350 438,375.0 404.0,350" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+<text x="438" y="354" font-family="Arial, Helvetica, sans-serif" font-size="9.3" font-weight="700" fill="#18364b" text-anchor="middle">Разобран?</text>
+<line x1="438" y1="375" x2="438" y2="447" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr-b91c1c)"/>
+<rect x="437.6" y="400.5" width="28.8" height="19.0" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="452" y="413.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" fill="#b91c1c" text-anchor="middle">нет</text>
+<circle cx="438" cy="460" r="13" fill="#ffffff" stroke="#b91c1c" stroke-width="2.2"/>
+<circle cx="438" cy="460" r="13" fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2"/>
+<path d="M 433 455 L 443 465 M 443 455 L 433 465" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+<text x="458" y="465" font-family="Arial, Helvetica, sans-serif" font-size="10.6" font-weight="400" fill="#334155" text-anchor="start">Ошибка файла: данные не записаны, показана ошибка</text>
+<path d="M 472 350 L 490 350 L 490 230 L 505 230" fill="none" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<rect x="478.4" y="275.5" width="23.200000000000003" height="19.0" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="490" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" fill="#18364b" text-anchor="middle">да</text>
+<rect x="505" y="200" width="220" height="60" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="506" y="209" width="5" height="42" rx="2.5" fill="#2563eb"/>
+<text x="615.0" y="227.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Собрать письмо: 4 блока</text>
+<text x="615.0" y="245.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">предпросмотр, сохранить готовым</text>
+<rect x="515" y="318" width="200" height="64" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="516" y="327" width="5" height="46" rx="2.5" fill="#187b69"/>
+<text x="615.0" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">HTML + ready_at, аудит</text>
+<text x="615.0" y="365.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">created_at / updated_at</text>
+<line x1="615" y1="260" x2="615" y2="318" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<path d="M 715 350 L 735 350 L 735 230 L 760 230" fill="none" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<rect x="760" y="200" width="230" height="60" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="761" y="209" width="5" height="42" rx="2.5" fill="#2563eb"/>
+<text x="875.0" y="227.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Создать кампанию</text>
+<text x="875.0" y="245.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">шаблон + сегмент</text>
+<rect x="770" y="318" width="220" height="64" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="771" y="327" width="5" height="46" rx="2.5" fill="#187b69"/>
+<text x="880.0" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Отбор адресатов</text>
+<text x="880.0" y="365.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">segment + consent</text>
+<line x1="875" y1="260" x2="875" y2="318" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="990" y1="350" x2="992" y2="350" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<polygon points="1030,322.0 1075.0,350 1030,378.0 985.0,350" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+<text x="1030" y="354" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="700" fill="#18364b" text-anchor="middle">Есть адресаты?</text>
+<line x1="1030" y1="378" x2="1030" y2="447" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arr-b91c1c)"/>
+<rect x="1029.6" y="402.5" width="28.8" height="19.0" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="1044" y="415.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" fill="#b91c1c" text-anchor="middle">нет</text>
+<circle cx="1030" cy="460" r="13" fill="#ffffff" stroke="#b91c1c" stroke-width="2.2"/>
+<circle cx="1030" cy="460" r="13" fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2"/>
+<path d="M 1025 455 L 1035 465 M 1035 455 L 1025 465" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+<text x="1012" y="465" font-family="Arial, Helvetica, sans-serif" font-size="10.6" font-weight="400" fill="#334155" text-anchor="end">Пустой сегмент: запуск не выполнен</text>
+<path d="M 1075 350 L 1090 350 L 1090 230 L 1105 230" fill="none" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<rect x="1078.4" y="275.5" width="23.200000000000003" height="19.0" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="1090" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" fill="#18364b" text-anchor="middle">да</text>
+<rect x="1105" y="200" width="180" height="60" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="1106" y="209" width="5" height="42" rx="2.5" fill="#2563eb"/>
+<text x="1195.0" y="235.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Подтвердить запуск</text>
+<rect x="1105" y="318" width="200" height="64" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="1106" y="327" width="5" height="46" rx="2.5" fill="#187b69"/>
+<text x="1205.0" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Имитация: C100 — failed</text>
+<text x="1205.0" y="365.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">остальные 99 — sent</text>
+<rect x="1105" y="410" width="200" height="62" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="1106" y="419" width="5" height="44" rx="2.5" fill="#187b69"/>
+<text x="1205.0" y="438.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Журнал: request_id UNIQUE</text>
+<text x="1205.0" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">повтор не дублирует</text>
+<line x1="1195" y1="260" x2="1195" y2="318" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="1205" y1="382" x2="1205" y2="410" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<rect x="1370" y="318" width="195" height="64" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="1371" y="327" width="5" height="46" rx="2.5" fill="#187b69"/>
+<text x="1467.5" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">KPI: последний статус</text>
+<text x="1467.5" y="365.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">success_rate</text>
+<rect x="1370" y="410" width="195" height="62" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="1371" y="419" width="5" height="44" rx="2.5" fill="#187b69"/>
+<text x="1467.5" y="438.0" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="700" fill="#18364b" text-anchor="middle">CSV: журнал, KPI, шаблоны</text>
+<text x="1467.5" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">UTF-8 BOM</text>
+<path d="M 1305 441 L 1335 441 L 1335 350 L 1370 350" fill="none" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<rect x="1285.992" y="388.76" width="98.016" height="18.48" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="1335" y="400.88" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="600" fill="#18364b" text-anchor="middle">после завершения</text>
+<line x1="1467" y1="382" x2="1467" y2="410" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<rect x="1230" y="575" width="170" height="62" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+<rect x="1231" y="584" width="5" height="44" rx="2.5" fill="#6d28d9"/>
+<text x="1315.0" y="603.0" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="700" fill="#18364b" text-anchor="middle">Веб-сводка и журнал</text>
+<text x="1315.0" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">read-only аналитик</text>
+<rect x="1405" y="575" width="170" height="62" rx="12" fill="#fff7e8" stroke="#e0a458" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="1406" y="584" width="5" height="44" rx="2.5" fill="#b45309"/>
+<text x="1490.0" y="603.0" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#18364b" text-anchor="middle">1С: загрузка CSV</text>
+<text x="1490.0" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="middle">графики; не подключена</text>
+<path d="M 1385 472 L 1385 505 L 1310 505 L 1310 575" fill="none" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="1470" y1="472" x2="1470" y2="575" stroke="#b45309" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arr-b45309)"/>
+<rect x="1257.896" y="522.63" width="193.10400000000004" height="18.740000000000002" rx="4" fill="#f3f5f7" stroke="none" stroke-width="1.5" opacity="0.92"/>
+<text x="1447" y="534.9399999999999" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#b45309" text-anchor="end">CSV в 1С (вручную; не подключено)</text>
+<line x1="1315" y1="637" x2="1315" y2="665" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<line x1="1315" y1="665" x2="1337" y2="665" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<circle cx="1352" cy="665" r="13" fill="#ffffff" stroke="#187b69" stroke-width="2.2"/>
+<circle cx="1352" cy="665" r="13" fill="#187b69" stroke="#187b69" stroke-width="2.2"/>
+<circle cx="1352" cy="665" r="9.36" fill="#ffffff"/>
+<circle cx="1352" cy="665" r="5.8500000000000005" fill="#187b69"/>
+<text x="1374" y="670" font-family="Arial, Helvetica, sans-serif" font-size="10.6" font-weight="600" fill="#334155" text-anchor="start">итоги доступны</text>
+<circle cx="58" cy="742" r="11" fill="#ffffff" stroke="#187b69" stroke-width="2.2"/>
+<text x="78" y="746" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">событие</text>
+<rect x="160" y="729" width="38" height="26" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<text x="208" y="746" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">задача</text>
+<polygon points="285,727.0 303.0,742 285,757.0 267.0,742" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/>
+<text x="312" y="746" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">шлюз</text>
+<line x1="378" y1="742" x2="424" y2="742" stroke="#18364b" stroke-width="1.8" marker-end="url(#arr-18364b)"/>
+<text x="434" y="746" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">поток управления</text>
+<line x1="590" y1="742" x2="636" y2="742" stroke="#b45309" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arr-b45309)"/>
+<text x="646" y="746" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">внешняя система / не подключено</text>
+<circle cx="880" cy="742" r="11" fill="#ffffff" stroke="#b91c1c" stroke-width="2.2"/>
+<circle cx="880" cy="742" r="11" fill="#b91c1c" stroke="#b91c1c" stroke-width="2.2"/>
+<path d="M 875 737 L 885 747 M 885 737 L 875 747" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+<text x="898" y="746" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">ошибка / пустой сегмент</text>
+<text x="48" y="782" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="400" fill="#64748b" text-anchor="start">C100 — фиксированный учебный отказ; реальные письма не отправляются. 1С в сборке не подключена: показан CSV-путь по видео P1 (более ранний прогон).</text>
+<text x="48" y="804" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="400" fill="#64748b" text-anchor="start">Ограничения: F-11 — таблица переходов есть (draft→scheduled/processing…), но HTTP/UI выставляют только draft→processing→finished; автоповторы F-15 и расписание F-25 не реализованы.</text>
+<text x="48" y="826" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="400" fill="#64748b" text-anchor="start">P2 в сборке (77 тестов OK, контракт v1.1): новые попытки /mail/send — только в processing; сохранённый request_id возвращается и после finished; отказ адресата — исход внутри finished.</text>
+</svg>

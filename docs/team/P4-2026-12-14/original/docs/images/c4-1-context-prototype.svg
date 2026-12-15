@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="1220.3125px" preserveAspectRatio="none" style="width:1757px;height:1220px;background:#FFFFFF;" version="1.1" viewBox="0 0 1757 1220" width="1757.8125px" zoomAndPan="magnify"><defs/><g><rect fill="none" height="42.0929" id="_title" style="stroke:none;stroke-width:1.5625;" width="734.375" x="501.1719" y="7.8125"/><text fill="#000000" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" font-weight="bold" lengthAdjust="spacing" textLength="718.75" x="508.9844" y="36.8164">C4 · Уровень 1 · Контекст — прототип кейса 13 (коммит abbd933)</text><!--MD5=[aec5ba2678631a2d7f631d6fe9e18ef4]
+entity marketer--><g id="elem_marketer"><rect fill="#08427B" height="242.3706" rx="3.9063" ry="3.9063" style="stroke:#073B6F;stroke-width:0.78125;" width="407.8125" x="81.25" y="70.2179"/><image height="75" width="75" x="247.6563" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAACNElEQVR4Xu2YoY6DQBCGT/YReIR7BWwdhgfgHoAEjVtFkD0khjTIYkgQNRgSahuqUA0JqkgqKmrvxCaX3s4uzC7HlUvuz68adubLdHaH5WW1JovyC/zpuZ4EZLjxdn8squZ0vpzOl7SsSZS/vr3DJ/FWBHKC7Hq7fwhUVI1uh3AVxtJAmumfzhcWgScS5XD5qOWANNMfKAzUZneAQYYtB4SszaOcIINxBiwBRKKczYaTZvowmshYIM302TxobfdHGFBkLJATZGweGcGAImOBiqphk8jIcGMYk2sskNTmgsIfAVggNoOk8Pv/zwK1Xc8mkRH+NMICpWXNJpHRzzf1lG1/vd1hQJGxQFM2Gr6B5ICWNTqoFY5Hy0tgnAHLAWmmL7Xd8Ofhl+WAqJF1kq0NtQrQak0sLxkoVVrWUn3zaEUgat0OSZSnZV1UTVE12/3RCTJlFOpJQHP4zwK9vr1bXkKifLM7bHaH0VuO5SX0SSfIDDfG/4/jQCTKuf3bdj1tGsONdTvU7dBwYxLloj1YVA1mog0BGW6sPC5EKqpmuFpCIOVBMaq26weu23ygKbMdo+vtLqoTB0i3QzbADCqqBqbmA4m68sfFnS0s0O+Uh6rt+nGg7f7IrptTsLtZIO6RM5/gyz8LxK6YWfDt9hvQlC8KakrLellAcPP/A33X4oBGemjKbVBN8FrCAs09Vh/FHbEs0GpNNrsDu3QGtV3Pfe3kANFmMtzY8pKZzEUZAnqiFwf0CWbsoALTscK7AAAAAElFTkSuQmCC" y="85.8429"/><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="153.125" x="208.5938" y="185.0616">Маркетолог</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="6.25" x="282.0313" y="212.2833"> </text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="364.0625" x="103.125" y="238.7512">Импортирует клиентов, собирает</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="301.5625" x="131.25" y="265.2191">письмо, запускает учебную</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="301.5625" x="134.375" y="291.687">кампанию, смотрит журнал</text></g><!--MD5=[79a439086b036a57b90a01d7b2f8bbd1]
+entity admin--><g id="elem_admin"><rect fill="#08427B" height="215.9027" rx="3.9063" ry="3.9063" style="stroke:#073B6F;stroke-width:0.78125;" width="426.5625" x="606.25" y="83.4991"/><image height="75" width="75" x="782.0313" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAACNElEQVR4Xu2YoY6DQBCGT/YReIR7BWwdhgfgHoAEjVtFkD0khjTIYkgQNRgSahuqUA0JqkgqKmrvxCaX3s4uzC7HlUvuz68adubLdHaH5WW1JovyC/zpuZ4EZLjxdn8squZ0vpzOl7SsSZS/vr3DJ/FWBHKC7Hq7fwhUVI1uh3AVxtJAmumfzhcWgScS5XD5qOWANNMfKAzUZneAQYYtB4SszaOcIINxBiwBRKKczYaTZvowmshYIM302TxobfdHGFBkLJATZGweGcGAImOBiqphk8jIcGMYk2sskNTmgsIfAVggNoOk8Pv/zwK1Xc8mkRH+NMICpWXNJpHRzzf1lG1/vd1hQJGxQFM2Gr6B5ICWNTqoFY5Hy0tgnAHLAWmmL7Xd8Ofhl+WAqJF1kq0NtQrQak0sLxkoVVrWUn3zaEUgat0OSZSnZV1UTVE12/3RCTJlFOpJQHP4zwK9vr1bXkKifLM7bHaH0VuO5SX0SSfIDDfG/4/jQCTKuf3bdj1tGsONdTvU7dBwYxLloj1YVA1mog0BGW6sPC5EKqpmuFpCIOVBMaq26weu23ygKbMdo+vtLqoTB0i3QzbADCqqBqbmA4m68sfFnS0s0O+Uh6rt+nGg7f7IrptTsLtZIO6RM5/gyz8LxK6YWfDt9hvQlC8KakrLellAcPP/A33X4oBGemjKbVBN8FrCAs09Vh/FHbEs0GpNNrsDu3QGtV3Pfe3kANFmMtzY8pKZzEUZAnqiFwf0CWbsoALTscK7AAAAAElFTkSuQmCC" y="99.1241"/><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="296.875" x="671.0938" y="198.3429">Администратор (демо)</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="6.25" x="816.4063" y="225.5646"> </text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="381.25" x="628.9063" y="252.0325">В прототипе — права маркетолога;</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="395.3125" x="621.875" y="278.5004">администрирование не реализовано</text></g><!--MD5=[72383a3023b7412c10b859a23377d52f]
+entity analyst--><g id="elem_analyst"><rect fill="#08427B" height="215.9027" rx="3.9063" ry="3.9063" style="stroke:#073B6F;stroke-width:0.78125;" width="375" x="1203.9063" y="83.4991"/><image height="75" width="75" x="1353.9063" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAACNElEQVR4Xu2YoY6DQBCGT/YReIR7BWwdhgfgHoAEjVtFkD0khjTIYkgQNRgSahuqUA0JqkgqKmrvxCaX3s4uzC7HlUvuz68adubLdHaH5WW1JovyC/zpuZ4EZLjxdn8squZ0vpzOl7SsSZS/vr3DJ/FWBHKC7Hq7fwhUVI1uh3AVxtJAmumfzhcWgScS5XD5qOWANNMfKAzUZneAQYYtB4SszaOcIINxBiwBRKKczYaTZvowmshYIM302TxobfdHGFBkLJATZGweGcGAImOBiqphk8jIcGMYk2sskNTmgsIfAVggNoOk8Pv/zwK1Xc8mkRH+NMICpWXNJpHRzzf1lG1/vd1hQJGxQFM2Gr6B5ICWNTqoFY5Hy0tgnAHLAWmmL7Xd8Ofhl+WAqJF1kq0NtQrQak0sLxkoVVrWUn3zaEUgat0OSZSnZV1UTVE12/3RCTJlFOpJQHP4zwK9vr1bXkKifLM7bHaH0VuO5SX0SSfIDDfG/4/jQCTKuf3bdj1tGsONdTvU7dBwYxLloj1YVA1mog0BGW6sPC5EKqpmuFpCIOVBMaq26weu23ygKbMdo+vtLqoTB0i3QzbADCqqBqbmA4m68sfFnS0s0O+Uh6rt+nGg7f7IrptTsLtZIO6RM5/gyz8LxK6YWfDt9hvQlC8KakrLellAcPP/A33X4oBGemjKbVBN8FrCAs09Vh/FHbEs0GpNNrsDu3QGtV3Pfe3kANFmMtzY8pKZzEUZAnqiFwf0CWbsoALTscK7AAAAAElFTkSuQmCC" y="99.1241"/><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="121.875" x="1330.4688" y="198.3429">Аналитик</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="6.25" x="1388.2813" y="225.5646"> </text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="331.25" x="1225.7813" y="252.0325">Смотрит KPI только на чтение,</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="162.5" x="1310.1563" y="278.5004">скачивает CSV</text></g><!--MD5=[a3ba0cff56ec2bc98f281f08acf53ed2]
+entity proto--><g id="elem_proto"><rect fill="#1168BD" height="250.5554" rx="3.9063" ry="3.9063" style="stroke:#3C7FC0;stroke-width:0.78125;" width="432.8125" x="603.125" y="454.5929"/><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="284.375" x="674.2188" y="494.4366">Конструктор писем —</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="118.75" x="760.1563" y="524.6857">прототип</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="6.25" x="816.4063" y="551.9073"> </text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="373.4375" x="632.8125" y="578.3752">Python stdlib + JavaScript + SQLite,</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="326.5625" x="653.125" y="604.8431">адрес только 127.0.0.1. Блоки,</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="367.1875" x="632.8125" y="631.311">предпросмотр, импорт, согласия,</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="395.3125" x="618.75" y="657.7789">кампании, имитация, журнал, аудит,</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="92.1875" x="773.4375" y="684.2468">KPI, CSV</text></g><!--MD5=[82f23cda116f7491e2ad662b9686858a]
+entity files--><g id="elem_files"><rect fill="#999999" height="140.9027" rx="3.9063" ry="3.9063" style="stroke:#8A8A8A;stroke-width:0.78125;" width="423.4375" x="10.9375" y="509.2804"/><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="289.0625" x="78.125" y="549.1241">Синтетические файлы</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="6.25" x="219.5313" y="576.3458"> </text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="379.6875" x="32.8125" y="602.8137">data/sample: clients.csv, clients.json,</text><text fill="#FFFFFF" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="126.5625" x="159.375" y="629.2816">invalid/*.csv</text></g><!--MD5=[d0a55c3f3436528880ed45e32a99c835]
+entity onec--><g id="elem_onec"><rect fill="#FFF4E5" height="227.8687" rx="3.9063" ry="3.9063" style="stroke:#C26A00;stroke-width:0.78125;" width="421.875" x="1297.6563" y="465.5304"/><text fill="#7A3E00" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="285.9375" x="1362.5" y="505.3741">1С:Предприятие 8.3 —</text><text fill="#7A3E00" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="132.8125" x="1439.0625" y="535.6232">обработка</text><text fill="#7A3E00" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="307.8125" x="1354.6875" y="565.8722">АналитикаРассылок.epf</text><text fill="#7A3E00" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="6.25" x="1505.4688" y="593.0939"> </text><text fill="#7A3E00" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="370.3125" x="1323.4375" y="619.5618">Загружает kpi.csv и templates.csv,</text><text fill="#7A3E00" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="384.375" x="1313.2813" y="646.0297">строит диаграммы; в БД прототипа</text><text fill="#7A3E00" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="98.4375" x="1459.375" y="672.4976">не пишет</text></g><!--MD5=[5db1a0730a5a5bce6b7ccb23685510a8]
+entity esp--><g id="elem_esp"><rect fill="#FFFFFF" height="140.9027" rx="3.9063" ry="3.9063" style="stroke:#BBBBBB;stroke-width:0.78125;" width="434.375" x="602.3438" y="823.3429"/><text fill="#8A8A8A" font-family="&quot;DejaVu Sans&quot;" font-size="25" font-weight="bold" lengthAdjust="spacing" textLength="376.5625" x="631.25" y="863.1866">Почтовый сервис (SMTP/ESP)</text><text fill="#8A8A8A" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="6.25" x="816.4063" y="890.4083"> </text><text fill="#8A8A8A" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="396.875" x="624.2188" y="916.8762">Не подключается: исходы sent/failed</text><text fill="#8A8A8A" font-family="&quot;DejaVu Sans&quot;" font-size="21.875" lengthAdjust="spacing" textLength="325" x="657.0313" y="943.3441">имитируются внутри сервера</text></g><!--MD5=[d94f90a65f70df9853261424986e4e3b]
+link marketer to proto--><g id="link_marketer_proto"><path d="M451.3125,312.6241 C510.3906,355.2179 577.2031,403.3741 637.5469,446.8585 " fill="none" id="marketer-to-proto" style="stroke:#666666;stroke-width:1.5625;"/><polygon fill="#666666" points="647.9531,454.3585,640.5498,443.2494,635.0706,450.8565,647.9531,454.3585" style="stroke:#666666;stroke-width:1.5625;"/><text fill="#666666" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-weight="bold" lengthAdjust="spacing" textLength="195.3125" x="571.0938" y="379.007">Работает в браузере</text><text fill="#666666" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-style="italic" lengthAdjust="spacing" textLength="125" x="606.25" y="401.6937">[HTTP, JSON]</text></g><!--MD5=[1ce5788db550aba34ed4a527498b397a]
+link admin to proto--><g id="link_admin_proto"><path d="M816.0781,299.3898 C815.5625,319.296 815.1094,339.921 814.8438,359.2804 C814.4688,385.7179 814.6406,413.9523 815.1094,441.046 " fill="none" id="admin-to-proto" style="stroke:#666666;stroke-width:1.5625;"/><polygon fill="#666666" points="815.3438,454.2491,819.8073,441.6674,810.4338,441.8348,815.3438,454.2491" style="stroke:#666666;stroke-width:1.5625;"/><text fill="#666666" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-weight="bold" lengthAdjust="spacing" textLength="239.0625" x="816.4063" y="379.007">Работает как маркетолог</text><text fill="#666666" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-style="italic" lengthAdjust="spacing" textLength="125" x="873.4375" y="401.6937">[HTTP, JSON]</text></g><!--MD5=[8edc621e15f29b5590cd931473dc6262]
+link analyst to proto--><g id="link_analyst_proto"><path d="M1203.4844,297.2179 C1172.5313,316.671 1141.4063,337.7023 1113.2813,359.2804 C1088.7344,378.1085 1087.1563,388.0304 1063.2813,407.7179 C1047.4688,420.7648 1030.7031,433.8585 1013.6406,446.671 " fill="none" id="analyst-to-proto" style="stroke:#666666;stroke-width:1.5625;"/><polygon fill="#666666" points="1003.5781,454.1866,1016.4053,450.487,1010.8098,442.965,1003.5781,454.1866" style="stroke:#666666;stroke-width:1.5625;"/><text fill="#666666" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-weight="bold" lengthAdjust="spacing" textLength="318.75" x="1114.8438" y="379.007">Читает аналитику, скачивает CSV</text><text fill="#666666" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-style="italic" lengthAdjust="spacing" textLength="64.0625" x="1242.1875" y="401.6937">[HTTP]</text></g><!--MD5=[45c88682c21feea073546e01f6355007]
+link marketer to files--><g id="link_marketer_files"><path d="M230.5781,312.546 C225.4063,328.0148 220.9687,343.8429 217.9688,359.2804 C209.2656,404.0616 209.7656,454.9523 212.7344,496.3898 " fill="none" id="marketer-to-files" style="stroke:#666666;stroke-width:1.5625;"/><polygon fill="#666666" points="213.7344,508.921,217.4248,496.0912,208.0788,496.8282,213.7344,508.921" style="stroke:#666666;stroke-width:1.5625;"/><text fill="#666666" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-weight="bold" lengthAdjust="spacing" textLength="270.3125" x="219.5313" y="390.7257">Выбирает файл для импорта</text></g><!--MD5=[44feebc7480f1f74a67fb5b156d9d4fb]
+link analyst to onec--><g id="link_analyst_onec"><path d="M1428.4219,299.5616 C1435.0156,319.3585 1441.6875,339.9054 1447.6563,359.2804 C1456.9844,389.546 1466.4531,422.3585 1475.0625,453.1398 " fill="none" id="analyst-to-onec" style="stroke:#C26A00;stroke-width:1.5625;stroke-dasharray:7.0,7.0;"/><polygon fill="#C26A00" points="1478.4375,465.2804,1479.6084,451.9818,1470.5755,454.491,1478.4375,465.2804" style="stroke:#C26A00;stroke-width:1.5625;"/><text fill="#A35400" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-weight="bold" lengthAdjust="spacing" textLength="282.8125" x="1463.2813" y="379.007">Загружает выгрузки вручную</text><text fill="#A35400" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-style="italic" lengthAdjust="spacing" textLength="207.8125" x="1500.7813" y="401.6937">[kpi.csv, templates.csv]</text></g><!--MD5=[f37e7c9d7f0b21a89461ede3790a5420]
+link proto to esp--><g id="link_proto_esp"><path d="M819.5313,704.9366 C819.5313,740.5304 819.5313,778.421 819.5313,810.7335 " fill="none" id="proto-to-esp" style="stroke:#9A9A9A;stroke-width:1.5625;stroke-dasharray:1.0,3.0;"/><polygon fill="#9A9A9A" points="819.5313,823.296,824.2188,810.796,814.8438,810.796,819.5313,823.296" style="stroke:#9A9A9A;stroke-width:1.5625;"/><text fill="#777777" font-family="&quot;DejaVu Sans&quot;" font-size="18.75" font-weight="bold" lengthAdjust="spacing" textLength="145.3125" x="821.0938" y="771.1945">Не вызывается</text></g><rect fill="#FFFFFF" height="191.3696" id="_legend" rx="11.7188" ry="11.7188" style="stroke:#BBBBBB;stroke-width:1.5625;" width="703.125" x="1021.0938" y="984.5581"/><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" font-weight="bold" lengthAdjust="spacing" textLength="118.75" x="1035.1563" y="1013.7085">Обозначение</text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" font-weight="bold" lengthAdjust="spacing" textLength="85.9375" x="1163.2813" y="1013.7085">Значение</text><rect fill="#08427B" height="20.7962" style="stroke:none;stroke-width:1.5625;" width="128.125" x="1030.4688" y="1017.8543"/><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="28.125" x="1030.4688" y="1034.5047">      </text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="157.8125" x="1163.2813" y="1034.5047">Роль пользователя</text><rect fill="#1168BD" height="20.7962" style="stroke:none;stroke-width:1.5625;" width="128.125" x="1030.4688" y="1038.6505"/><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="28.125" x="1030.4688" y="1055.3009">      </text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="523.4375" x="1163.2813" y="1055.3009">Реализовано; сценарии проверены P4 14.12.2026 на abbd933</text><rect fill="#999999" height="20.7962" style="stroke:none;stroke-width:1.5625;" width="128.125" x="1030.4688" y="1059.4467"/><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="28.125" x="1030.4688" y="1076.0971">      </text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="375" x="1163.2813" y="1076.0971">Внешний источник данных (синтетический)</text><rect fill="#FFF4E5" height="20.7962" style="stroke:none;stroke-width:1.5625;" width="128.125" x="1030.4688" y="1080.2429"/><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="28.125" x="1030.4688" y="1096.8933">      </text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="546.875" x="1163.2813" y="1096.8933">По данным P1: ветка work/p1-1c, не слита; P4 не воспроизводила</text><rect fill="#FFFFFF" height="20.7962" style="stroke:none;stroke-width:1.5625;" width="128.125" x="1030.4688" y="1101.0391"/><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="28.125" x="1030.4688" y="1117.6895">      </text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="253.125" x="1163.2813" y="1117.6895">Вне объёма, не подключается</text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="4.6875" x="1030.4688" y="1138.4857"> </text><text fill="#C26A00" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="60.9375" x="1035.1563" y="1138.4857">— — —</text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="4.6875" x="1096.0938" y="1138.4857"> </text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="253.125" x="1163.2813" y="1138.4857">Ручная передача CSV-файлов</text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="4.6875" x="1030.4688" y="1159.2819"> </text><text fill="#9A9A9A" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="42.1875" x="1035.1563" y="1159.2819">· · · · ·</text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="4.6875" x="1077.3438" y="1159.2819"> </text><text fill="#222222" font-family="&quot;DejaVu Sans&quot;" font-size="17.1875" lengthAdjust="spacing" textLength="290.625" x="1163.2813" y="1159.2819">Связи нет (показано для границы)</text><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="997.0581" y2="997.0581"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="1017.8543" y2="1017.8543"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="1038.6505" y2="1038.6505"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="1059.4467" y2="1059.4467"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="1080.2429" y2="1080.2429"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="1101.0391" y2="1101.0391"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="1121.8353" y2="1121.8353"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="1142.6315" y2="1142.6315"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1714.8438" y1="1163.4277" y2="1163.4277"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1030.4688" x2="1030.4688" y1="997.0581" y2="1163.4277"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1158.5938" x2="1158.5938" y1="997.0581" y2="1163.4277"/><line style="stroke:#222222;stroke-width:1.5625;" x1="1714.8438" x2="1714.8438" y1="997.0581" y2="1163.4277"/><rect fill="none" height="18.9056" style="stroke:none;stroke-width:1.5625;" width="817.1875" x="459.7656" y="1189.9902"/><text fill="#888888" font-family="&quot;DejaVu Sans&quot;" font-size="15.625" lengthAdjust="spacing" textLength="817.1875" x="459.7656" y="1205.127">Исходник: docs/diagrams/c4-1-context-prototype.puml · сверено с app.py, web/ (abbd933) · P4, 14.12.2026</text><!--MD5=[d9c2b615f941b3f79397f0a9765ab73e]
+@startuml c4-1-context-prototype
+!include <C4/C4_Context>
+!include _style.iuml
+title C4 · Уровень 1 · Контекст — прототип кейса 13 (коммит abbd933)
+
+Person(marketer, "Маркетолог", "Импортирует клиентов, собирает письмо, запускает учебную кампанию, смотрит журнал")
+Person(admin, "Администратор (демо)", "В прототипе — права маркетолога; администрирование не реализовано")
+Person(analyst, "Аналитик", "Смотрит KPI только на чтение, скачивает CSV")
+
+System(proto, "Конструктор писем — прототип", "Python stdlib + JavaScript + SQLite, адрес только 127.0.0.1. Блоки, предпросмотр, импорт, согласия, кампании, имитация, журнал, аудит, KPI, CSV")
+
+System_Ext(files, "Синтетические файлы", "data/sample: clients.csv, clients.json, invalid/*.csv")
+System_Ext(onec, "1С:Предприятие 8.3 — обработка АналитикаРассылок.epf", "Загружает kpi.csv и templates.csv, строит диаграммы; в БД прототипа не пишет", $tags="p1")
+System_Ext(esp, "Почтовый сервис (SMTP/ESP)", "Не подключается: исходы sent/failed имитируются внутри сервера", $tags="outofscope")
+
+Rel(marketer, proto, "Работает в браузере", "HTTP, JSON")
+Rel(admin, proto, "Работает как маркетолог", "HTTP, JSON")
+Rel(analyst, proto, "Читает аналитику, скачивает CSV", "HTTP")
+Rel(marketer, files, "Выбирает файл для импорта")
+Rel(analyst, onec, "Загружает выгрузки вручную", "kpi.csv, templates.csv", $tags="csv")
+Rel(proto, esp, "Не вызывается", $tags="planned")
+
+legend right
+|= Обозначение |= Значение |
+|<#08427B>      | Роль пользователя |
+|<#1168BD>      | Реализовано; сценарии проверены P4 14.12.2026 на abbd933 |
+|<#999999>      | Внешний источник данных (синтетический) |
+|<#FFF4E5>      | По данным P1: ветка work/p1-1c, не слита; P4 не воспроизводила |
+|<#FFFFFF>      | Вне объёма, не подключается |
+| <color:#C26A00>— — —</color> | Ручная передача CSV-файлов |
+| <color:#9A9A9A>· · · · ·</color> | Связи нет (показано для границы) |
+endlegend
+footer Исходник: docs/diagrams/c4-1-context-prototype.puml · сверено с app.py, web/ (abbd933) · P4, 14.12.2026
+@enduml
+
+@startuml c4-1-context-prototype
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam defaultTextAlignment center
+
+skinparam wrapWidth 200
+skinparam maxMessageSize 150
+
+skinparam LegendBorderColor transparent
+skinparam LegendBackgroundColor transparent
+skinparam LegendFontColor #FFFFFF
+
+skinparam shadowing<<legendArea>> false
+skinparam rectangle<<legendArea>> {
+    backgroundcolor #00000000
+    bordercolor #00000000
+}
+
+skinparam rectangle {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam database {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam queue {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam arrow {
+    Color #666666
+    FontColor #666666
+    FontSize 12
+}
+
+skinparam actor {
+    StereotypeFontSize 12
+    shadowing false
+    style awesome
+}
+
+skinparam person {
+    StereotypeFontSize 12
+    shadowing false
+}
+
+skinparam package {
+    StereotypeFontSize 6
+    StereotypeFontColor transparent
+    FontStyle plain
+    BackgroundColor transparent
+}
+
+skinparam rectangle<<boundary>> {
+    Shadowing false
+    StereotypeFontSize 6
+    StereotypeFontColor transparent
+    FontColor #444444
+    BorderColor #444444
+    BackgroundColor transparent
+    BorderStyle dashed
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam rectangle<<person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+skinparam database<<person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+skinparam queue<<person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+skinparam actor<<person>> {
+    StereotypeFontColor #08427B
+    FontColor #08427B
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+skinparam person<<person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #08427B
+    BorderColor #073B6F
+}
+
+
+skinparam rectangle<<external_person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+skinparam database<<external_person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+skinparam queue<<external_person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+skinparam actor<<external_person>> {
+    StereotypeFontColor #686868
+    FontColor #686868
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+skinparam person<<external_person>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #686868
+    BorderColor #8A8A8A
+}
+
+
+skinparam rectangle<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+skinparam database<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+skinparam queue<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+skinparam actor<<system>> {
+    StereotypeFontColor #1168BD
+    FontColor #1168BD
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+skinparam person<<system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #1168BD
+    BorderColor #3C7FC0
+}
+
+
+skinparam rectangle<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+skinparam database<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+skinparam queue<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+skinparam actor<<external_system>> {
+    StereotypeFontColor #999999
+    FontColor #999999
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+skinparam person<<external_system>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #999999
+    BorderColor #8A8A8A
+}
+
+
+
+
+
+sprite $person [48x48/16] {
+000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000
+0000000000000000000049BCCA7200000000000000000000
+0000000000000000006EFFFFFFFFB3000000000000000000
+00000000000000001CFFFFFFFFFFFF700000000000000000
+0000000000000001EFFFFFFFFFFFFFF80000000000000000
+000000000000000CFFFFFFFFFFFFFFFF6000000000000000
+000000000000007FFFFFFFFFFFFFFFFFF100000000000000
+00000000000001FFFFFFFFFFFFFFFFFFF900000000000000
+00000000000006FFFFFFFFFFFFFFFFFFFF00000000000000
+0000000000000BFFFFFFFFFFFFFFFFFFFF40000000000000
+0000000000000EFFFFFFFFFFFFFFFFFFFF70000000000000
+0000000000000FFFFFFFFFFFFFFFFFFFFF80000000000000
+0000000000000FFFFFFFFFFFFFFFFFFFFF80000000000000
+0000000000000DFFFFFFFFFFFFFFFFFFFF60000000000000
+0000000000000AFFFFFFFFFFFFFFFFFFFF40000000000000
+00000000000006FFFFFFFFFFFFFFFFFFFE00000000000000
+00000000000000EFFFFFFFFFFFFFFFFFF800000000000000
+000000000000007FFFFFFFFFFFFFFFFFF100000000000000
+000000000000000BFFFFFFFFFFFFFFFF5000000000000000
+0000000000000001DFFFFFFFFFFFFFF70000000000000000
+00000000000000000BFFFFFFFFFFFF500000000000000000
+0000000000000000005DFFFFFFFFA1000000000000000000
+0000000000000000000037ABB96100000000000000000000
+000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000
+000000000000025788300000000005886410000000000000
+000000000007DFFFFFFD9643347BFFFFFFFB400000000000
+0000000004EFFFFFFFFFFFFFFFFFFFFFFFFFFB1000000000
+000000007FFFFFFFFFFFFFFFFFFFFFFFFFFFFFD200000000
+00000006FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFE10000000
+0000003FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB0000000
+000000BFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF5000000
+000003FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFD000000
+000009FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF200000
+00000DFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF600000
+00000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF800000
+00001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFA00000
+00001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB00000
+00001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB00000
+00001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB00000
+00001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFA00000
+00000EFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF700000
+000006FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFE100000
+0000008FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFD3000000
+000000014555555555555555555555555555555300000000
+000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000
+}
+
+sprite $person2 [48x48/16] {
+0000000000000000000049BCCA7200000000000000000000
+0000000000000000006EFFFFFFFFB3000000000000000000
+00000000000000001CFFFFFFFFFFFF700000000000000000
+0000000000000001EFFFFFFFFFFFFFF80000000000000000
+000000000000000CFFFFFFFFFFFFFFFF6000000000000000
+000000000000007FFFFFFFFFFFFFFFFFF100000000000000
+00000000000001FFFFFFFFFFFFFFFFFFF900000000000000
+00000000000006FFFFFFFFFFFFFFFFFFFF00000000000000
+0000000000000BFFFFFFFFFFFFFFFFFFFF40000000000000
+0000000000000EFFFFFFFFFFFFFFFFFFFF70000000000000
+0000000000000FFFFFFFFFFFFFFFFFFFFF80000000000000
+0000000000000FFFFFFFFFFFFFFFFFFFFF80000000000000
+0000000000000DFFFFFFFFFFFFFFFFFFFF60000000000000
+0000000000000AFFFFFFFFFFFFFFFFFFFF40000000000000
+00000000000006FFFFFFFFFFFFFFFFFFFE00000000000000
+00000000000000EFFFFFFFFFFFFFFFFFF800000000000000
+000000000000007FFFFFFFFFFFFFFFFFF100000000000000
+000000000000000BFFFFFFFFFFFFFFFF5000000000000000
+0000000000000001DFFFFFFFFFFFFFF70000000000000000
+00000000000000000BFFFFFFFFFFFF500000000000000000
+0000000000000000005DFFFFFFFFA1000000000000000000
+0000000000000000000037ABB96100000000000000000000
+000000000002578888300000000005888864100000000000
+0000000007DFFFFFFFFD9643347BFFFFFFFFFB4000000000
+00000004EFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB10000000
+0000007FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFD2000000
+000006FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFE100000
+00003FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB00000
+0000BFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF50000
+0003FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFD0000
+0009FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF2000
+000DFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF6000
+000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF8000
+001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB000
+001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB000
+001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFB000
+001FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFA000
+000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF8000
+000DFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF6000
+0009FFFFFFFF8FFFFFFFFFFFFFFFFFFFFFF8FFFFFFFF2000
+0003FFFFFFFF8FFFFFFFFFFFFFFFFFFFFFF8FFFFFFFD0000
+0000BFFFFFFF8FFFFFFFFFFFFFFFFFFFFFF8FFFFFFF50000
+00003FFFFFFF8FFFFFFFFFFFFFFFFFFFFFF8FFFFFFB00000
+000006FFFFFF8FFFFFFFFFFFFFFFFFFFFFF8FFFFFE100000
+0000007FFFFF8FFFFFFFFFFFFFFFFFFFFFF8FFFFD2000000
+00000004EFFF8FFFFFFFFFFFFFFFFFFFFFF8FFFB10000000
+0000000007DF8FFFFFFFFFFFFFFFFFFFFFF8FB4000000000
+000000000002578888888888888888888864100000000000
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+skinparam defaultFontName "DejaVu Sans"
+skinparam dpi 150
+skinparam wrapWidth 260
+skinparam maxMessageSize 220
+skinparam legendBackgroundColor #FFFFFF
+skinparam legendBorderColor #BBBBBB
+skinparam legendFontSize 11
+skinparam rectangle<<p1>> {
+    StereotypeFontColor #7A3E00
+    FontColor #7A3E00
+    BackgroundColor #FFF4E5
+    BorderColor #C26A00
+}
+skinparam database<<p1>> {
+    StereotypeFontColor #7A3E00
+    FontColor #7A3E00
+    BackgroundColor #FFF4E5
+    BorderColor #C26A00
+}
+skinparam queue<<p1>> {
+    StereotypeFontColor #7A3E00
+    FontColor #7A3E00
+    BackgroundColor #FFF4E5
+    BorderColor #C26A00
+}
+skinparam actor<<p1>> {
+    StereotypeFontColor #FFF4E5
+    FontColor #FFF4E5
+    BackgroundColor #FFF4E5
+    BorderColor #C26A00
+}
+skinparam person<<p1>> {
+    StereotypeFontColor #7A3E00
+    FontColor #7A3E00
+    BackgroundColor #FFF4E5
+    BorderColor #C26A00
+}
+
+
+skinparam rectangle<<planned>> {
+    StereotypeFontColor #555555
+    FontColor #555555
+    BackgroundColor #F2F2F2
+    BorderColor #9A9A9A
+}
+skinparam database<<planned>> {
+    StereotypeFontColor #555555
+    FontColor #555555
+    BackgroundColor #F2F2F2
+    BorderColor #9A9A9A
+}
+skinparam queue<<planned>> {
+    StereotypeFontColor #555555
+    FontColor #555555
+    BackgroundColor #F2F2F2
+    BorderColor #9A9A9A
+}
+skinparam actor<<planned>> {
+    StereotypeFontColor #F2F2F2
+    FontColor #F2F2F2
+    BackgroundColor #F2F2F2
+    BorderColor #9A9A9A
+}
+skinparam person<<planned>> {
+    StereotypeFontColor #555555
+    FontColor #555555
+    BackgroundColor #F2F2F2
+    BorderColor #9A9A9A
+}
+
+
+skinparam rectangle<<outofscope>> {
+    StereotypeFontColor #8A8A8A
+    FontColor #8A8A8A
+    BackgroundColor #FFFFFF
+    BorderColor #BBBBBB
+}
+skinparam database<<outofscope>> {
+    StereotypeFontColor #8A8A8A
+    FontColor #8A8A8A
+    BackgroundColor #FFFFFF
+    BorderColor #BBBBBB
+}
+skinparam queue<<outofscope>> {
+    StereotypeFontColor #8A8A8A
+    FontColor #8A8A8A
+    BackgroundColor #FFFFFF
+    BorderColor #BBBBBB
+}
+skinparam actor<<outofscope>> {
+    StereotypeFontColor #FFFFFF
+    FontColor #FFFFFF
+    BackgroundColor #FFFFFF
+    BorderColor #BBBBBB
+}
+skinparam person<<outofscope>> {
+    StereotypeFontColor #8A8A8A
+    FontColor #8A8A8A
+    BackgroundColor #FFFFFF
+    BorderColor #BBBBBB
+}
+
+
+skinparam arrow<<csv>> {
+    Color C26A00;text:A35400;line.dashed
+}
+
+skinparam arrow<<planned>> {
+    Color 9A9A9A;text:777777;line.dotted
+}
+
+skinparam LegendFontColor #222222
+skinparam LegendFontName "DejaVu Sans"
+hide stereotype
+title C4 · Уровень 1 · Контекст — прототип кейса 13 (коммит abbd933)
+
+rectangle "<$person>\n==Маркетолог\n\n Импортирует клиентов, собирает письмо, запускает учебную кампанию, смотрит журнал" <<person>> as marketer 
+rectangle "<$person>\n==Администратор (демо)\n\n В прототипе — права маркетолога; администрирование не реализовано" <<person>> as admin 
+rectangle "<$person>\n==Аналитик\n\n Смотрит KPI только на чтение, скачивает CSV" <<person>> as analyst 
+
+rectangle "==Конструктор писем — прототип\n\n Python stdlib + JavaScript + SQLite, адрес только 127.0.0.1. Блоки, предпросмотр, импорт, согласия, кампании, имитация, журнал, аудит, KPI, CSV" <<system>> as proto 
+
+rectangle "==Синтетические файлы\n\n data/sample: clients.csv, clients.json, invalid/*.csv" <<external_system>> as files 
+rectangle "==1С:Предприятие 8.3 — обработка АналитикаРассылок.epf\n\n Загружает kpi.csv и templates.csv, строит диаграммы; в БД прототипа не пишет" <<p1>><<external_system>> as onec 
+rectangle "==Почтовый сервис (SMTP/ESP)\n\n Не подключается: исходы sent/failed имитируются внутри сервера" <<outofscope>><<external_system>> as esp 
+
+marketer - ->> proto : **Работает в браузере**\n//<size:12>[HTTP, JSON]</size>//
+admin - ->> proto : **Работает как маркетолог**\n//<size:12>[HTTP, JSON]</size>//
+analyst - ->> proto : **Читает аналитику, скачивает CSV**\n//<size:12>[HTTP]</size>//
+marketer - ->> files : **Выбирает файл для импорта**
+analyst - ->> onec <<csv>> : **Загружает выгрузки вручную**\n//<size:12>[kpi.csv, templates.csv]</size>//
+proto - ->> esp <<planned>> : **Не вызывается**
+
+legend right
+|= Обозначение |= Значение |
+|<#08427B>      | Роль пользователя |
+|<#1168BD>      | Реализовано; сценарии проверены P4 14.12.2026 на abbd933 |
+|<#999999>      | Внешний источник данных (синтетический) |
+|<#FFF4E5>      | По данным P1: ветка work/p1-1c, не слита; P4 не воспроизводила |
+|<#FFFFFF>      | Вне объёма, не подключается |
+| <color:#C26A00>— — —</color> | Ручная передача CSV-файлов |
+| <color:#9A9A9A>· · · · ·</color> | Связи нет (показано для границы) |
+endlegend
+footer Исходник: docs/diagrams/c4-1-context-prototype.puml · сверено с app.py, web/ (abbd933) · P4, 14.12.2026
+@enduml
+
+PlantUML version 1.2022.7(Mon Aug 22 20:01:30 MSK 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

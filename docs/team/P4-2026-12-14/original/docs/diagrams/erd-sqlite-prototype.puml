@@ -1,0 +1,112 @@
+@startuml erd-sqlite-prototype
+skinparam defaultFontName "DejaVu Sans"
+skinparam dpi 150
+skinparam linetype ortho
+skinparam shadowing false
+skinparam legendBackgroundColor #FFFFFF
+skinparam legendBorderColor #BBBBBB
+skinparam legendFontSize 11
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #1168BD
+  HeaderBackgroundColor #DCEBFA
+  ArrowColor #444444
+}
+hide circle
+hide methods
+title ERD · фактическая схема SQLite прототипа (CREATE TABLE/VIEW в app.py, класс Store, abbd933)
+
+entity "users" as users {
+  * login : TEXT <<PK>>
+  --
+  * salt : TEXT
+  * password_hash : TEXT  (PBKDF2-SHA256)
+  * role : TEXT  (marketer | analyst | admin)
+}
+entity "sessions" as sessions {
+  * token : TEXT <<PK>>
+  --
+  login : TEXT <<FK users>>
+  csrf : TEXT
+  expires : REAL  (unix-время, +8 ч)
+}
+entity "clients" as clients {
+  * client_id : TEXT <<PK>>
+  --
+  * email : TEXT
+  * segment : TEXT
+  * consent_flag : INTEGER  CHECK (0,1)
+  * updated_at : TEXT  (ISO-8601 UTC)
+}
+entity "templates" as templates {
+  * tpl_id : TEXT <<PK>>
+  --
+  * name : TEXT
+  * blocks_json : TEXT  (JSON: тип, порядок, оформление)
+  * html_body : TEXT
+  * created_at : TEXT  (черновик)
+  * updated_at : TEXT
+  ready_at : TEXT  NULL (первое сохранение «Готов»)
+}
+entity "campaigns" as campaigns {
+  * camp_id : TEXT <<PK>>
+  --
+  * tpl_id : TEXT <<FK templates>>
+  * segment : TEXT
+  * scheduled_at : TEXT  (= время создания)
+  * status : TEXT  (draft | processing | finished)
+  run_id : TEXT <<UQ>> NULL (ключ запуска)
+}
+entity "delivery_log" as log {
+  * log_id : INTEGER <<PK>> AUTOINCREMENT
+  --
+  * camp_id : TEXT <<FK campaigns>>
+  * client_id : TEXT <<FK clients>>
+  * request_id : TEXT <<UQ>>
+  * status : TEXT  (sent | failed)
+  * ts : TEXT
+  error : TEXT  NULL
+}
+entity "audit_log" as audit {
+  * event_id : TEXT <<PK>>
+  --
+  login : TEXT  (без FK)
+  action : TEXT
+  entity_id : TEXT
+  ts : TEXT
+  details : TEXT  (JSON)
+}
+entity "analytics_outcomes" as vout <<VIEW>> #F3F8EC {
+  camp_id, segment, status, total
+  --
+  последняя попытка на пару
+  (camp_id, client_id): MAX(log_id)
+}
+entity "analytics_templates" as vtpl <<VIEW>> #F3F8EC {
+  tpl_id, name, created_at, ready_at
+  --
+  minutes = (ready_at − created_at) × 1440
+}
+
+users ||--o{ sessions : login
+templates ||--o{ campaigns : tpl_id
+campaigns ||--o{ log : camp_id
+clients ||--o{ log : client_id
+users |o..o{ audit : "login\n(логическая)"
+campaigns }o..o{ clients : "отбор по segment\nи consent_flag=1"
+vout ..> log : читает
+vout ..> campaigns : читает
+vtpl ..> templates : читает
+
+legend right
+|= Обозначение |= Значение |
+| ● (в исходнике *) | NOT NULL |
+| <<PK>>, <<FK>>, <<UQ>> | первичный, внешний ключ, UNIQUE (PRAGMA foreign_keys=ON) |
+| сплошная линия | внешний ключ в схеме |
+| пунктир | логическая связь без FK |
+|<#F3F8EC> | представление (VIEW) — источник KPI и CSV для 1С |
+| Статусы | значения в коде; scheduled, failed (кампания) и queued не используются |
+| Время | TEXT ISO-8601 UTC; JSON хранится в TEXT |
+endlegend
+footer Исходник: docs/diagrams/erd-sqlite-prototype.puml · отличия от целевой схемы PostgreSQL — docs/03-architecture.md · P4, 14.12.2026
+@enduml

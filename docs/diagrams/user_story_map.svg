@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+<marker id="arr-18364b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#18364b"/></marker>
+<marker id="arr-94a3b8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="arr-187b69" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#187b69"/></marker>
+<marker id="arr-b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="arr-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="arr-b91c1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+<marker id="arr-6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker>
+<marker id="arr-64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#f3f5f7"/>
+<text x="48" y="54" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#18364b">User Story Map — что уже работает, что частично и что в плане</text>
+<text x="48" y="81" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#64748b">Карта историй по шагам пользователя. Зелёное — реализовано и проверено приёмкой 14.12.2026; amber — частично; серое — план/не проверено. P2 в сборке (77 тестов OK, контракт v1.1).</text>
+<rect x="1275.8" y="30" width="276.2" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1413" y="50" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Фактическое состояние · 14.12.2026</text>
+<text x="1552" y="876" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#94a3b8" text-anchor="end">Кейс 13 · P4 · 14.12.2026</text>
+<rect x="48" y="126" width="286" height="82" rx="12" fill="#eef4ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="49" y="138" width="5" height="58" rx="2.5" fill="#2563eb"/>
+<text x="66" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#18364b" text-anchor="start">Подготовить письмо</text>
+<text x="66" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11.4" font-weight="400" fill="#64748b" text-anchor="start">конструктор, предпросмотр, шаблон</text>
+<rect x="354" y="126" width="286" height="82" rx="12" fill="#e9f5f2" stroke="#187b69" stroke-width="1.6"/>
+<rect x="355" y="138" width="5" height="58" rx="2.5" fill="#187b69"/>
+<text x="372" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#18364b" text-anchor="start">Загрузить аудиторию</text>
+<text x="372" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11.4" font-weight="400" fill="#64748b" text-anchor="start">CSV/JSON, согласия, upsert</text>
+<rect x="660" y="126" width="286" height="82" rx="12" fill="#e9f5f2" stroke="#187b69" stroke-width="1.6"/>
+<rect x="661" y="138" width="5" height="58" rx="2.5" fill="#187b69"/>
+<text x="678" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#18364b" text-anchor="start">Запустить кампанию</text>
+<text x="678" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11.4" font-weight="400" fill="#64748b" text-anchor="start">шаблон + сегмент, имитация</text>
+<rect x="966" y="126" width="286" height="82" rx="12" fill="#e9f5f2" stroke="#187b69" stroke-width="1.6"/>
+<rect x="967" y="138" width="5" height="58" rx="2.5" fill="#187b69"/>
+<text x="984" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#18364b" text-anchor="start">Увидеть результат</text>
+<text x="984" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11.4" font-weight="400" fill="#64748b" text-anchor="start">журнал, KPI, CSV, аудит</text>
+<rect x="1272" y="126" width="286" height="82" rx="12" fill="#f3efff" stroke="#6d28d9" stroke-width="1.6"/>
+<rect x="1273" y="138" width="5" height="58" rx="2.5" fill="#6d28d9"/>
+<text x="1290" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#18364b" text-anchor="start">Проанализировать</text>
+<text x="1290" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11.4" font-weight="400" fill="#64748b" text-anchor="start">веб-сводка, read-only, 1С</text>
+<text x="48" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#187b69" text-anchor="start">MVP / Must — реализовано и проверено</text>
+<line x1="330" y1="241" x2="1552" y2="241" stroke="#7fc3b6" stroke-width="1.2"/>
+<rect x="48" y="260" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="49" y="268" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="66" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="86" y="277" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Собрать письмо из 4 блоков: заголовок,</text>
+<text x="86" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">текст, изображение, кнопка</text>
+<rect x="48" y="312" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="49" y="320" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="66" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="86" y="329" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Настроить цвет, размер и выравнивание</text>
+<text x="86" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">блока</text>
+<rect x="48" y="364" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="49" y="372" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="66" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="86" y="381" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Увидеть предпросмотр 600 px,</text>
+<text x="86" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">совпадающий с HTML</text>
+<rect x="48" y="416" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="49" y="424" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="66" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="86" y="433" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Сохранить и переоткрыть шаблон: 4 блока</text>
+<text x="86" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">и ready_at</text>
+<rect x="48" y="468" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="49" y="476" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="66" y="488" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="86" y="485" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Видеть ошибки валидации: ссылки, пустой</text>
+<text x="86" y="500" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">блок</text>
+<rect x="354" y="260" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="355" y="268" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="372" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="392" y="280" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Импортировать клиентов из CSV и JSON</text>
+<rect x="354" y="312" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="355" y="320" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="372" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="392" y="329" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Получить протокол ошибок по строкам</text>
+<text x="392" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">файла</text>
+<rect x="354" y="364" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="355" y="372" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="372" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="392" y="381" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Повторный импорт:</text>
+<text x="392" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">created/updated/unchanged, без дублей</text>
+<rect x="354" y="416" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="355" y="424" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="372" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="392" y="436" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Управлять согласием: отозвать и вернуть</text>
+<rect x="354" y="468" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="355" y="476" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="372" y="488" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="392" y="485" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Видеть 101 клиента и 100 согласий после</text>
+<text x="392" y="500" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">сида</text>
+<rect x="660" y="260" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="661" y="268" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="678" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="698" y="280" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Создать кампанию: шаблон + сегмент</text>
+<rect x="660" y="312" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="661" y="320" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="678" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="698" y="329" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Отобрать только segment + consent; C100</text>
+<text x="698" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">— отказ</text>
+<rect x="660" y="364" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="661" y="372" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="678" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="698" y="381" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Подтвердить запуск в диалоге и увидеть</text>
+<text x="698" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">адресатов</text>
+<rect x="660" y="416" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="661" y="424" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="678" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="698" y="433" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Получить 99 sent / 1 failed / 0 queued</text>
+<text x="698" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">/ 99.0%</text>
+<rect x="660" y="468" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="661" y="476" width="4.5" height="30" rx="2.2" fill="#b45309"/>
+<text x="678" y="488" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="start">◐</text>
+<text x="698" y="485" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">F-11: переходы есть, но</text>
+<text x="698" y="500" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">scheduled/failed не выставляются</text>
+<rect x="966" y="260" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="967" y="268" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="984" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1004" y="277" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Журнал с фильтром «Ошибки» и причиной</text>
+<text x="1004" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">отказа</text>
+<rect x="966" y="312" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="967" y="320" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="984" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1004" y="329" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">KPI по последнему статусу; повторы не</text>
+<text x="1004" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">удваивают</text>
+<rect x="966" y="364" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="967" y="372" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="984" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1004" y="381" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Скачать log.csv / kpi.csv /</text>
+<text x="1004" y="396" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">templates.csv</text>
+<rect x="966" y="416" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="967" y="424" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="984" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1004" y="436" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">До запуска — «Нет данных», а не 0%</text>
+<rect x="966" y="468" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="967" y="476" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="984" y="488" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1004" y="488" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Аудит: пользователь, действие, время</text>
+<rect x="1272" y="260" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="1273" y="268" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="1290" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1310" y="277" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Веб-сводка KPI и времени подготовки</text>
+<text x="1310" y="292" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">шаблонов</text>
+<rect x="1272" y="312" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="1273" y="320" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="1290" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1310" y="329" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Read-only аналитик: без кнопок и 403 на</text>
+<text x="1310" y="344" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">сервере</text>
+<rect x="1272" y="364" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="1273" y="372" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="1290" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1310" y="384" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">CSV с UTF-8 BOM и экранированием формул</text>
+<rect x="1272" y="416" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="1273" y="424" width="4.5" height="30" rx="2.2" fill="#187b69"/>
+<text x="1290" y="436" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#187b69" text-anchor="start">✓</text>
+<text x="1310" y="436" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">Аналитик смотрит журнал и скачивает CSV</text>
+<rect x="1272" y="468" width="286" height="46" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="1273" y="476" width="4.5" height="30" rx="2.2" fill="#b45309"/>
+<text x="1290" y="488" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="start">◐</text>
+<text x="1310" y="485" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">1С: загрузка CSV и графики (EPF P1) —</text>
+<text x="1310" y="500" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#18364b" text-anchor="start">по видео, не в сборке</text>
+<text x="48" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#b45309" text-anchor="start">Should / Could — не реализовано или не проверено (план / ограничение)</text>
+<line x1="560" y1="543" x2="1552" y2="543" stroke="#e0a458" stroke-width="1.2"/>
+<rect x="48" y="562" width="286" height="44" rx="9" fill="#fafbfc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="49" y="570" width="4.5" height="28" rx="2.2" fill="#94a3b8"/>
+<text x="66" y="582" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="start">○</text>
+<text x="86" y="579" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">Дублировать шаблон для нового письма</text>
+<text x="86" y="594" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">(F-24)</text>
+<rect x="48" y="612" width="286" height="44" rx="9" fill="#fafbfc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="49" y="620" width="4.5" height="28" rx="2.2" fill="#94a3b8"/>
+<text x="66" y="632" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="start">○</text>
+<text x="86" y="629" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">Перетаскивать блоки и менять ширину</text>
+<text x="86" y="644" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">(F-26/F-27)</text>
+<rect x="354" y="562" width="286" height="44" rx="9" fill="#fafbfc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="355" y="570" width="4.5" height="28" rx="2.2" fill="#94a3b8"/>
+<text x="372" y="582" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="start">○</text>
+<text x="392" y="579" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">Набор данных ×10 для расширенных</text>
+<text x="392" y="594" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">проверок (DR-03)</text>
+<rect x="660" y="562" width="286" height="44" rx="9" fill="#fafbfc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="661" y="570" width="4.5" height="28" rx="2.2" fill="#94a3b8"/>
+<text x="678" y="582" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="start">○</text>
+<text x="698" y="579" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">Автоповторы (F-15) и запуск по</text>
+<text x="698" y="594" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">расписанию (F-25)</text>
+<rect x="966" y="562" width="286" height="44" rx="9" fill="#fafbfc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="967" y="570" width="4.5" height="28" rx="2.2" fill="#94a3b8"/>
+<text x="984" y="582" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="start">○</text>
+<text x="1004" y="579" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">Администрирование и очистка данных</text>
+<text x="1004" y="594" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">(F-22, admin)</text>
+<rect x="1272" y="562" width="286" height="44" rx="9" fill="#fafbfc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="1273" y="570" width="4.5" height="28" rx="2.2" fill="#94a3b8"/>
+<text x="1290" y="582" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#64748b" text-anchor="start">○</text>
+<text x="1310" y="582" font-family="Arial, Helvetica, sans-serif" font-size="11.6" font-weight="500" fill="#334155" text-anchor="start">Фильтры графиков в 1С (F-23)</text>
+<rect x="48" y="684" width="22" height="22" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="50" y="690" width="4.5" height="10" rx="2" fill="#187b69"/>
+<text x="80" y="700" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#334155" text-anchor="start">реализовано и проверено приёмкой (API 65/65, браузер 16/16, 77 тестов)</text>
+<rect x="560" y="684" width="22" height="22" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="562" y="690" width="4.5" height="10" rx="2" fill="#b45309"/>
+<text x="592" y="700" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#334155" text-anchor="start">частично: F-11/F-13 (нет scheduled/failed, queued) или 1С по видео</text>
+<rect x="1000" y="684" width="22" height="22" rx="5" fill="#fafbfc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="1032" y="700" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" fill="#334155" text-anchor="start">план / не проверено</text>
+<text x="48" y="738" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="400" fill="#64748b" text-anchor="start">Источник: docs/02-requirements.md, docs/verification/acceptance/*, app.py, web/app.js. P2 в сборке: work/p2-backend 9d78205 (реконструкция из P2.zip), 77 тестов OK, контракт v1.1;</text>
+<text x="48" y="756" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="400" fill="#64748b" text-anchor="start">приёмка P4: API 65/65, браузер 16/16. 5 пользовательских замеров F-18 не выполнены (только автозамеры, не пользовательские); независимое человеческое ревью/approval не подтверждены.</text>
+</svg>

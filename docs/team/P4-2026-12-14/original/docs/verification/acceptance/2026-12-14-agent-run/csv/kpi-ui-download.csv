@@ -1,0 +1,3 @@
+﻿camp_id,segment,sent,failed,queued,success_rate
+4cead897cc6e44f68a2e2e83f023787a,demo,99,1,0,0.99
+e1fb1966909c413bbb2512c5426d1340,demo,98,1,0,0.98989898989899

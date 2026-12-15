@@ -1,0 +1,74 @@
+// DFD, уровень 1 (нотация Гейна–Сарсона, упрощённая). Прототип кейса 13, коммит abbd933. P4, 14.12.2026
+// Рендер: dot -Tsvg dfd-level1.dot -o ../images/dfd-level1.svg
+digraph DFD1 {
+  graph [rankdir=TB, newrank=true, fontname="DejaVu Sans", fontsize=13, labelloc=t, nodesep=0.45, ranksep=0.9, pad=0.3,
+         label="DFD · уровень 1 · потоки данных прототипа кейса 13 (abbd933)\n\n"];
+  node  [fontname="DejaVu Sans", fontsize=11];
+  edge  [fontname="DejaVu Sans", fontsize=9, color="#444444"];
+
+  // Внешние сущности
+  M  [label="Маркетолог /\nадминистратор (демо)", shape=box, style="filled", fillcolor="#DCEBFA", color="#08427B", penwidth=1.6];
+  A  [label="Аналитик", shape=box, style="filled", fillcolor="#DCEBFA", color="#08427B", penwidth=1.6];
+  F  [label="Синтетические файлы\ndata/sample", shape=box, style="filled", fillcolor="#EEEEEE", color="#777777"];
+  C1 [label="1С: обработка\nАналитикаРассылок.epf\n(по данным P1)", shape=box, style="filled,dashed", fillcolor="#FFF4E5", color="#C26A00", fontcolor="#7A3E00"];
+
+  // Процессы
+  node [shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#1168BD", penwidth=1.4];
+  P0 [label="0. Вход и\nпроверка прав"];
+  P1 [label="1. Импорт и\nпроверка клиентов"];
+  P2 [label="2. Подготовка\nшаблона письма"];
+  P3 [label="3. Кампания и\nимитация отправки"];
+  P4 [label="4. Согласия\nклиентов"];
+  P5 [label="5. KPI, журнал\nи CSV-выгрузки"];
+
+  // Хранилища (таблицы SQLite)
+  node [shape=record, style="filled", fillcolor="#F3F8EC", color="#5B8A3A", penwidth=1.0, fontsize=10];
+  D1 [label="D1 | users, sessions"];
+  D2 [label="D2 | clients"];
+  D3 [label="D3 | templates"];
+  D4 [label="D4 | campaigns"];
+  D5 [label="D5 | delivery_log"];
+  D6 [label="D6 | audit_log"];
+  D7 [label="D7 | VIEW analytics_outcomes,\nanalytics_templates"];
+
+  F  -> M  [label="clients.csv / .json", style=dashed];
+  M  -> P0 [label="логин, пароль"];
+  A  -> P0 [label="логин, пароль"];
+  P0 -> D1 [label="сессия, CSRF"];
+  D1 -> P0 [label="хеш, роль"];
+  M  -> P1 [label="файл клиентов"];
+  P1 -> M  [label="принято N,\nошибки по строкам"];
+  P1 -> D2 [label="upsert"];
+  M  -> P2 [label="блоки, оформление,\n«Готов»"];
+  P2 -> M  [label="предпросмотр"];
+  P2 -> D3 [label="blocks_json, HTML,\ncreated_at, ready_at"];
+  M  -> P3 [label="шаблон, сегмент,\nкоманда запуска"];
+  D2 -> P3 [label="сегмент + согласие"];
+  D3 -> P3 [label="tpl_id"];
+  P3 -> D4 [label="статус, run_id"];
+  P3 -> D5 [label="попытки sent/failed,\nrequest_id"];
+  M  -> P4 [label="отзыв / возврат"];
+  P4 -> D2 [label="consent_flag"];
+  D5 -> D7 [label="последний исход", style=dotted];
+  D3 -> D7 [label="минуты", style=dotted];
+  D7 -> P5 [label="KPI"];
+  D5 -> P5 [label="журнал"];
+  D6 -> P5 [label="аудит"];
+  P5 -> M  [label="журнал, log.csv"];
+  P5 -> A  [label="KPI, kpi.csv,\ntemplates.csv"];
+  A  -> C1 [label="CSV вручную", style=dashed, color="#C26A00", fontcolor="#A35400"];
+  {P1 P2 P3 P4} -> D6 [style=dotted, color="#888888", arrowsize=0.6];
+  {rank=same; M; A;}
+  {rank=same; D2; D3;}
+
+  Legend [shape=plaintext, style="", fontsize=9, label=<
+    <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="2" COLOR="#BBBBBB">
+      <TR><TD ALIGN="LEFT"><B>Легенда</B></TD></TR>
+      <TR><TD ALIGN="LEFT" BGCOLOR="#DCEBFA">Внешняя сущность (роль)</TD></TR>
+      <TR><TD ALIGN="LEFT" BORDER="1" COLOR="#1168BD">Процесс (функция app.py)</TD></TR>
+      <TR><TD ALIGN="LEFT" BGCOLOR="#F3F8EC">Хранилище: таблица SQLite</TD></TR>
+      <TR><TD ALIGN="LEFT" BGCOLOR="#FFF4E5">По данным P1, P4 не воспроизводила</TD></TR>
+      <TR><TD ALIGN="LEFT">Пунктир — ручная передача файла / производные данные</TD></TR>
+      <TR><TD ALIGN="LEFT">Почтовый сервис отсутствует: отправка имитируется в P3</TD></TR>
+    </TABLE>>];
+}
